@@ -158,7 +158,7 @@ Para o conjunto NeoForge Minecraft 1.21.1, o usuário declarou as versões mais 
 **Riscos:** Fzzy Config é requerida no template de metadata; versão-source NeoForge 21.1.265 supera o loader 21.1.250 do snapshot do índice. A discrepância exige sincronização posterior e testes, mas **não impediu** a atualização documental solicitada. A linha anterior do item nº 22 como “bloqueado por ausência de posição” é agora uma **conclusão histórica corrigida**; o número 22 é a posição na lista do usuário, enquanto a posição na modlist física é 232.
 
 
-> A autoridade física mais recente disponível continua sendo `modlist(1).txt`, com **587 entradas top-level** incluindo o modloader. Em **02/10/2026**, o usuário confirmou duas adições posteriores a esse snapshot — **Cold Sweat: Altitude** e **Create: Bionics** — elevando o inventário conhecido do perfil para **589 mods**, enquanto um novo dump físico ainda não está disponível. A tabela numerada abaixo permanece congelada nas 587 posições físicas verificadas; as duas adições pós-snapshot ficam registradas separadamente até que JAR, metadata, SHA e ordem possam ser re-fetched. Entradas sem dossier ou sem projeto correspondente permanecem explícitas como exceções, em vez de serem omitidas ou receberem dados físicos inventados.
+> A autoridade física mais recente disponível continua sendo `modlist(1).txt`, com **587 entradas top-level** incluindo o modloader. Em **02/10/2026**, o usuário confirmou duas adições posteriores a esse snapshot — **Cold Sweat: Altitude** e **Create: Bionics** — elevando o inventário conhecido do perfil para **589 mods**, enquanto um novo dump físico ainda não está disponível. A numeração da tabela abaixo deriva das 587 posições físicas verificadas, com exclusões curatoriais posteriores; as duas adições pós-snapshot ficam registradas separadamente até que JAR, metadata, SHA e ordem possam ser re-fetched. Entradas sem dossier ou sem projeto correspondente permanecem explícitas como exceções, em vez de serem omitidas ou receberem dados físicos inventados.
 >
 > Em **03/10/2026**, o usuário determinou uma nova alteração de estado-alvo: **adicionar Create: AeroWarptics 1.3.0 e remover Create Aeronautics: Alcubierre 1.2.6**. Como não existe dump físico posterior à ordem, a troca é registrada abaixo como **solicitada/pós-snapshot**, sem falsificar presença ou ausência física. Se ambas as ações tiverem sido executadas localmente, o efeito líquido na contagem é zero; isso só será certificado no próximo inventário.
 >
@@ -537,13 +537,12 @@ A solicitação do usuário constitui a declaração de atualização das versõ
 | 448 | Polymorph+ | `1.3.1+1.21.1` | [1.5.0](https://modrinth.com/mod/polymorph_plus/version/63hk99pO) | Concluído documentalmente; cinco releases oficiais 1.21.1 NeoForge verificadas; 1.4.3 apenas source no catálogo Modrinth. QA pendente. |
 | 572 | WorldWeaver: New Dawn | `21.0.25` | [21.0.31](https://modrinth.com/mod/worldweaver-neoforge/version/KxUUeX9u) | Concluído documentalmente; seis releases 21.0.26–.31 com datas e notas oficiais; QA BetterX coordenado pendente. |
 
-## Auditoria incremental — 18/11/2026 (Immersive Furniture, Enhanced AI e Oracle Index)
+## Auditoria incremental — 18/11/2026 (Immersive Furniture e Enhanced AI)
 
 | Nº físico | Projeto | Instalado (snapshot) | Upstream auditado até | Resultado |
 |---:|---|---|---|---|
 | 252 | Enhanced AI | `4.2.3.0` | [4.2.7.2](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai/files/9509081) | Documentação concluída; 4.2.6.0/4.2.7.0/.1/.2 revisadas; migração server.toml e InsaneLib 2.5.0.0-alpha exigida. Promoção física bloqueada até conciliar biblioteca/config. |
 | 328 | Immersive Furniture | `0.3.3+1.21.1` | [0.4.1](https://www.curseforge.com/minecraft/mc-mods/immersive-furniture/files/9457770) | Documentação concluída; 0.3.4/0.4.0/0.4.1 revisadas; editor/biblioteca, atlas, Sable e Dynamic Trees; QA pendente. |
-| 428 | Oracle Index | `1.4.0` | [1.4.1](https://www.curseforge.com/minecraft/mc-mods/oracle-index/files/9506889) | Documentação concluída; navegação e barras de rolagem; 2.0.1 exclusiva de MC 26.1.2; QA pendente. |
 
 ## Auditoria incremental — 18/11/2026 (Apothic Category Compat, Stats & Power e ModernFix)
 
@@ -791,7 +790,9 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 - **#272 — Factory Construction Registry Probe:** a autoridade física confirma `factory_construction_registry_probe-0.1.0.jar`, mod id `factory_construction_registry_probe`, runtime `0.1.0`. Não existe dossier certificado correspondente; a entrada permanece na tabela física com dossier ausente, sem criação retroativa de documentação.
 - **Create Enchantment Industry Plus:** não está na modlist física atual. O dossier histórico permanece documentado e é organizado separadamente em `Create + Technology/✅-create-enchantment-industry-plus.md`, conforme as categorias atuais do projeto correto no CurseForge.
 
-## Modlist física completa e organização documental
+## Modlist — organização documental vigente
+
+> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 13 entradas por decisão curatorial de 29/11/2026, ficando com 574 linhas numeradas; as lacunas são intencionais. A remoção documental não comprova a desinstalação dos JARs nem altera a autoridade do snapshot histórico.
 
 | Nº | Nome / projeto | Arquivo JAR instalado | Versão instalada | Pasta / categorias | Última edição |
 |---:|---|---|---|---|---|
@@ -905,7 +906,6 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 108 | Controlling | `Controlling-neoforge-1.21.1-19.0.5.jar` | `19.0.5` | `Cosmetic + Utility & QoL` | 22/09/2026 - 22:34 |
 | 109 | Create: Copycats+ | `copycats-3.0.9+mc.1.21.1-neoforge.jar` | `3.0.9+mc.1.21.1-neoforge` | `Cosmetic + Create + Utility & QoL` | 21/11/2026 - 00:20 |
 | 110 | CorgiLib | `Corgilib-NeoForge-1.21.1-5.0.0.9.jar` | `5.0.0.9` | `API and Library` | 22/09/2026 - 22:35 |
-| 111 | Cosmetic Armor Reworked | `cosmeticarmorreworked-1.21.1-v1-neoforge.jar` | `1.21.1-v1-neoforge` | `Cosmetic` | 22/09/2026 - 22:35 |
 | 112 | Customizable Player Models OSC Compat | `cpm-osc-compat-1.7.2.jar` | `1.7.2` | `Addons + API and Library + Cosmetic` | 22/09/2026 - 23:33 |
 | 113 | CraftedCore | `craftedcore-5.8.2.jar` | `5.8.2` | `API and Library` | 18/11/2026 - 08:24 |
 | 114 | Crash Assistant | `CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar` | `1.11.12` | `Bug Fixes + Miscellaneous + Performance + Server Utility + Utility & QoL` | 22/09/2026 - 23:33 |
@@ -988,7 +988,6 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 191 | Create:LazyTick | `CreateLazyTick-2.6.25-6.0.10-neoforge-1.21.1.jar` | `2.6.25-6.0.10` | `Addons + Bug Fixes + Create` | 18/11/2026 - 08:01 |
 | 192 | Create: Liquid Fuel | `createliquidfuel-3.0.0-1.21.1.jar` | `3.0.0-1.21.1` | `Addons + API and Library` | 24/09/2026 - 00:20 |
 | 193 | Create: Mechanical Companion | `createmechanicalcompanion-1.9-neoforge-1.21.1.jar` | `1.9 (artefato/publicação); metadata runtime vazia` | `Addons + Adventure and RPG + Create + Mobs + Technology` | 24/09/2026 - 00:20 |
-| 194 | Create: Metallurgy | `createmetallurgy-1.0.3-1.21.1.jar` | `1.0.3` | `Addons + Automation + Create + Processing + Technology` | 24/09/2026 - 00:20 |
 | 195 | Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.0.0.jar` | `3.0.0` | `Automation + Create + Energy, Fluid, and Item Transport + Processing` | 22/11/2026 - 07:42 |
 | 196 | Create Missiles | `createmissiles-1.0.3+neoforge-1.21.1.jar` | `1.0.3` | `Addons + Create + Map and Information + Structures + Technology` | 24/09/2026 - 00:20 |
 | 197 | Create Nuclear | `createnuclear-2.0.2-neoforge.jar` | `2.0.2` | `Addons + Create + Energy + Ores and Resources + Technology` | 22/11/2026 - 19:29 |
@@ -1137,7 +1136,6 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 340 | Iron's Gems 'n Jewelry | `irons_jewelry-1.21.1-2.0.2.jar` | `1.21.1-2.0.2` | `Adventure and RPG + Armor, Tools, and Weapons + Magic` | 24/09/2026 - 23:22 |
 | 341 | Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | `1.21.1-2.4.0` | `API and Library + Cosmetic` | 22/11/2026 - 07:43 |
 | 342 | Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | `1.21.1-3.16.4` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs + Structures` | 22/11/2026 - 07:42 |
-| 343 | KubeJS Iron's Spells | `irons_spells_js-4.0.3.jar` | `4.0.3` | `Addons + Adventure and RPG + KubeJS + Magic + Utility & QoL` | 25/09/2026 - 01:24 |
 | 344 | IronSable | `ironsable-1.2.0.jar` | `1.2.0` | `Addons + Magic` | 18/11/2026 - 08:32 |
 | 345 | IronSable X Wind's Spellbooks | `ironsable-wind-1.0.0.jar` | `1.0.0` | `Magic` | 25/09/2026 - 01:24 |
 | 346 | Magic From The East | `iss_magicfromtheeast-1.1.5.jar` | `1.1.5` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic + World Gen` | 25/09/2026 - 01:24 |
@@ -1156,12 +1154,7 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 359 | Knight Lib | `knightlib-neoforge-1.21.1-2.0.5.jar` | `2.0.5` | `API and Library` | 22/11/2026 - 19:29 |
 | 360 | Konkrete | `konkrete_neoforge_1.9.9_MC_1.21.jar` | `1.9.9` | `API and Library` | 25/09/2026 - 02:11 |
 | 361 | Kotlin for Forge | `kotlinforforge-5.12.0-all.jar` | `5.12.0` | `API and Library` | 22/11/2026 - 00:44 |
-| 362 | KubeJS Create | `kubejs-create-neoforge-2101.3.1-build.18.jar` | `2101.3.1-build.18` | `KubeJS` | 25/09/2026 - 10:33 |
 | 363 | KubeJS | `kubejs-neoforge-2101.7.2-build.377.jar` | `2101.7.2-build.377` | `API and Library + KubeJS + Map and Information + Server Utility + World Gen` | 20/11/2026 - 18:16 |
-| 364 | KubeJS Curios | `kubejs_curios_neoforge_1.21.1-1.0.4.jar` | `1.0.4` | `KubeJS` | 25/09/2026 - 10:33 |
-| 365 | KubeJS Additions | `kubejsadditions-neoforge-1.21.1-6.0.0.jar` | `1.21.1-6.0.0` | `API and Library + Energy, Fluid, and Item Transport + KubeJS + Utility & QoL` | 25/09/2026 - 10:33 |
-| 366 | KubeJS Ars Nouveau | `kubejsarsnouveau-1.3.2.jar` | `1.3.2` | `KubeJS + Magic` | 25/09/2026 - 10:33 |
-| 367 | KubeJS Delight | `kubejsdelight-1.1.6.jar` | `1.1.6` | `KubeJS` | 25/09/2026 - 10:34 |
 | 368 | L_Ender's Cataclysm | `L_Ender's Cataclysm 1.21.1-3.33.jar` | `3.33` | `Adventure and RPG + Armor, Tools, and Weapons + Mobs + Structures` | 25/09/2026 - 10:34 |
 | 369 | LambDynamicLights | `lambdynamiclights-4.8.11+1.21.1.jar` | `4.8.11+1.21.1` | `Adventure and RPG + Cosmetic` | 25/09/2026 - 10:34 |
 | 370 | LDLib | `ldlib2-neoforge-1.21.1-2.2.47-all.jar` | `2.2.47` Release (instalação declarada; metadata não relida) | `API and Library + Utility & QoL` | 27/11/2026 - 15:45 |
@@ -1180,7 +1173,6 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 383 | Loot Integrations: Integrated Dungeons, Villages & Strongholds & Cataclysm | `lootintegrations_integrated-1.5.jar` | `1.5 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 12:00 |
 | 384 | Loot Integrations: Randomized Loot Compatibility | `lootintegrations_vanilla-1.7.jar` | `1.7 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 12:00 |
 | 385 | Yung Structures Addon for Loot Integrations | `lootintegrations_yungs-1.6.jar` | `1.6 (distribuição); metadata interna 1` | `Addons + Adventure and RPG + Structures` | 25/09/2026 - 12:00 |
-| 386 | LootJS: KubeJS Addon | `lootjs-neoforge-1.21.1-3.7.0.jar` | `1.21.1-3.7.0` | `KubeJS + Map and Information + Server Utility` | 25/09/2026 - 12:00 |
 | 387 | Lootr (Forge & NeoForge) | `lootr-neoforge-1.21.1-1.11.38.125.jar` | `1.21.1-1.11.38.125` | `Server Utility + Structures` | 25/09/2026 - 12:00 |
 | 388 | Lychee (Neo/Forge) | `Lychee-1.21.1-NeoForge-6.7.0.jar` | `6.7.0+neoforge` | `Utility & QoL` | 17/11/2026 - 18:47 |
 | 389 | Malum | `malum-1.21.1-1.8.2.jar` | `1.8.2` | `Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources + World Gen` | 25/09/2026 - 12:00 |
@@ -1222,7 +1214,6 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 425 | ShatterLib \| OctoLib | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | `0.6.3.3` Release (instalação declarada) | `API and Library` | 27/11/2026 - 15:22 |
 | 426 | Oh The Biomes We've Gone | `Oh-The-Biomes-Weve-Gone-NeoForge-2.6.4.jar` | `2.6.4` Release (instalação declarada; metadata não relida) | `Biomes + Farming + Mobs + Structures + World Gen` | 27/11/2026 - 15:28 |
 | 427 | Oh The Trees You'll Grow | `Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.2.jar` | `5.3.2` | `API and Library + Biomes + Structures + World Gen` | 18/11/2026 - 10:06 |
-| 428 | Oracle Index | `oracle_index-neoforge-1.4.0.jar` | `1.4.0` | `API and Library + Education + Map and Information + Utility & QoL` | 18/11/2026 - 10:52 |
 | 429 | Overflowing Bars | `OverflowingBars-v21.1.1-1.21.1-NeoForge.jar` | `21.1.1` | `Cosmetic + Utility & QoL` | 25/09/2026 - 14:28 |
 | 430 | oωo (owo-lib) | `owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar` | `0.12.15.5-beta.1+1.21` | `API and Library` | 22/10/2026 - 22:49 |
 | 431 | Ozymandias' Sundries | `ozymandias_sundries-0.0.5.jar` | `0.0.5 (distribuição/publicação); metadata interna 0.0.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 25/09/2026 - 14:28 |
@@ -1251,14 +1242,11 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 454 | Create: Power Grid | `powergrid-mc1.21.1-0.6.1.jar` | `0.6.1` | `Addons + Create + Energy + Technology` | 26/09/2026 - 03:23 |
 | 455 | Presence Footsteps (NeoForge) | `PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar` | `1.21.1-1.12.0-beta.1` | `Cosmetic + Utility & QoL` | 26/09/2026 - 03:23 |
 | 456 | Prickle | `prickle-neoforge-1.21.1-21.1.11.jar` | `21.1.11` | `API and Library + Server Utility + Utility & QoL` | 26/09/2026 - 03:24 |
-| 457 | KubeJS Metalworks (KubeJS Addon for Productive Metalworks) | `productive-metalworks-kubejs-addon-1.0.0.jar` | `1.0.0` | `Addons + API and Library + KubeJS` | 26/09/2026 - 03:24 |
 | 458 | Productive Metalworks | `productivemetalworks-1.21.1-1.15.1.jar` | `1.21.1-1.15.1` | `Ores and Resources + Processing` | 26/09/2026 - 03:24 |
 | 459 | Prometheus | `prometheus-neoforge-1.21-1.2.5.jar` | `1.2.5` | `Adventure and RPG + API and Library + Cosmetic + Utility & QoL` | 17/11/2026 - 18:55 |
 | 460 | Create: Protection Pixel | `protection_pixel-2.2.1-neoforge-1.21.1.jar` | `2.2.1` | `Adventure and RPG + Armor, Tools, and Weapons + Create + MCreator` | 26/09/2026 - 03:24 |
 | 461 | Puddles & Floods | `puddleflood-1.1.5+1.21.1-neoforge.jar` | `1.1.5` | `Cosmetic` | 26/09/2026 - 03:24 |
-| 462 | Pufferfish's Unofficial Additions | `pufferfish_unofficial_additions-1.21.1-2.2.8.jar` | `2.2.8` | `Addons` | 29/09/2026 - 23:37 |
 | 463 | Pufferfish's Attributes [Fabric & Forge & NeoForge] | `puffish_attributes-0.8.4-1.21-neoforge.jar` (basename corroborado; ficha individual CF não recuperada) | `0.8.4` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library + Utility & QoL` | 27/11/2026 - 15:28 |
-| 464 | Pufferfish's Skills [Fabric & Forge & NeoForge] | `puffish_skills-0.19.0-1.21-neoforge.jar` | `0.19.0` | `Adventure and RPG + API and Library + Utility & QoL` | 27/09/2026 - 16:30 |
 | 465 | Punchy! - First person animations | `punchy-2.7e-neoforge-1.21.1.jar` | `2.7e` | `API and Library + Cosmetic + Map and Information` | 17/11/2026 - 22:03 |
 | 466 | Epic Fight X Punchy! Neo | `punchy_epicfight_neoforge.jar` | `1.0.0` | `Addons` | 27/09/2026 - 16:30 |
 | 467 | Puzzles Lib | `PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar` | `21.1.60` | `API and Library` | 17/11/2026 - 17:09 |

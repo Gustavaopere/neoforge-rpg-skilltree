@@ -13,8 +13,8 @@
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/lootr
 - **Função:** Instancia e persiste loot de containers por jogador/UUID, com regras de conversão, refresh/decay, filtros por dimensão/loot table e controles específicos de multiplayer.
 - **Dependências:** Minecraft 1.21.1 e NeoForge. A build analisada é autossuficiente quanto ao domínio Lootr; integrações com estruturas/loot tables são configuráveis e não equivalem a dependências obrigatórias de outros mods do pack.
-- **Compatibilidade/Riscos:** Persistência por jogador/equipe e conversão de containers tornam updates save/network-sensitive. Riscos: economia multiplayer, refresh/decay sync, team resolver state, problematic containers, fake players, stale block/entity visuals e integration order com LootJS/Loot Integrations. Upstream 1.11.38.126–127 altera problematic chest resolution e sync de refresh/decay.
-- **Sobreposição:** Complementar a LootJS/Loot Integrations. Esses mods alteram conteúdo/condições de loot tables; Lootr controla conversão de containers e inventários individualizados por jogador.
+- **Compatibilidade/Riscos:** Persistência por jogador/equipe e conversão de containers tornam updates save/network-sensitive. Riscos: economia multiplayer, refresh/decay sync, team resolver state, problematic containers, fake players, stale block/entity visuals e integration order com Loot Integrations. Upstream 1.11.38.126–127 altera problematic chest resolution e sync de refresh/decay.
+- **Sobreposição:** Complementar a Loot Integrations. Esse mod altera conteúdo/condições de loot tables; Lootr controla conversão de containers e inventários individualizados por jogador.
 - **Observações:** Runtime físico permanece 1.21.1-1.11.38.125. Upstream NeoForge 1.21.1 publicou **1.11.38.126** em 20/09/2026 e **1.11.38.127** em 25/09/2026; ambas não estão instaladas.
 - **Procedência:** modlist física atual + CurseForge oficial Lootr 1.11.38.125/126/127 + source `LootrMinecraft/Lootr` branch 1.21.1 para contexto dos commits de release. A autoridade física permanece .125.
 - **Atualização/Status:** ATUALIZAÇÃO UPSTREAM REVALIDADA EM 01/10/2026 — Lootr físico permanece 1.11.38.125. As releases **1.11.38.126 → 1.11.38.127** foram revisadas e registradas abaixo.
@@ -36,7 +36,7 @@
 - A modlist física é a autoridade de presença e versão; CurseForge e o source pinado são usados para explicar comportamento.
 ## 2. Papel funcional no pack
 Lootr altera a **semântica de acesso a containers de loot de estruturas**, criando inventários de loot separados por jogador. O próprio metadata do projeto resume o objetivo como gerar loot único para cada jogador que abre um container.
-Isso significa que Lootr não é a camada que decide primariamente **quais itens** entram em uma loot table. Seu domínio é a instância/acesso/persistência do container por jogador. No pack, isso o diferencia dos módulos Loot Integrations/LootJS, que atuam sobre composição e transformação de loot tables.
+Isso significa que Lootr não é a camada que decide primariamente **quais itens** entram em uma loot table. Seu domínio é a instância/acesso/persistência do container por jogador. No pack, isso o diferencia dos mod Loot Integrations, que atua sobre composição e transformação de loot tables.
 ## 3. Modelo de dados e persistência
 O source 1.11.38.125 confirma `LootrSavedData extends SavedData` como parte central da persistência.
 Por container/dado associado, `LootrSavedData` mantém:
@@ -92,9 +92,9 @@ O config possui controles separados para bloqueio/permissão de quebra, fake pla
 O config separa opções client-only para texturas vanilla, novas texturas e partículas de container não aberto (`UNOPENED_PARTICLES`).
 ## 7. Multiplayer e economia
 Lootr é especialmente relevante em multiplayer. Como os inventários são indexados por UUID, dois jogadores podem obter loot próprio a partir do mesmo ponto estrutural. Isso melhora justiça de exploração, mas **multiplica a oferta econômica potencial** de loot raro conforme o número de jogadores que visitam a estrutura.
-Para balanceamento do pack, qualquer item de progressão inserido por LootJS/Loot Integrations deve ser avaliado considerando essa multiplicação por jogador, não apenas a frequência da loot table original.
+Para balanceamento do pack, qualquer item de progressão inserido por Loot Integrations deve ser avaliado considerando essa multiplicação por jogador, não apenas a frequência da loot table original.
 ## 8. Integrações e fronteiras de autoridade
-- **Loot Integrations / LootJS:** alteram conteúdo/condições de loot; Lootr instancia e persiste acesso individual. São camadas complementares, não substitutas.
+- **Loot Integrations:** alteram conteúdo/condições de loot; Lootr instancia e persiste acesso individual. São camadas complementares, não substitutas.
 - **Estruturas modded:** Lootr depende de reconhecer/convertir containers e loot tables; as blacklists e `problematic_loot_tables` existem justamente para exceções.
 - **Fake players / automação:** há regra própria para quebra por fake player e o código evita preencher loot de jogador real no mesmo caminho para fake player; automações que interagem com containers devem ser testadas.
 - **Spawn protection/world border:** possuem tratamento configurável e podem mudar o resultado de acesso/conversão.
@@ -116,7 +116,7 @@ Essas mudanças pertencem à build instalada e devem ser mantidas como referênc
 ## 11. Matriz mínima de testes para este pack
 - **SP:** abrir um chest Lootr, relogar e confirmar persistência do inventário individual.
 - **MP, 2 jogadores:** abrir o mesmo container com A e B; confirmar inventários independentes e contabilizar impacto econômico.
-- **LootJS/Loot Integrations:** usar uma estrutura cuja tabela foi modificada e verificar se cada jogador recebe a versão modificada da tabela.
+- **Loot Integrations:** usar uma estrutura cuja tabela foi modificada e verificar se cada jogador recebe a versão modificada da tabela.
 - **Restart do servidor:** reabrir containers já utilizados e validar NBT/persistência.
 - **Refresh/decay:** quando configurados, validar tempo, mensagem e reconstrução/remoção esperada.
 - **Estrutura modded problemática:** testar container fora do padrão e, se necessário, registrar a loot table em blacklist/problematic list.
@@ -152,6 +152,6 @@ No intervalo 126→127, o source também contém trabalho de sincronização de 
 
 Impacto: refresh/decay de entity containers precisa convergir entre servidor e todos os clientes sem endless loop, ghost-open state ou loot refeito duas vezes.
 
-Gate de promoção .125→.127: problematic chest service; minecart/entity containers; team join/leave; refresh e decay de blocks/entities; dois jogadores; reconnect; restart; LootJS/Loot Integrations; fake player; notification/toast; packet volume e ausência de sync loops.
+Gate de promoção .125→.127: problematic chest service; minecart/entity containers; team join/leave; refresh e decay de blocks/entities; dois jogadores; reconnect; restart; Loot Integrations; fake player; notification/toast; packet volume e ausência de sync loops.
 
 Fontes upstream: CurseForge files 8927571 (.126) e 8968561 (.127), além do source oficial Lootr para os intervalos de commits.

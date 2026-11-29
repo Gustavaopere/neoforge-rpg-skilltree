@@ -7,7 +7,7 @@
 - **Estado no pack:** instalação declarada pelo usuário em 27/11/2026; arquivo local e metadata não reinspecionados.
 - **Estado da pesquisa:** identidade e distribuição confirmadas; changelogs oficiais e cadeia histórica reconciliados; runtime/QA não homologados.
 - **Atualização/Status:** 2.1.0 → 2.6.0. Beta — publicação 25/11/2026; instalação declarada em 27/11, sem leitura do JAR local.
-- **Dependências:** ACI >=1.6 obrigatório no source 2.6.0; índice #006 registra 1.6.0. JEI #349 registra 19.76.1.482; EMI/REI opcionais; LootJS opcional >=1.21.1-3.7.0. ALI Compat, se utilizado, deve ser compatível.
+- **Dependências:** ACI >=1.6 obrigatório no source 2.6.0; índice #006 registra 1.6.0. JEI #349 registra 19.76.1.482; EMI/REI opcionais; Integrações opcionais de scripting não integram o perfil-alvo; ALI funciona sem elas. ALI Compat, se utilizado, deve ser compatível.
 - **Compatibilidade/Riscos:** requisitos e limites abaixo; instalação declarada não implica compatibilidade global ou teste aprovado.
 - **Procedência:** declaração do usuário + publicação oficial: https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info/files/all .
 
@@ -113,7 +113,7 @@ Cada viewer é marcado individualmente como integração porque basta **um** del
 Não atribuir a ALI funções próprias do JEI, como busca geral de itens/recipes. ALI registra categorias/informação dentro do host.
 
 ## 9. LootJS
-**LootJS** é o principal suporte externo mantido built-in pelo projeto atual. Isso é relevante porque o pack pode usar scripts para alterar/adicionar loot.
+**LootJS** é o principal suporte externo mantido built-in pelo projeto atual. Trata-se de compatibilidade upstream opcional, não de requisito nem de componente do perfil-alvo.
 
 A linha 1.11.0 corrigiu casos de loot removido condicionalmente por LootJS não sendo exibido corretamente. Consequência: ao auditar scripts, comparar estado depois de conditions/reload, não a definição bruta anterior à modificação.
 

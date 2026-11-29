@@ -11,7 +11,6 @@ Ambiente-alvo:
 - Java `21`;
 - modlist anexada ao projeto em 2026-09-05/06: **607 mods**;
 - `productivemetalworks-1.21.1-1.15.1.jar` — Productive Metalworks `1.21.1-1.15.1`;
-- `productive-metalworks-kubejs-addon-1.0.0.jar` — Productive Metalworks KubeJS Addon `1.0.0`;
 - Silent Gear / Silent Gear Metalworks / Silent Lib: **ausentes da modlist atual** e portanto não fazem parte desta arquitetura.
 
 Este plano deve ser implementado **dentro do domínio de Itemização do RPG Skill Tree**, e não como uma segunda itemização concorrente.
@@ -107,7 +106,7 @@ O adapter deve ser validado inicialmente contra `1.21.1-1.15.1`. Mudança de ver
 
 ### 2.3 KubeJS
 
-O `Productive Metalworks KubeJS Addon 1.0.0` pode ser usado para experimentação, geração de datapack ou manutenção de conteúdo do modpack, mas **não deve ser hard dependency do runtime Blacksmith** se o contrato puder ser expresso diretamente por recipes/data packs/NeoForge. O runtime principal deve depender apenas das APIs realmente necessárias.
+O Blacksmith deve registrar suas próprias receitas e recursos via serializers do provider, datapacks/DataGen e NeoForge, sem depender de addons de scripting para o runtime. O runtime principal deve depender apenas das APIs realmente necessárias.
 
 ---
 

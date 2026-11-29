@@ -13,7 +13,7 @@
 - **Decisão:** Dependência
 - **Categoria:** Biblioteca, Compat
 - **Função:** Engine/runtime JavaScript baseado em Mozilla Rhino, usado pelo KubeJS para executar scripts ES6 sem depender do Nashorn removido do Java moderno.
-- **Dependências:** Consumer causal confirmado: KubeJS 2101.7.2-build.374 declara Rhino como required content. KubeJS Create 2101.3.1-build.18 e Iron's Spellbooks KubeJS 4.0.3 ampliam a superfície de consumo.
+- **Dependências:** Consumer causal confirmado: KubeJS 2101.7.2-build.374 declara Rhino como required content.
 - **Sobreposição:** Não substitui GroovyModLoader nem Kotlin for Forge; são runtimes de linguagens diferentes.
 - **Compatibilidade/Riscos:** Build Beta oficial, mas dependência concreta do KubeJS físico. Riscos: runtime/API drift, context/global leak após reload, side leakage, addon binding drift e falha em cascata de scripts/consumers. Não remover enquanto KubeJS permanecer.
 - **Observações:** Correção da ficha antiga: KubeJS NÃO está removido na modlist atual; `kubejs-neoforge-2101.7.2-build.374.jar` está presente e confirma Rhino build.91 como required content.
@@ -45,8 +45,6 @@ No pack Java 21, isso torna Rhino a camada de linguagem usada pelo KubeJS em vez
 ## 3. Dependência causal confirmada
 A modlist física atual contém:
 - `kubejs-neoforge-2101.7.2-build.374.jar`;
-- `kubejs-create-neoforge-2101.3.1-build.18.jar`;
-- `irons_spells_js-4.0.3.jar` e outros consumers do ecossistema KubeJS.
 
 A ficha canônica do KubeJS confirma que a build 374 declara **Rhino + Better Advanced Tooltips como required content**. Consequência: enquanto KubeJS permanecer instalado, Rhino não deve ser removido ou versionado isoladamente.
 
@@ -88,7 +86,6 @@ Uma exception em JavaScript não implica automaticamente bug no mod provider; da
 
 ## 10. Integrações concretas no pack
 - **KubeJS 2101.7.2-build.374:** consumer obrigatório confirmado.
-- **KubeJS Create 2101.3.1-build.18:** extensão do ecossistema de scripting.
 - **Iron's Spellbooks KubeJS 4.0.3:** outro consumer do stack KubeJS.
 
 Esses mods ampliam a superfície de regressão de qualquer alteração em Rhino/KubeJS.
@@ -116,7 +113,6 @@ São runtimes/linguagens diferentes e podem coexistir.
 - [ ] Scripts `startup_scripts` são avaliados uma única vez por startup.
 - [ ] Scripts `server_scripts` executam e `/reload` permanece idempotente.
 - [ ] Scripts `client_scripts` não vazam mutações funcionais para o servidor.
-- [ ] KubeJS Create resolve seus bindings sem erro de runtime.
 - [ ] Iron's Spellbooks KubeJS resolve bindings sem `NoSuchMethodError`/missing class relacionado à engine.
 - [ ] Duas recargas consecutivas não duplicam listeners ou globals funcionais.
 - [ ] Restart completo não reutiliza contextos JavaScript stale.
