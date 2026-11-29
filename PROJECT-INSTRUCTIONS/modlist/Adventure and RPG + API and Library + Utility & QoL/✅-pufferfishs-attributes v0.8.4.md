@@ -105,8 +105,8 @@ A build exata instalada é Release NeoForge 1.21/1.21.1. O changelog específico
 
 Não há justificativa para atribuir mudança mecânica à 0.8.3 além desse delta sem source adicional.
 
-## 11. Relação com Pufferfish's Skills
-Attributes nasceu dentro do ecossistema Skills, mas hoje é projeto independente. Pufferfish's Skills moderno pode consumi-lo por configs/rewards, porém a presença dos dois JARs não comprova que uma árvore concreta use todos os atributos.
+## 11. Independência do provider
+Attributes é um projeto independente; seu consumo pelo RPG deve ser verificado por atributos e APIs concretos, sem pressupor dependência de frameworks externos de habilidades.
 
 O addon Unofficial Additions também não substitui esta library; seus atributos antigos foram movidos para **Additional Attributes**, outro projeto.
 

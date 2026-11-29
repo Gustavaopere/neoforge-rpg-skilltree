@@ -86,9 +86,8 @@ Uma exception em JavaScript não implica automaticamente bug no mod provider; da
 
 ## 10. Integrações concretas no pack
 - **KubeJS 2101.7.2-build.374:** consumer obrigatório confirmado.
-- **Iron's Spellbooks KubeJS 4.0.3:** outro consumer do stack KubeJS.
 
-Esses mods ampliam a superfície de regressão de qualquer alteração em Rhino/KubeJS.
+O runtime KubeJS exige regressão de qualquer alteração em Rhino.
 
 ## 11. Sobreposição
 Rhino não substitui GroovyModLoader nem Kotlin for Forge:
@@ -113,7 +112,6 @@ São runtimes/linguagens diferentes e podem coexistir.
 - [ ] Scripts `startup_scripts` são avaliados uma única vez por startup.
 - [ ] Scripts `server_scripts` executam e `/reload` permanece idempotente.
 - [ ] Scripts `client_scripts` não vazam mutações funcionais para o servidor.
-- [ ] Iron's Spellbooks KubeJS resolve bindings sem `NoSuchMethodError`/missing class relacionado à engine.
 - [ ] Duas recargas consecutivas não duplicam listeners ou globals funcionais.
 - [ ] Restart completo não reutiliza contextos JavaScript stale.
 

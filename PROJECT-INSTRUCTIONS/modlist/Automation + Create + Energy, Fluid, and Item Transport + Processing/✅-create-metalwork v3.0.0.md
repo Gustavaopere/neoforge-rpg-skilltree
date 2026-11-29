@@ -26,7 +26,7 @@
 - **Atualização/Status:** 22/11/2026 — `2.0.0` → `3.0.0` (declaração do usuário); versão, JAR oficial, filename do dossier e índice mestre sincronizados. 3.0.0: nova implementação documenta registries de metais condicionais, compatibilidade de providers, arquivo createmetalwork-common.toml, slots de fluido expandidos no Basin, processamento metalúrgico e receitas com output condicional. A release oficial diz 'Initial Release'; o diferencial binário completo entre 2.0.0 e 3.0.0 não foi obtido, portanto não marcar a auditoria técnica como comparação binária exaustiva.
 - **Decisão:** Sem decisão
 - **Histórico da decisão:** Histórico não operacional: uma auditoria anterior centrada em TFC sugeriu remoção por criar rota metálica concorrente. TFC não está na modlist atual, portanto esse fundamento não é aplicável à decisão presente. O mod permanece instalado e sem decisão final.
-- **Sobreposição:** Forte overlap econômico/material com Create Metallurgy 1.0.3 e Productive Metalworks 1.15.1. Não há duplicata automática: comparar crushed ores, molten forms, recipe ratios e máquinas; Almost Unified pode unificar variantes sem resolver rendimento.
+- **Sobreposição:** Sobreposição econômico/material com Productive Metalworks 1.15.1. Não há duplicata automática: comparar crushed ores, molten forms, recipe ratios e máquinas; Almost Unified pode unificar variantes sem resolver rendimento.
 - **Data da última decisão:** 2026-08-22
 
 # Dossiê operacional — padrão Alex's Mobs
@@ -45,8 +45,8 @@ Metalwork foi projetado para ampliar a transformação de minério em ingots den
 A documentação pública histórica lista integrações com vários providers, incluindo Create, Create: Big Cannons, Create: Dreams & Desires e Create: Northstar. No pack atual, Big Cannons 5.11.7, Dreams n' Desires 2.3a-BETA e Northstar 0.6.4 estão presentes; cada material compartilhado precisa ser testado pela recipe/tag real da build 2.0.0.
 ## 7. Almost Unified
 O próprio projeto recomenda **Almost Unified** para reduzir sobreposição de materiais. O pack contém Almost Unified 1.4.2. A unificação pode escolher uma variante canônica de item/fluid, mas não deve alterar silenciosamente rendimento nem criar ida-e-volta lucrativa entre recipes equivalentes.
-## 8. Create Metallurgy
-Create Metallurgy 1.0.3 está instalado e possui machinery de melting/casting própria. Há overlap material e econômico, porém não equivalência arquitetural: Metalwork amplia rotas/material forms; Metallurgy adiciona Crucible/Faucet e cadeia própria.
+## 8. Seleção de providers metalúrgicos
+O perfil-alvo mantém Metalwork e Productive Metalworks; comparar receitas, registros condicionais e rendimentos no novo conjunto de mods antes de iniciar a campanha.
 ## 9. Productive Metalworks
 Productive Metalworks 1.15.1 também está presente. A coexistência cria risco de três providers oferecendo molten materials/crushed intermediates ou routes de alto rendimento. Tags, recipes e conversion ratios precisam ser auditados como sistema único.
 ## 10. Create Big Cannons
@@ -79,7 +79,7 @@ O risco central do mod neste pack não é incompatibilidade binária, mas **mult
 - [ ] Molten materials conservam tipo/amount ao transferir e solidificar.
 - [ ] Rendimento por minério corresponde ao Recipe Manager atual.
 - [ ] Almost Unified 1.4.2 não cria conversion loop.
-- [ ] Coexistência com Metallurgy 1.0.3 e Productive Metalworks 1.15.1 não multiplica material indevidamente.
+- [ ] Coexistência com Productive Metalworks 1.15.1 não multiplica material indevidamente.
 - [ ] CBC/DnD/Northstar paths presentes resolvem apenas recipes suportadas.
 - [ ] `/reload` aplica mudanças de recipe sem stale cache.
 - [ ] Restart durante processamento não duplica input/output.
@@ -95,7 +95,7 @@ O changelog oficial da branch 1.21.1 rotula 3.0.0 como **Initial Release** da li
 
 A descrição atual mantém o objetivo de interoperabilidade entre mods de metais fundidos: preencher lacunas para que molten metals possam ser processados em máquinas suportadas, com estágios de processamento que podem aumentar yield. O stack recomendado pelo projeto inclui AllTheOres, Create Metallurgy, Create Big Cannons e TFMG; vários desses domínios se sobrepõem ao pack atual.
 
-**Gate de promoção 2.0.0→3.0.0:** comparar registries/IDs e configs entre os dois JARs; revisar recipes de crushed ores, dusts e molten fluids; verificar deduplicação com Almost Unified; regressar Create Metallurgy, CBC, TFMG, Dreams & Desires/Northstar e qualquer script KubeJS que dependa de IDs da 2.0.0; validar save/reload e recipe viewers.
+**Gate de promoção 2.0.0→3.0.0:** comparar registries/IDs e configs entre os dois JARs; revisar recipes de crushed ores, dusts e molten fluids; verificar deduplicação com Almost Unified; regressar CBC, TFMG, Dreams & Desires/Northstar e qualquer script KubeJS que dependa de IDs da 2.0.0; validar save/reload e recipe viewers.
 
 Fontes upstream: CurseForge Create: Metalwork 3.0.0 para NeoForge 1.21.1; repositório oficial `AverageAnime/create-metalwork-multiloader`, branch `1.21.1`, `CHANGELOG.md`.
 
@@ -124,7 +124,7 @@ O [`CHANGELOG.md` da branch atual](https://github.com/AverageAnime/create-metalw
 
 **Resolveu-se a falta de documentação concreta sobre o comportamento da 3.0.0**, incluindo registries condicionais, configuração, fluidos, rotas, ratios e segurança de Basin. **A comparação integral 2.0.0 → 3.0.0 permanece bloqueada**: o changelog “Initial Release” não enumera mudanças relativas à versão antiga, não foram obtidos os dois JARs para confronto de namespaces, registries, configuração, recipe/data, manifest ou bytecode e o source antigo disponível não foi demonstrado como a árvore exata da **2.0.0 NeoForge 1.21.1**. Portanto **não classificar esse salto como completamente auditado ou testado** e não inferir mudanças/remoções específicas do 2.0.0 ausentes de evidência.
 
-**Gate de promoção:** obter JARs 7287996/8995820 e realizar diff de registry IDs, configs, recipes e tags; testar backup/migração de saves, Basin com 2→4 slots e redução posterior, consumo de fluido, liquefação/solidificação, Almost Unified, Create Metallurgy, TFMG, CBC, Dreams & Desires, Northstar, KubeJS, JEI e loops de ganho de material; confirmar instalação física após atualização. Preservar `✅-create-metalwork v2.0.0.md`, versão e localização atuais até prova da mudança de JAR.
+**Gate de promoção:** obter JARs 7287996/8995820 e realizar diff de registry IDs, configs, recipes e tags; testar backup/migração de saves, Basin com 2→4 slots e redução posterior, consumo de fluido, liquefação/solidificação, Almost Unified, TFMG, CBC, Dreams & Desires, Northstar, KubeJS, JEI e loops de ganho de material; confirmar instalação física após atualização. Preservar `✅-create-metalwork v2.0.0.md`, versão e localização atuais até prova da mudança de JAR.
 
 ## 21. Conciliação da baseline pública da linha 2.0 — 22/11/2026
 

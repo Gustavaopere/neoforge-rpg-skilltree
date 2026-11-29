@@ -13,11 +13,11 @@
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/loot-integrations
 - **Função:** Framework server-side/data-driven que integra resultados de uma loot table em outras via datapacks, com controle de quantidade/limite/peso e tag de exclusão; addons ampliam os alvos.
 - **Dependências:** Cupboard é obrigatório no metadata, range \[1.21-1.4,); runtime físico: cupboard-1.21.1-4.1.jar. Minecraft/NeoForge 1.21.1.
-- **Compatibilidade/Riscos:** Riscos principais: double-processing com LootJS/datapacks/outros modifiers; inflação econômica por múltiplas integrações e peso extra de itens modded; max_result_itemcount podendo deslocar loot original; regressão de skipMapItems causando structure-search lag; state stale após reload; e divergência de source metadata, pois o commit rotulado 4.7 ainda declara mod_version=4.6 no Gradle.
-- **Sobreposição:** Sobrepõe o domínio de composição/injeção de loot de LootJS, datapacks e outros loot modifiers. Não é duplicata de Lootr: Loot Integrations altera o conteúdo gerado; Lootr controla a instanciação/persistência de loot por jogador. Em conjunto, podem multiplicar o impacto econômico de tabelas enriquecidas.
+- **Compatibilidade/Riscos:** Riscos principais: double-processing com datapacks/outros modifiers; inflação econômica por múltiplas integrações e peso extra de itens modded; max_result_itemcount podendo deslocar loot original; regressão de skipMapItems causando structure-search lag; state stale após reload; e divergência de source metadata, pois o commit rotulado 4.7 ainda declara mod_version=4.6 no Gradle.
+- **Sobreposição:** Sobrepõe o domínio de composição/injeção de loot de datapacks e outros loot modifiers. Não é duplicata de Lootr: Loot Integrations altera o conteúdo gerado; Lootr controla a instanciação/persistência de loot por jogador. Em conjunto, podem multiplicar o impacto econômico de tabelas enriquecidas.
 - **Observações:** Release 4.7 oficial para NeoForge 1.21.1. A mudança upstream 4.7 corrige mapas sendo gerados mesmo quando desabilitados. Config auditada: skipMapItems=true, skipExistingItems=false, moddedItemWeight=3, debugOutput=false e showcontainerloottable=false.
 - **Procedência:** modlist.txt física reconferida em 13/09/2026 + CurseForge oficial `lootintegrations-1.21.1-4.7.jar`, ainda a release NeoForge 1.21.1 mais recente + source upstream 4.7-change já auditado, mantendo explícita a divergência de `mod_version=4.6` no Gradle do commit.
-- **Atualização/Status:** PADRÃO ALEX'S MOBS REVALIDADO EM 13/09/2026 — Loot Integrations 4.7/JAR físico reconfirmado; 4.7 permanece a release NeoForge 1.21.1 mais recente localizada. Datapack schema, recursion guard, weighting/fill limit, Cupboard, map fix, Lootr/LootJS coexistence e source-metadata drift preservados.
+- **Atualização/Status:** PADRÃO ALEX'S MOBS REVALIDADO EM 13/09/2026 — Loot Integrations 4.7/JAR físico reconfirmado; 4.7 permanece a release NeoForge 1.21.1 mais recente localizada. Datapack schema, recursion guard, weighting/fill limit, Cupboard, map fix, Lootr coexistence e source-metadata drift preservados.
 - **Data da última decisão:** 2026-08-26
 
 > **Autoridade física atual — 25/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física #380: JAR `lootintegrations-1.21.1-4.7.jar`, mod id `lootintegrations`, runtime `4.7`, SHA-1 `ba601fe630f444d974838bfd80a185a0e3e0309c`.
@@ -40,7 +40,7 @@ O mod permite que datapacks definam uma loot table fonte e a integrem em uma ou 
 - **Loot table fonte/alvo:** continuam pertencendo aos mods/datapacks que as registram.
 - **Loot Integrations:** authority sobre a regra de composição/injeção configurada em seus JSONs e sobre a seleção adicional aplicada no momento de geração.
 - **Lootr:** authority sobre instanciamento/personalização de containers por jogador; não deve ser confundido com composição de loot.
-- **LootJS/outros modifiers:** podem operar sobre o mesmo domínio e exigem teste de ordem/double-processing.
+- **Outros modifiers:** podem operar sobre o mesmo domínio e exigem teste de ordem/double-processing.
 ## 4. Loader de dados e resource reload
 `LootModifierManager` estende `SimpleJsonResourceReloadListener` e carrega recursos da pasta `loot`. No reload, ele limpa `lootOptionsMap`, valida que o namespace do arquivo seja `lootintegrations`, parseia cada integração e indexa os modifiers pelas loot tables alvo. Isso torna **datapack/resource reload** um lifecycle central do mod.
 ## 5. Schema JSON confirmado no source 4.7-change
@@ -74,7 +74,7 @@ A página oficial diz **Only required on serverside**. O comportamento principal
 Imediatamente após o mod base, a modlist contém `lootintegrations_cataclysm-1.2.jar`; também há outros addons Loot Integrations no pack, incluindo variantes para YUNG, vanilla/randomized loot, Integrated Structures e Ice and Fire. Esses addons são **dados/bridges consumidores do framework** e não devem ser fundidos conceitualmente com o mod base.
 ## 15. Coexistência com Lootr
 Loot Integrations muda **quais itens** entram no resultado de uma loot table. Lootr muda a forma como containers/loot são instanciados e persistidos por jogador em multiplayer. Não são duplicatas. O risco combinado é econômico: uma tabela enriquecida por Loot Integrations pode ser instanciada separadamente por Lootr para vários jogadores, multiplicando a quantidade total disponível no servidor.
-## 16. Coexistência com LootJS/datapacks/outros modifiers
+## 16. Coexistência com datapacks/outros modifiers
 Qualquer outro sistema que altere a mesma loot table pode atuar antes/depois ou adicionar conteúdo adicional. Devem ser testados:
 - double injection;
 - ordem de modifiers;
@@ -85,7 +85,7 @@ Nenhuma ordem específica entre mods externos é presumida sem teste runtime.
 ## 17. Multiplayer e economia
 A geração ocorre no servidor, mas o impacto é global: mudanças de peso, número de escolhas e addons podem aumentar disponibilidade de equipamento, materiais, alimentos e itens raros. Em um pack com progressão extensa, a validação precisa medir **power scaling e densidade de recompensa**, não apenas ausência de crash.
 ## 18. Riscos técnicos
-1. **Double-processing** com LootJS, datapacks ou outros loot modifiers.
+1. **Double-processing** com datapacks ou outros loot modifiers.
 2. **Recursive integration** em cadeias complexas de loot tables; há guard direto, mas não assumir segurança para toda topologia.
 3. **Economy inflation** por itens modded com peso elevado e múltiplos addons.
 4. **Original-loot displacement** quando `max_result_itemcount` força redução da lista.
@@ -105,7 +105,7 @@ A geração ocorre no servidor, mas o impacto é global: mudanças de peso, núm
 - [ ] `moddedItemWeight` altera seleção como esperado, inclusive default 3 → peso efetivo 4 no código auditado.
 - [ ] `skipMapItems=true` evita geração adicional de mapas/structure-search e não remove mapas do loot original.
 - [ ] Lootr + Loot Integrations não duplica o mesmo preenchimento além do modelo intencional por jogador.
-- [ ] LootJS/outros modifiers não produzem double injection após `/reload`.
+- [ ] Outros modifiers não produzem double injection após `/reload`.
 - [ ] Multiplayer/restart preserva apenas state derivado de datapack/config, sem cache stale.
 Nenhum teste foi marcado como aprovado nesta auditoria documental.
 ## 20. Evidências e limites
@@ -119,4 +119,4 @@ Evidências usadas: modlist física atual; CurseForge oficial da release `lootin
 - A supressão de geração de mapas durante geração de loot passa a alcançar também a criação manual nesse contexto. É extensão do controle anterior que evita buscas custosas por estruturas; não interpretar como desativação global de mapas em jogo.
 - Chamadas repetidas de geração de loot passam a reutilizar resultados em vez de repetir o trabalho, incluindo a análise de loot tables no carregamento do mundo pelo Ars Nouveau. O inventário físico contém Ars Nouveau 5.13.1, portanto é uma superfície de desempenho concreta. Não inferir escopo ou tempo de vida do cache além da nota publicada.
 
-**Gate de atualização:** Cupboard, addons Loot Integrations, Lootr, LootJS, Ars Nouveau, recursão e limites de loot, reload e isolamento do contexto de geração, aleatoriedade e distribuição de recompensas, map suppression e comparação de tempo de world load/MSPT. Não presumir que resultados reutilizados na análise equivalham a inventários compartilhados entre jogadores. A versão 4.9 não foi instalada ou analisada binariamente; nenhum teste de runtime executado. Cadeia pública pós-4.7 do alvo documentada, sem renomear o dossier ou alterar o snapshot físico.
+**Gate de atualização:** Cupboard, addons Loot Integrations, Lootr, Ars Nouveau, recursão e limites de loot, reload e isolamento do contexto de geração, aleatoriedade e distribuição de recompensas, map suppression e comparação de tempo de world load/MSPT. Não presumir que resultados reutilizados na análise equivalham a inventários compartilhados entre jogadores. A versão 4.9 não foi instalada ou analisada binariamente; nenhum teste de runtime executado. Cadeia pública pós-4.7 do alvo documentada, sem renomear o dossier ou alterar o snapshot físico.

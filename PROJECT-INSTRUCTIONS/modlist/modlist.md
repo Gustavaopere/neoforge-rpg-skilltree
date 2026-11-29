@@ -802,7 +802,7 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 004 | Acolyte : Iron's Spells 'n Spellbooks Addon | `acolyte-1.0.3.jar` | `1.0.3` | `Adventure and RPG + Magic + Mobs + Structures` | 22/09/2026 - 13:39 |
 | 005 | Additional Attributes | `additional_attributes-1.21.1-1.2.3.jar` | `1.2.3` | `Miscellaneous` | 22/11/2026 - 15:59 |
 | 006 | Advanced Core Info (ACI) | `AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar` | `1.6.0` Beta (instalação declarada; metadata não relida) | `API and Library` | 27/11/2026 - 15:28 |
-| 007 | Advanced Loot Info (ALI) | `AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar` | `2.6.0` (Beta; instalação declarada; metadata não relida) | `Addons + API and Library + Map and Information` | 27/11/2026 - 17:58 |
+| 007 | Advanced Loot Info (ALI) | `AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar` | `2.6.0` (Beta; instalação declarada; metadata não relida) | `Addons + API and Library + Map and Information` | 29/11/2026 - 09:08 |
 | 008 | Advancement Plaques [Neo/Forge] | `AdvancementPlaques-1.21.1-neoforge-1.6.8.jar` | `1.6.8` | `Cosmetic + Map and Information + Miscellaneous + Utility & QoL` | 22/09/2026 - 13:40 |
 | 009 | SnackPirate's Aeromancy Additions | `aero_additions-1.2.8.jar` | `1.2.8` | `Addons + Magic` | 22/09/2026 - 13:40 |
 | 010 | Aeronautics Camera Sync | `aero_cam_sync-1.4.0.jar` | `1.4.0` | `Addons + Cosmetic + Create` | 22/09/2026 - 13:40 |
@@ -988,7 +988,7 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 191 | Create:LazyTick | `CreateLazyTick-2.6.25-6.0.10-neoforge-1.21.1.jar` | `2.6.25-6.0.10` | `Addons + Bug Fixes + Create` | 18/11/2026 - 08:01 |
 | 192 | Create: Liquid Fuel | `createliquidfuel-3.0.0-1.21.1.jar` | `3.0.0-1.21.1` | `Addons + API and Library` | 24/09/2026 - 00:20 |
 | 193 | Create: Mechanical Companion | `createmechanicalcompanion-1.9-neoforge-1.21.1.jar` | `1.9 (artefato/publicação); metadata runtime vazia` | `Addons + Adventure and RPG + Create + Mobs + Technology` | 24/09/2026 - 00:20 |
-| 195 | Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.0.0.jar` | `3.0.0` | `Automation + Create + Energy, Fluid, and Item Transport + Processing` | 22/11/2026 - 07:42 |
+| 195 | Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.0.0.jar` | `3.0.0` | `Automation + Create + Energy, Fluid, and Item Transport + Processing` | 29/11/2026 - 09:08 |
 | 196 | Create Missiles | `createmissiles-1.0.3+neoforge-1.21.1.jar` | `1.0.3` | `Addons + Create + Map and Information + Structures + Technology` | 24/09/2026 - 00:20 |
 | 197 | Create Nuclear | `createnuclear-2.0.2-neoforge.jar` | `2.0.2` | `Addons + Create + Energy + Ores and Resources + Technology` | 22/11/2026 - 19:29 |
 | 198 | Create: Ornithopter Glider | `createornithopterglider-1.2.0-1.21.1.jar` | `1.2.0-1.21.1 (runtime/filename); publicação 1.2.0+1.21.1` | `Addons + Armor, Tools, and Weapons + Create + Player Transport + Utility & QoL` | 23/10/2026 - 15:15 |
@@ -1167,13 +1167,13 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 377 | Epic Fight x Better Lock On: Movement & Camera Fixes | `lockonmovementfix-neoforge-1.0.2.jar` | `1.0.2` | `Addons + Bug Fixes + Utility & QoL` | 25/09/2026 - 11:24 |
 | 378 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | `1.8.2` | `API and Library` | 25/09/2026 - 11:24 |
 | 379 | Loot Journal: Pickup Notifier [Forge Edition] | `loot_journal-neoforge-1.21.1-6.2.1.jar` | `6.2.1` | `Adventure and RPG + Cosmetic + Utility & QoL` | 25/09/2026 - 11:24 |
-| 380 | Loot Integrations | `lootintegrations-1.21.1-4.7.jar` | `4.7` | `Adventure and RPG + Server Utility` | 18/11/2026 - 08:01 |
+| 380 | Loot Integrations | `lootintegrations-1.21.1-4.7.jar` | `4.7` | `Adventure and RPG + Server Utility` | 29/11/2026 - 09:08 |
 | 381 | Loot Integrations: L_Ender 's Cataclysm | `lootintegrations_cataclysm-1.2.jar` | `1.2 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 11:24 |
 | 382 | Loot Integrations: Ice and Fire | `lootintegrations_iceandfire-1.2.jar` | `1.2` | `Addons + Structures` | 25/09/2026 - 12:00 |
 | 383 | Loot Integrations: Integrated Dungeons, Villages & Strongholds & Cataclysm | `lootintegrations_integrated-1.5.jar` | `1.5 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 12:00 |
 | 384 | Loot Integrations: Randomized Loot Compatibility | `lootintegrations_vanilla-1.7.jar` | `1.7 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 12:00 |
 | 385 | Yung Structures Addon for Loot Integrations | `lootintegrations_yungs-1.6.jar` | `1.6 (distribuição); metadata interna 1` | `Addons + Adventure and RPG + Structures` | 25/09/2026 - 12:00 |
-| 387 | Lootr (Forge & NeoForge) | `lootr-neoforge-1.21.1-1.11.38.125.jar` | `1.21.1-1.11.38.125` | `Server Utility + Structures` | 25/09/2026 - 12:00 |
+| 387 | Lootr (Forge & NeoForge) | `lootr-neoforge-1.21.1-1.11.38.125.jar` | `1.21.1-1.11.38.125` | `Server Utility + Structures` | 29/11/2026 - 09:08 |
 | 388 | Lychee (Neo/Forge) | `Lychee-1.21.1-NeoForge-6.7.0.jar` | `6.7.0+neoforge` | `Utility & QoL` | 17/11/2026 - 18:47 |
 | 389 | Malum | `malum-1.21.1-1.8.2.jar` | `1.8.2` | `Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources + World Gen` | 25/09/2026 - 12:00 |
 | 390 | Max Health Fix | `maxhealthfix-neoforge-1.21.1-21.1.4.jar` | `21.1.4` | `Adventure and RPG + Armor, Tools, and Weapons + Bug Fixes + Server Utility + Utility & QoL` | 25/09/2026 - 12:00 |
@@ -1242,11 +1242,11 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 454 | Create: Power Grid | `powergrid-mc1.21.1-0.6.1.jar` | `0.6.1` | `Addons + Create + Energy + Technology` | 26/09/2026 - 03:23 |
 | 455 | Presence Footsteps (NeoForge) | `PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar` | `1.21.1-1.12.0-beta.1` | `Cosmetic + Utility & QoL` | 26/09/2026 - 03:23 |
 | 456 | Prickle | `prickle-neoforge-1.21.1-21.1.11.jar` | `21.1.11` | `API and Library + Server Utility + Utility & QoL` | 26/09/2026 - 03:24 |
-| 458 | Productive Metalworks | `productivemetalworks-1.21.1-1.15.1.jar` | `1.21.1-1.15.1` | `Ores and Resources + Processing` | 26/09/2026 - 03:24 |
+| 458 | Productive Metalworks | `productivemetalworks-1.21.1-1.15.1.jar` | `1.21.1-1.15.1` | `Ores and Resources + Processing` | 29/11/2026 - 09:08 |
 | 459 | Prometheus | `prometheus-neoforge-1.21-1.2.5.jar` | `1.2.5` | `Adventure and RPG + API and Library + Cosmetic + Utility & QoL` | 17/11/2026 - 18:55 |
 | 460 | Create: Protection Pixel | `protection_pixel-2.2.1-neoforge-1.21.1.jar` | `2.2.1` | `Adventure and RPG + Armor, Tools, and Weapons + Create + MCreator` | 26/09/2026 - 03:24 |
 | 461 | Puddles & Floods | `puddleflood-1.1.5+1.21.1-neoforge.jar` | `1.1.5` | `Cosmetic` | 26/09/2026 - 03:24 |
-| 463 | Pufferfish's Attributes [Fabric & Forge & NeoForge] | `puffish_attributes-0.8.4-1.21-neoforge.jar` (basename corroborado; ficha individual CF não recuperada) | `0.8.4` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library + Utility & QoL` | 27/11/2026 - 15:28 |
+| 463 | Pufferfish's Attributes [Fabric & Forge & NeoForge] | `puffish_attributes-0.8.4-1.21-neoforge.jar` (basename corroborado; ficha individual CF não recuperada) | `0.8.4` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library + Utility & QoL` | 29/11/2026 - 09:08 |
 | 465 | Punchy! - First person animations | `punchy-2.7e-neoforge-1.21.1.jar` | `2.7e` | `API and Library + Cosmetic + Map and Information` | 17/11/2026 - 22:03 |
 | 466 | Epic Fight X Punchy! Neo | `punchy_epicfight_neoforge.jar` | `1.0.0` | `Addons` | 27/09/2026 - 16:30 |
 | 467 | Puzzles Lib | `PuzzlesLib-v21.1.60-mc1.21.1-NeoForge.jar` | `21.1.60` | `API and Library` | 17/11/2026 - 17:09 |
@@ -1264,7 +1264,7 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 479 | Reliquified L_Ender 's Cataclysm | `reliquified_lenders_cataclysm-1.21.1-0.1.1.jar` | `0.1.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 27/09/2026 - 17:03 |
 | 480 | Resourceful Config | `resourcefulconfig-neoforge-1.21-3.0.11.jar` | `3.0.11` | `API and Library` | 27/09/2026 - 17:03 |
 | 481 | Resourceful Lib | `resourcefullib-neoforge-1.21-3.0.12.jar` | `3.0.12` | `API and Library` | 27/09/2026 - 17:03 |
-| 482 | Rhino | `rhino-2101.2.8-build.91.jar` | `2101.2.8-build.91` | `API and Library` | 27/09/2026 - 17:33 |
+| 482 | Rhino | `rhino-2101.2.8-build.91.jar` | `2101.2.8-build.91` | `API and Library` | 29/11/2026 - 09:08 |
 | 483 | Ritchie's Projectile Library | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` | `2.1.2` | `API and Library` | 27/09/2026 - 17:33 |
 | 484 | Create: Rubberworks | `rubberworks-neoforge-1.21.1-1.1.4.jar` | `1.1.4` | `Addons + Create` | 27/09/2026 - 17:33 |
 | 485 | Sable Dynamic Lights (Create: Dynamic Lights fork) | `sable-dynamic-lights-1.21.1-2.0.1.jar` | `2.0.1` | `Cosmetic + Create` | 27/09/2026 - 17:33 |

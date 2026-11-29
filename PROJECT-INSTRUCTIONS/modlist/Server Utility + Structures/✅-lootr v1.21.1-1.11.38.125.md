@@ -36,7 +36,7 @@
 - A modlist física é a autoridade de presença e versão; CurseForge e o source pinado são usados para explicar comportamento.
 ## 2. Papel funcional no pack
 Lootr altera a **semântica de acesso a containers de loot de estruturas**, criando inventários de loot separados por jogador. O próprio metadata do projeto resume o objetivo como gerar loot único para cada jogador que abre um container.
-Isso significa que Lootr não é a camada que decide primariamente **quais itens** entram em uma loot table. Seu domínio é a instância/acesso/persistência do container por jogador. No pack, isso o diferencia dos mod Loot Integrations, que atua sobre composição e transformação de loot tables.
+Isso significa que Lootr não é a camada que decide primariamente **quais itens** entram em uma loot table. Seu domínio é a instância/acesso/persistência do container por jogador. No pack, isso o diferencia do mod Loot Integrations, que atua sobre composição e transformação de loot tables.
 ## 3. Modelo de dados e persistência
 O source 1.11.38.125 confirma `LootrSavedData extends SavedData` como parte central da persistência.
 Por container/dado associado, `LootrSavedData` mantém:
@@ -94,7 +94,7 @@ O config separa opções client-only para texturas vanilla, novas texturas e par
 Lootr é especialmente relevante em multiplayer. Como os inventários são indexados por UUID, dois jogadores podem obter loot próprio a partir do mesmo ponto estrutural. Isso melhora justiça de exploração, mas **multiplica a oferta econômica potencial** de loot raro conforme o número de jogadores que visitam a estrutura.
 Para balanceamento do pack, qualquer item de progressão inserido por Loot Integrations deve ser avaliado considerando essa multiplicação por jogador, não apenas a frequência da loot table original.
 ## 8. Integrações e fronteiras de autoridade
-- **Loot Integrations:** alteram conteúdo/condições de loot; Lootr instancia e persiste acesso individual. São camadas complementares, não substitutas.
+- **Loot Integrations:** altera conteúdo/condições de loot; Lootr instancia e persiste acesso individual. São camadas complementares, não substitutas.
 - **Estruturas modded:** Lootr depende de reconhecer/convertir containers e loot tables; as blacklists e `problematic_loot_tables` existem justamente para exceções.
 - **Fake players / automação:** há regra própria para quebra por fake player e o código evita preencher loot de jogador real no mesmo caminho para fake player; automações que interagem com containers devem ser testadas.
 - **Spawn protection/world border:** possuem tratamento configurável e podem mudar o resultado de acesso/conversão.
