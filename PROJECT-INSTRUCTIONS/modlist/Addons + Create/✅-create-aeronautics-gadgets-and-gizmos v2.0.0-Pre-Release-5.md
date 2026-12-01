@@ -1,3 +1,27 @@
+# Create Aeronautics: Gadgets & Gizmos — 2.0.0-Pre-Release-5
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create Aeronautics: Gadgets & Gizmos
+- **Arquivo JAR instalado (declarado):** `gadgets-and-gizmos-bundled-2.0.0-Pre-Release-5.jar`
+- **Versão instalada declarada:** `2.0.0-Pre-Release-5` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #298 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Create.
+- **Atualização/Status:** `1.2.2` → `2.0.0-Pre-Release-5`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** publicações e deltas documentados, com limites descritos abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/9324082
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+**Canal selecionado: CurseForge**, por declaração de atualização nesse aplicativo. Último arquivo listado no projeto 1537945: Pre-Release-5 de 25/10/2026, classificado Release apesar do nome. Não promover 2.0.0–2.0.3 do Modrinth como instalação CurseForge; elas continuam pesquisa upstream histórica. Reutilizada a auditoria individual existente das publicações 1.2.3–1.2.10 e betas/pre-releases 2.0 até PR5, preservada abaixo, incluindo 1.2.9 alpha insegura, linhas paralelas e migração major. **Breaking:** Get/Set Data exigem reconfiguração manual dos grafos; validar migração, UUIDs, permissões e persistência em cópia do save. PR5: configurações G&G acessíveis junto ao Create, export Digisable para schematics da instância, correções de crash Advanced Data Link, shaders/Distant Horizons, render occlusion de displays/câmeras; Vector/Aileron Bearing ganham controle de thrusters por Lua e repasse de FE/fluidos; Worker Pod e automação ainda experimental. ACC recebe alvos dinâmicos, correções de compartilhamento no dedicado, metadados de grafos, canvas e PID, documentação/atalhos, novos nodes Display Link, conversão angular/unidades, integração Power Grid em Get/Set Data e Smart Battery, correções de containers/manifests. Ship Control Module altera Hover para compensação de gravidade sem lock Y, melhora tráfego/pathfinding e referenciais de yaw/pitch/roll; Ship Dock com rotas spline, filas e docking automático; câmeras wireless; Thruster Dye Applicator permite presets de cor/gradiente; CC:Tweaked expõe peripherals via ACC. Smart Tablet desativado por default, displays WIP, bug visual Scissor Piston, texturas provisórias. Não presumir integração Power Grid/CC:Tweaked se ausentes, nem mudanças posteriores exclusivas de Modrinth. Create 6.0.10, Aeronautics 1.3.3, Sable 2.0.5 e Propulsion Simulated 2.0 são referências documentais do pack; mínimos do novo manifesto e JarJar não inspecionados. QA de grafos, docking, controller authority, multiplayer e redstone/physics pendente.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # Create Aeronautics: Gadgets & Gizmos
 
 ## Propriedades do registro

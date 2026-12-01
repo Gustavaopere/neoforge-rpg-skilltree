@@ -1,3 +1,27 @@
+# LDLib — 2.2.48
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** LDLib
+- **Arquivo JAR instalado (declarado):** `ldlib2-neoforge-1.21.1-2.2.48-all.jar`
+- **Versão instalada declarada:** `2.2.48` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #370 (preservada).
+- **Categoria CurseForge / pasta:** API and Library + Utility & QoL.
+- **Atualização/Status:** `2.2.47` → `2.2.48`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** publicações e deltas documentados, com limites descritos abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/ldlib/files/9866424
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+2.2.48 (28/11): seleção múltipla por marquee/drag, operações em lote e renomeação inline ampliada no resource views/asset browser. TransformGizmo permite increments de snap para tradução, escala e rotação (`snapTranslate`, `snapScale`, `snapRotate`). Corrige clipping indevido de filhos com overflow visível sob opacity <1, relayout repetitivo de tamanhos adaptativos em textos/scrollers, toggle de graph panel colapsado por código e inversão yaw/pitch de câmeras animadas. Selecionado artefato principal `-all.jar` (mesma variante da baseline), não o adicional sem -all nem sources.jar. KilaGraph #357 21.1.0.17 com mínimo histórico >=2.2.33 permanece numericamente satisfeito; não atesta ABI. Testar edição/undo, layout, graphs, persistência, RPC e consumers Photon/KilaGraph; metadata/JarJar não relidos.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # LDLib — 2.2.47
 
 ## Propriedades vigentes — 27/11/2026

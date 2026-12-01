@@ -1,3 +1,27 @@
+# Moonlight Lib — 1.21.1-3.9.0
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Moonlight Lib
+- **Arquivo JAR instalado (declarado):** `moonlight-1.21.1-3.9.0-neoforge.jar`
+- **Versão instalada declarada:** `1.21.1-3.9.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #407 (preservada).
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** `1.21.1-3.8.5` → `1.21.1-3.9.0`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** alvo e notas públicas confirmados; fixes genéricos não individualizados; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/selene/files/9933423
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+3.9.0 (30/11): amplia API/helpers compartilhados, incluindo utilitário para mods que implementam vento; demais correções citadas genericamente sem individualização. Catálogo CF aponta 3.8.5 (23/11) como predecessor NeoForge 1.21.1; nenhuma distribuição 3.8.6–3.8.x encontrada. Não atribuir mecânica de vento global ou IDs/configs específicos a partir de nota genérica. Source upstream e metadata exata não vinculados à build nesta revisão. Amendments #026 1.21-2.3.2 foi sincronizado; Moonlight agora atualizado documentalmente, mas mínimo exato requerido por Amendments/Supplementaries/Every Compat não demonstrado. Regressar assets, configs, registries, villager AI, reload, client/dedicated e consumidores.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # Moonlight Lib — 1.21.1-3.8.5
 
 ## Propriedades vigentes — 27/11/2026

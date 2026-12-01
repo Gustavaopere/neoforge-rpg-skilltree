@@ -1,3 +1,27 @@
+# AzureLib — 3.2.10
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** AzureLib
+- **Arquivo JAR instalado (declarado):** `azurelib-neo-1.21.1-3.2.10.jar`
+- **Versão instalada declarada:** `3.2.10` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #061 (preservada).
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** `3.2.9` → `3.2.10`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** publicações e deltas documentados, com limites descritos abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/azurelib/files/9880523
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+3.2.10 (29/11/2026): adiciona colisores de hitboxes de bones sólidos e plataformas unidirecionais, transporte/rotação de riders e proteção de borda ao agachar. `AzHitbox.Builder#platform()`/`#solid()`, `AzHitboxCollider.NONE/SOLID/PLATFORM`; default NONE preserva comportamento anterior. `AzHitboxHolder#canCollideWithHitbox` seleciona entidades e `#shouldRotateHitboxRiders` controla rotação; colisão por AABB mundial, não por volume inclinado exato. Flag opt-in `azurelib:clip_uvs` recorta quads que extrapolam a textura no bake; `ModelProperties.clipUvs`, `GeoQuad#clipToTexture` e overload `AzBakedModelFactory#buildQuads`. `AzEmissiveMapLayer` oferece emissão de intensidade variável por mapa grayscale, com animação/interpolação, seleção dinâmica de textura e múltiplas camadas independentes; custom RGBA glow direto e glowmask legado preservado. Corrige timing de frames repetidos/durações variáveis, índices/durações inválidos, uploads forçados e attachments stale após reload; cache usa par base/mapa. Construtores antigos preservados segundo autor, não prova ABI completa. Relevância para modelos de criaturas, plataformas animadas, combate e efeitos visuais; não inferir colisão server-authoritative de um consumidor sem teste. QA: riders, sneak, colisão inclinada, dedicated, Epic Fight/Better Combat, render layers, shaders e F3+T. Nenhum novo requisito mínimo de metadata confirmado; manter NeoForge/Java e consumers auditados anteriormente.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # AzureLib — v3.2.9
 
 ## Estado documental vigente — 27/11/2026

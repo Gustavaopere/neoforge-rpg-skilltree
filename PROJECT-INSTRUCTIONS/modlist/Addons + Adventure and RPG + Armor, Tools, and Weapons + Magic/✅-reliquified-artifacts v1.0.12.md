@@ -1,3 +1,27 @@
+# Reliquified Artifacts — 1.0.12
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Reliquified Artifacts
+- **Arquivo JAR instalado (declarado):** `reliquified_artifacts-1.21.1-1.0.12.jar`
+- **Versão instalada declarada:** `1.0.12` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #477 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic.
+- **Atualização/Status:** `1.0.8` → `1.0.12`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** publicações e deltas documentados, com limites descritos abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts/files/9932188
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Todas as quatro publicações são Beta NeoForge 1.21.1. **[1.0.9](https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts/files/9143545)** (12/10): compatibilidade Artifacts 13.2.5 corrigida. **[1.0.10](https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts/files/9918272)** (29/11): adapta-se a Relics 0.12.12 e à progressão reformulada, stacking de relics e synergy stats, cooldown Umbrella por cópia, remoção de equip em slots Accessories, tradução pt_BR revisada. **[1.0.11](https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts/files/9929998)** (30/11): Plastic/Novelty Drinking Hats compartilham grupo; cooldown shield/bounce de Umbrella separado; corrige crédito Fortune Lucky Scarf quando drops vazios/cancelados, Tremor Shock Pendant com várias cópias, XP/stats para todos Pickaxe Heaters que acionaram smelting. **1.0.12 (30/11)**: corrige rolls invertidos de stats, compat Helium Flamingo com Second Wind/Personality/ParCool e render first-person de Curios equipados. Relics #474 0.12.13 (lote anterior) possui novo sistema de progressão e stacking; compat com .12 publicada, exatidão de mínimo/ABI com .13 não demonstrada. Artifacts e Relics required no projeto; Curios equip lifecycle; não presumir Accessories como suportado. Não duplicar efeitos/XP nativos em perks. Testar migração, rank/locks/shatter, grupos e sinergias, slots, canceled drops, cooldowns, multiplayer e regressão dos addons.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # Reliquified Artifacts
 
 > **Autoridade física atual — 27/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física **#477**: JAR `reliquified_artifacts-1.21.1-1.0.8.jar`, mod id `reliquified_artifacts`, runtime `1.0.8`, SHA-1 `00ad43d5a1aa287fd0084bc3b48546821494ff80`. A autoridade física atual também confirma Artifacts `13.2.5`, Relics `0.12.8`, Curios `9.5.1+1.21.1` e Sophisticated Backpacks `3.26.3`; referências históricas a Artifacts `13.2.3` / Sophisticated Backpacks `3.26.2` permanecem preservadas abaixo como conteúdo do Notion.

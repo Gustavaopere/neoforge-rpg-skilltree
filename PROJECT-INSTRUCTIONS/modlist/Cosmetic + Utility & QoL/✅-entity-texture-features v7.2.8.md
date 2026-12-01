@@ -1,3 +1,27 @@
+# [ETF] Entity Texture Features - [Fabric & Forge] — 7.2.8
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** [ETF] Entity Texture Features - [Fabric & Forge]
+- **Arquivo JAR instalado (declarado):** `entity_texture_features-7.2.8-1.21-neoforge.jar` (identidade da release oficial Modrinth; basename/CF ID corroborados por manifestos, página individual CF inacessível)
+- **Versão instalada declarada:** `7.2.8` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #256 (preservada).
+- **Categoria CurseForge / pasta:** Cosmetic + Utility & QoL.
+- **Atualização/Status:** `7.2.1` → `7.2.8`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** cadeia anterior reaproveitada; .8 confirmada pelo Modrinth oficial, página CF individual inacessível; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://modrinth.com/mod/entitytexturefeatures/version/POS2TzMU
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Reutilizada auditoria existente de 7.2.2–7.2.6: campo id em NBT (.2); isolamento de render state e francês (.3); shoulder parrots e propriedades usingShaders/resourcepack (.4); menos alocações (.5); testes de NBT por entidade mais rápidos (.6). 7.2.7 (03/11): revisão anterior registra correções de versões posteriores e traduções, sem delta funcional específico 1.21.1 confirmado. **7.2.8 (29/11)**: [release oficial Modrinth NeoForge 1.21–1.21.1](https://modrinth.com/mod/entitytexturefeatures/version/POS2TzMU) e [catálogo CF](https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric/files/all?page=1&pageSize=20&version=1.21.1); arquivo CF 9883831 corroborado por manifestos de modpacks (https://modpacks.ch/modpacks/1840917/patikerealismlus), página individual CF inacessível durante consulta, não alegar leitura direta. Correções em skin tool e crash com Skin Shuffle antigo (funcionalidade pode continuar incompleta), vazamento com skull piles de Amendments, transparência de skins antigas 64x32, carregamento de player skin features; leitura NBT de listas indexadas e falhas de propriedades que repetiam logs por frame, texto não inglês em .properties, name formatado e biomas datapack com IDs aninhados; restabelece EMF texture overrides após erro de render emissive/enchanted, corrige níveis de profissão villager. Fixes explicitamente 1.21.5+/1.21.9+/26.x não devem ser projetados para 1.21.1. Client-only, QA com EMF (item 45), Sodium beta.3, Iris, Amendments 2.3.2 e packs. Sem medição de desempenho nem metadata nova.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # Entity Texture Features
 
 > **Autoridade física atual — 24/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#256**: JAR `entity_texture_features-7.2.1-1.21-neoforge.jar`, mod id `entity_texture_features`, runtime `7.2.1`, SHA-1 `908d09263709193b918fdc9ca0d79c9d90c4a531`.

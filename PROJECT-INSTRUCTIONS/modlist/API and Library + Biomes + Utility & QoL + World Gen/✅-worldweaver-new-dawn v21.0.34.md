@@ -1,3 +1,27 @@
+# WorldWeaver: New Dawn — 21.0.34
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** WorldWeaver: New Dawn
+- **Arquivo JAR instalado (declarado):** `worldweaver-21.0.34.jar` (basename corroborado por fonte secundária; arquivo individual CF não recuperado)
+- **Versão instalada declarada:** `21.0.34` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #572 (preservada).
+- **Categoria CurseForge / pasta:** API and Library + Biomes + Utility & QoL + World Gen.
+- **Atualização/Status:** `21.0.31` → `21.0.34`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** alvo confirmado; auditoria parcial da revisão .34, sem certificação integral do delta; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar seção vigente abaixo; divergências não bloqueiam sincronização documental. Mínimos exatos não inferidos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge/files/all
+- **Procedência:** declaração do usuário, publicação oficial e evidências qualificadas abaixo; sem novo SHA ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Catálogo oficial do projeto 1422284 identifica 21.0.34 Release para NeoForge 1.21.1 em 30/11, após .33 da mesma data. O basename é corroborado por catálogo secundário https://www.maikuai.net/mod/worldweaver-neoforge?channel=release ; página individual CF/file ID e metadata do JAR não recuperados, não afirmar leitura oficial direta do filename. **21.0.32 (22/11)**: [Modrinth](https://modrinth.com/mod/worldweaver-neoforge/version/21.0.32) e [commit 9b530ba](https://github.com/Reijin2312/WorldWeaver-New-Dawn/commit/9b530baf2d5ce5e543f5f919224a591ace037380), version bump .31→.32: presets custom preservam Overworld, recebem Nether/End BetterX completos; corrige seleção de End biomes e pequenas ilhas, determinismo entre restarts, compat Cobblemon/datapacks; ordenação determinística por ID, filtragem de pesos positivos e evita usar tag genérica is_end como categoria de terreno. **21.0.33 (30/11)**: [commit b5f6929](https://github.com/Reijin2312/WorldWeaver-New-Dawn/commit/b5f69299109100b2536ae9ae8c73b1589b9eda46), version bump .32→.33, listener LevelEvent.Load LOWEST reconstrói índice memoizado de placed features após Terra-Diffusion, somente ServerLevel com mod presente e generator compatível. **21.0.34 (30/11)**: alvo oficial confirmado, porém não localizado changelog específico, commit que eleva .33→.34 ou comparação binária; branch master consultada permanece em .33 no último commit funcional identificado. Não atribuir à .34 mudanças da .33 nem declarar auditoria integral dessa revisão. Certificação histórica preservada com lacuna explícita. BCLib 21.0.31, BetterEnd/BetterNether/WunderLib são stack relacionado; não inferir novos mínimos, Biolith/Terra-Diffusion condicionais. Testar presets, seeds/restart, biomas/end/nether, fronteiras de chunks, save/backup e compat de worldgen.
+
+## Histórico documental preservado
+
+> O material abaixo corresponde a snapshots/auditorias anteriores. Afirmações de instalação, status, mecânicas, dependências e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da nova versão.
+
 # WorldWeaver: New Dawn — 21.0.31 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente — declaração do usuário de 22/11/2026:** `21.0.25` → **`21.0.31`**, NeoForge 1.21.1; JAR oficialmente publicado `worldweaver-21.0.31.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge/files/9490293)). Arquivo real local, SHA e metadata não relidos. Posição física histórica #572.
