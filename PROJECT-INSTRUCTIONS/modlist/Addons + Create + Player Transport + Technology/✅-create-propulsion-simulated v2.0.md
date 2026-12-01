@@ -1,4 +1,32 @@
-# Create Propulsion: Simulated
+# Create Propulsion: Simulated — 2.0
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create Propulsion: Simulated
+- **Arquivo JAR instalado (declarado):** `createpropulsion-2.0.jar`
+- **Versão instalada declarada (Minecraft 1.21.1 / NeoForge):** `2.0` — Release.
+- **Categoria CurseForge / pasta:** Addons + Create + Player Transport + Technology
+- **Ordem física histórica:** #200 (preservada).
+- **Estado no pack:** versão confirmada pela declaração do usuário; sem leitura do binário local.
+- **Estado da pesquisa:** cadeia de publicações e deltas oficiais documentados; metadata e QA pendentes.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated/files/9879806).
+- **Dependências / compatibilidade / riscos:** NeoForge >=21.1.228; Sable >=2.0.6 (índice #486: 2.0.5, dependência aguardando sincronização documental; não bloqueia). Create 6.0.10 e Aeronautics 1.3.3 documentados; intervalos exatos adicionais não extraídos. Integrações opcionais de combustível e CC:Tweaked conforme changelog.
+- **Atualização/Status:** Atualização documental para 2.0. Sem homologação em jogo.
+- **Procedência:** declaração do usuário e publicação oficial; JAR local, hash e metadata novos não inspecionados.
+
+## Auditoria incremental
+
+A lista oficial não mostra release intermediária entre 1.1.5 (23/07) e 2.0 (28/11). A 2.0 reorganiza config e deprecia Tilt Adapter/Advanced Tilt Adapter: blocos existentes deixam de funcionar. Wing e Tempered Wing deixam de ser fabricáveis; usar Copycat Wings. CC:Tweaked muda métodos kN para pN. 
+- Novos componentes: RCS Thrusters simples/quádruplos sem custo básico de combustível/energia, hidrazina opcional de boost, Lidar configurável até 64 blocos, Hydropump FE, tubos de platina, Vector Core (força no centro de massa), Hush Kit (redução sonora de 70%), asas simétricas, Activation Link, três casings de platina e Super Bucket criativo.
+- Propulsão: plumes shader/partículas tingíveis e luz opcional, colisão/curvatura configuráveis; rebalanceamento de força e combustão sólida contínua com alimentação por hatch; vetorização, torque, obstrução, performance e precisão de consumo revisados.
+- Economia e automação: receitas rebalanceadas, crushed platinum e processamento de Scorchia; transmissão redstone, colocação por deployer, limite de cabos por rede, Ponder/tooltips e aba criativa. Compat de fuels amplia providers industriais; Pocket Sized/Astronautics e novas APIs/periféricos CC (ships, links, matrizes/quaternions). Não assumir que providers opcionais estão instalados.
+- Config: habilitação individual de itens/APIs/periféricos, worldgen opcional, limite de velocidade/drag e limites criativos. Fixes de partículas em estruturas móveis, multiblocos, sync de combustível, geração de platina singleplayer, Liquid Burners (lado/eficiência), persistência térmica/schematic, thermostat, Stirling stress, redstone, drops, Copycat Wing stress/Propeller Bearing, fluidos quebrando thrusters, dados de tanks/vessels e assets.
+- QA: backup, revisão da configuração, migração dos adapters e asas, débito único de recurso/força, limites de rede, Sable/Power Loader e integração de Gadgets & Gizmos. A 1.1.5 abaixo é baseline histórica; remover KubeJS Create do perfil não elimina receitas data-driven nativas.
+
+## Histórico documental preservado
+
+> Todo conteúdo abaixo antecede 01/12/2026; versões, hashes, presença de providers e gates de promoção referem-se aos snapshots anteriores. Prevalecem os metadados vigentes e deltas acima; não atribuir comportamentos históricos revogados à versão atual.
+
 
 > **Autoridade física atual — 24/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#200**: JAR `createpropulsion-1.1.5.jar`, mod id `createpropulsion`, runtime `1.1.5`, SHA-1 `928e9428ee92d07426c296b04a7fffb1e737e290`.
 

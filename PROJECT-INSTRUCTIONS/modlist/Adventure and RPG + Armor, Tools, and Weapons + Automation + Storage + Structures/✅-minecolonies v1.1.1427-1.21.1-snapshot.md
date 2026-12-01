@@ -1,4 +1,27 @@
-# MineColonies — 1.1.1426-1.21.1-snapshot
+# MineColonies — 1.1.1427-1.21.1-snapshot
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** MineColonies
+- **Arquivo JAR instalado (declarado):** `minecolonies-1.1.1427-1.21.1-snapshot.jar`
+- **Versão instalada declarada (Minecraft 1.21.1 / NeoForge):** `1.1.1427-1.21.1-snapshot` — Beta.
+- **Categoria CurseForge / pasta:** Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures
+- **Ordem física histórica:** #395 (preservada).
+- **Estado da pesquisa:** publicação, changelog/delta e requisitos documentados; metadata e QA pendentes.
+- **Estado no pack:** instalação confirmada por declaração do usuário, não inspeção do JAR local.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9941220).
+- **Dependências / compatibilidade / riscos:** Requisitos publicados: Structurize >=1.0.837-1.21.1-snapshot (#529 1.0.840), MultiPiston >=1.2.51-1.21.1-snapshot (#413 1.2.58), BlockUI >=1.0.199-1.21.1-snapshot (#080 1.0.212), Domum Ornamentum >=1.0.223-snapshot (#224 1.0.236). Opcionais JEI >=19.19.6.235, JourneyMap >=1.21.1-6.0.0-beta.29, Dynamic Trees >=1.5.0-BETA07. Núcleos numéricos documentados atendem os pisos; sem homologação ABI ou comparador de qualifier. Addons aguardam lotes próprios.
+- **Atualização/Status:** atualizado documentalmente para 1.1.1427-1.21.1-snapshot; sem homologação em jogo.
+- **Procedência:** declaração do usuário + fontes oficiais; SHA e metadata binária não verificados.
+
+## Auditoria incremental
+
+1.1.1426 → 1.1.1427, Beta de 01/12/2026, única publicação posterior localizada no catálogo 1.21.1 NeoForge. Changelog da snapshot registra PR [#11906](https://github.com/ldtteam/minecolonies/pull/11906): correção da cor do botão no hover. Não inferir alterações de AI, recipes ou colagem nesta build. Requisitos publicados permanecem os mesmos. QA UI de botões e regressão geral da colônia, inclusive addons; o contrato runtime do RPG não foi alterado.
+
+## Histórico documental preservado
+
+> Todo conteúdo abaixo antecede 01/12/2026; expressões de estado vigente e versões de dependências são históricas. Prevalecem os metadados acima.
+
 
 ## Propriedades vigentes — 27/11/2026
 

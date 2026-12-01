@@ -1,4 +1,33 @@
-# Ars Nouveau
+# Ars Nouveau — 5.14.0
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Ars Nouveau
+- **Arquivo JAR instalado (declarado):** `ars_nouveau-1.21.1-5.14.0.jar`
+- **Versão instalada declarada (Minecraft 1.21.1 / NeoForge):** `5.14.0` — Release.
+- **Categoria CurseForge / pasta:** Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Mobs
+- **Ordem física histórica:** #047 (preservada).
+- **Estado no pack:** versão confirmada pela declaração do usuário; sem leitura do binário local.
+- **Estado da pesquisa:** cadeia de publicações e deltas oficiais documentados; metadata e QA pendentes.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9924713).
+- **Dependências / compatibilidade / riscos:** Provider central do Ars; relações do arquivo 5.14.0 não enumeram dependências no CurseForge, não significa ausência de requisitos binários. Curios #211 9.6.1, GeckoLib #301 4.9.5 e Patchouli #438 93 documentados; confirmar manifesto exato e ABI de Ars Sable/Ars Elemental/Ars 'n' Spells. Ars Sable está no item 17.
+- **Atualização/Status:** Atualização documental para 5.14.0. Sem homologação em jogo.
+- **Procedência:** declaração do usuário e publicação oficial; JAR local, hash e metadata novos não inspecionados.
+
+## Auditoria incremental
+
+Cadeia oficial 5.13.1 → 5.13.2 → 5.13.3 → 5.13.4 → 5.13.5 → 5.14.0, todas Release NeoForge 1.21.1.
+- [5.13.2, 27/09](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/8993194): recuperação de itens não empilháveis via lectern/repository; busca CJK, Break usa picareta fallback (evita perda de Waystones/portas), custo augment/effect configurável e crash de preview lava.
+- [5.13.3, 03/10](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9052154): tags Sable de massa/volume, animação de receitas de glyphs, proteção de pathfinding próximo a subníveis.
+- [5.13.4, 03/11](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9423156): lectern evita TPS degradado em storage cheio, melhora inserção, respeita filter scrolls, corrige perda de itens por crafter/blocks externos e resize da UI; crash spellbook reintroduzido no menu styles; ritual containment raio 3 em vez de 5, limpeza render Planarium ao sair, Evaporate consulta waterlogged efetivo.
+- [5.13.5, 09/11](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9521184): interpolação rainbow, limites dos sliders de densidade, tint de bubble/breaking circle/sculk, Prestidigitation corrige cores de equipamentos e passa a funcionar em qualquer entidade viva com item equipado/segurado; orientação Pantomime corrigida.
+- [5.14.0, 30/11](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9924713): gradientes customizados de até 3 cores, slider/config para baixar spellbook em primeira pessoa, interação bem-sucedida não dispara feitiço, Spell Styles lista glyphs configuráveis. Turrets: mira touch consistente para glyphs de manipulação, orientações/posições e knockback corrigidos, Exchange, hitboxes, projéteis e fireworks na posição correta, rotação/animação/mira e orientação fake player com Place Block+Sensitive. Toss consulta inventários adjacentes múltiplos; animações nook/lily e bloqueio redstone do Potion Diffuser corrigidos.
+- QA prioritário: Storage Lectern cheio, automação de crafter e filtros, custos, Source/cast exactly-once, torres em Sable, direção fake player, interação segura e bridge mana; sem homologação runtime. Catálogo exato de registries 5.13.1 abaixo não foi recontado na 5.14.0.
+
+## Histórico documental preservado
+
+> Todo conteúdo abaixo antecede 01/12/2026; versões, hashes, presença de providers e gates de promoção referem-se aos snapshots anteriores. Prevalecem os metadados vigentes e deltas acima; não atribuir comportamentos históricos revogados à versão atual.
+
 
 > **Autoridade física atual — 22/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#47**: `ars_nouveau-1.21.1-5.13.1.jar`, mod id `ars_nouveau`, runtime `5.13.1`, SHA-1 `02782d071ee5fab3b5c4b8ced67b7e1748277dfd`.
 

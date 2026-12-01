@@ -1,4 +1,27 @@
-# Reese's Sodium Options — 2.2.7-beta.1+mc1.21.1
+# Reese's Sodium Options — 2.2.7-beta.2+mc1.21.1
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Reese's Sodium Options
+- **Arquivo JAR instalado (declarado):** `reeses-sodium-options-neoforge-2.2.7-beta.2-mc1.21.1.jar`
+- **Versão instalada declarada (Minecraft 1.21.1 / NeoForge):** `2.2.7-beta.2+mc1.21.1` — Beta.
+- **Categoria CurseForge / pasta:** Miscellaneous
+- **Ordem física histórica:** #473 (preservada).
+- **Estado da pesquisa:** publicação, changelog/delta e requisitos documentados; metadata e QA pendentes.
+- **Estado no pack:** instalação confirmada por declaração do usuário, não inspeção do JAR local.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9922679).
+- **Dependências / compatibilidade / riscos:** Template NeoForge e build do tag mc1.21.1-2.2.7-beta.2 exigem Sodium exatamente 0.8.14-beta.3+mc1.21.1; #512 ainda beta.2, dependência aguardando sincronização documental no item 14. Controlify opcional >=3.0.0; sodiumoptionsapi incompatível em qualquer versão. O registro histórico de Sodium Options API 1.0.10 precisa de reconciliação, não é veto documental.
+- **Atualização/Status:** atualizado documentalmente para 2.2.7-beta.2+mc1.21.1; sem homologação em jogo.
+- **Procedência:** declaração do usuário + fontes oficiais; SHA e metadata binária não verificados.
+
+## Auditoria incremental
+
+A publicação Beta de 30/11/2026 é a sucessora de beta.1; filename oficial usa -mc1.21.1, build/source deriva versão +mc1.21.1. A página individual não abriu integralmente, mas o resultado indexado do CurseForge identifica o basename e file ID; catálogo oficial e tag confirmam o alvo. O [compare oficial](https://github.com/FlashyReese/reeses-sodium-options/compare/mc1.21.1-2.2.7-beta.1...mc1.21.1-2.2.7-beta.2) foi lido por API GitHub: dois commits (b6f94a6 e 21466c1) e apenas build.gradle.kts alterado; MOD_VERSION beta.2, SODIUM_VERSION beta.3. Não há novo conteúdo de UI demonstrado. [Manifesto template](https://github.com/FlashyReese/reeses-sodium-options/blob/mc1.21.1-2.2.7-beta.2/neoforge/src/main/resources/META-INF/neoforge.mods.toml). QA: abrir opções, navegação, search, reset/undo, persistência, detectar incompatibilidade de provider sem confundir frontend com renderer.
+
+## Histórico documental preservado
+
+> Todo conteúdo abaixo antecede 01/12/2026; expressões de estado vigente e versões de dependências são históricas. Prevalecem os metadados acima.
+
 
 ## Propriedades vigentes — 27/11/2026
 

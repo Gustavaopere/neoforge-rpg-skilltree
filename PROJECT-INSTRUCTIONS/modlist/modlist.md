@@ -1,3 +1,13 @@
+## Sincronização documental — 01/12/2026 (itens 1–5)
+
+Instalação declarada; ordem física histórica preservada. Quatro bumps e uma revalidação; QA e metadata binária pendentes.
+
+- #200 Create Propulsion: Simulated: `1.1.5` → [`2.0`](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated/files/9879806). [Dossier](Addons%20%2B%20Create%20%2B%20Player%20Transport%20%2B%20Technology/%E2%9C%85-create-propulsion-simulated%20v2.0.md). Sable >=2.0.6; índice 2.0.5. Config/tilt/wing migration; QA pendente.
+- #473 Reese's Sodium Options: `2.2.7-beta.1+mc1.21.1` → [`2.2.7-beta.2+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9922679). [Dossier](Miscellaneous/%E2%9C%85-reeses-sodium-options%20v2.2.7-beta.2%2Bmc1.21.1.md). Sodium exato 0.8.14-beta.3; índice beta.2, item 14; conflito Sodium Options API a reconciliar.
+- #047 Ars Nouveau: `5.13.1` → [`5.14.0`](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9924713). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Mobs/%E2%9C%85-ars-nouveau%20v5.14.0.md). 5.13.2–.5 e 5.14.0 individualizadas; ABI/metadata pendentes.
+- #395 MineColonies: `1.1.1426-1.21.1-snapshot` → [`1.1.1427-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9941220). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1427-1.21.1-snapshot.md). Fix hover; requisitos publicados mantidos.
+- #135 Create: Blaze Burner Fuels: `1.0.2` → `1.0.2` ([catálogo](https://www.curseforge.com/minecraft/mc-mods/create-blaze-burner-fuels/files/all)). [Dossier](Automation%20%2B%20Create%20%2B%20Energy%20%2B%20Ores%20and%20Resources%20%2B%20Processing/%E2%9C%85-create-blaze-burner-fuels%20v1.0.2.md). Revalidado; nenhuma versão posterior localizada.
+
 
 
 ## Sincronização documental — 27/11/2026 (itens 8, 17, 43–50)
@@ -89,12 +99,12 @@ Instalação declarada pelo usuário, sem releitura física. Seis bumps e duas r
 
 Instalação declarada pelo usuário; JARs físicos e metadata interna não relidos. Posições originais preservadas. Gates antigos são históricos; linhas vigentes governam a versão declarada. Dependências e QA pendentes não bloqueiam a atualização documental.
 
-- #395 MineColonies: `1.1.1423-1.21.1-snapshot` → [`1.1.1426-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9800310). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1426-1.21.1-snapshot.md).
+- #395 MineColonies: `1.1.1423-1.21.1-snapshot` → [`1.1.1426-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9800310). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1427-1.21.1-snapshot.md).
 - #491 Sable: Ragdoll - Patch: `1.9` → [`1.9.2`](https://www.curseforge.com/minecraft/mc-mods/sable-ragdoll-patch/files/9770322). [Dossier](Bug%20Fixes/%E2%9C%85-sable-ragdolls-patch%20v1.9.2.md).
 - #520 Sophisticated Storage Create Integration: `0.1.21` → [`0.1.23`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration/files/9151604). [Dossier](Addons%20%2B%20Storage/%E2%9C%85-sophisticated-storage-create-integration%20v0.1.23.md).
 - #314 Hexalia: `1.3.7` → [`1.3.8.3`](https://www.curseforge.com/minecraft/mc-mods/hexalia/files/9819891). [Dossier](Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Mobs%20%2B%20World%20Gen/%E2%9C%85-hexalia%20v1.3.8.3.md).
 - #440 Petrolpark Library: `1.5.11` → [`1.5.13`](https://www.curseforge.com/minecraft/mc-mods/petrolpark-library/files/9725217). [Dossier](Addons%20%2B%20API%20and%20Library%20%2B%20Create/%E2%9C%85-petrolparks-library%20v1.5.13.md).
-- #473 Reese's Sodium Options: `2.2.3+mc1.21.1` → [`2.2.7-beta.1+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9804580). [Dossier](Miscellaneous/%E2%9C%85-reeses-sodium-options%20v2.2.7-beta.1%2Bmc1.21.1.md).
+- #473 Reese's Sodium Options: `2.2.3+mc1.21.1` → [`2.2.7-beta.1+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9804580). [Dossier](Miscellaneous/%E2%9C%85-reeses-sodium-options%20v2.2.7-beta.2%2Bmc1.21.1.md).
 - #295 Fancy World Animations: `1.2.31` → [`1.3.10`](https://www.curseforge.com/minecraft/mc-mods/fwa/files/9777751). [Dossier](Cosmetic/%E2%9C%85-fancy-world-animations%20v1.3.10.md).
 - #542 ThirstWasFixed: `2.1.6` → [`2.2.1`](https://www.curseforge.com/minecraft/mc-mods/thirstwasfixed/files/9201004). [Dossier](Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md).
 - #243 Ecliptic Seasons: `0.15.0-rc-3-1` → [`0.15.6.0.1`](https://www.curseforge.com/minecraft/mc-mods/ecliptic-seasons/files/all). [Dossier](Adventure%20and%20RPG%20%2B%20Cosmetic%20%2B%20Farming%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ecliptic-seasons%20v0.15.6.0.1.md).
@@ -851,7 +861,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 044 | Ars Elemental | `ars_elemental-1.21.1-0.7.11.3.jar` | `0.7.11.3` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 22/11/2026 - 15:25 |
 | 045 | Ars Hex Unity | `ars_hex-1.21.1-5.0.4b.jar` | `5.0.4b` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 17/11/2026 - 18:34 |
 | 046 | Ars 'n Spells | `ars_n_spells-3.4.3.jar` | `3.4.3` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Magic + Utility & QoL` | 27/11/2026 - 15:39 |
-| 047 | Ars Nouveau | `ars_nouveau-1.21.1-5.13.1.jar` | `5.13.1` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Mobs` | 19/09/2026 - 17:09 |
+| 047 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | `5.14.0` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Mobs` | 01/12/2026 - 16:00 |
 | 048 | Ars Polymorphia | `ars_polymorphia-1.0.3.jar` | `1.0.3` | `Addons + Magic + Storage + Utility & QoL` | 17/11/2026 - 16:11 |
 | 049 | Ars Sable | `ars_sable-1.21.1-1.2.1.jar` | `1.2.1` | `Addons + API and Library + Magic + Utility & QoL` | 22/11/2026 - 07:43 |
 | 050 | Ars Technica | `ars_technica-1.21.1-2.7.6.jar` | `2.7.6` | `Armor, Tools, and Weapons + Magic + Technology + Utility & QoL` | 23/09/2026 - 00:58 |
@@ -937,7 +947,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 132 | Create Aeronautics: Transmission & Linkage | `create_aeronautics_transmission_linkage-0.2.8.jar` | `0.2.8` | `Create + Technology` | 17/11/2026 - 20:00 |
 | 133 | Create: Aquatic Ambitions | `create_aquatic_ambitions-1.21.1-2.0.4.jar` | `2.0.4` | `Armor, Tools, and Weapons + Automation + Create + Ores and Resources` | 23/09/2026 - 08:34 |
 | 134 | Create: Blocks & Bogies | `create_bb-1.0.8-1.21.1.jar` | `1.0.8` | `Addons + Create + Player Transport + Technology` | 23/09/2026 - 08:34 |
-| 135 | Create: Blaze Burner Fuels | `create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar` | `1.0.2` | `Automation + Create + Energy + Ores and Resources + Processing` | 23/09/2026 - 08:34 |
+| 135 | Create: Blaze Burner Fuels | `create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar` | `1.0.2` Release (instalação declarada; metadata não relida) | `Automation + Create + Energy + Ores and Resources + Processing` | 01/12/2026 - 16:00 |
 | 136 | Create: Cold Sweat | `create_cold_sweat-1.1.2.jar` | `1.1.2` | `Addons + Create + Utility & QoL` | 23/09/2026 - 08:34 |
 | 137 | Create: Colony Logistics | `create_colony_logistics-1.3.3.jar` | `1.3.3` | `Addons + Create` | 23/09/2026 - 08:34 |
 | 138 | Create: Connected | `create_connected-1.3.3-mc1.21.1.jar` | `1.3.3-mc1.21.1` | `Addons + Automation + Create + Utility & QoL` | 23/09/2026 - 08:34 |
@@ -1001,7 +1011,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 197 | Create Nuclear | `createnuclear-2.0.2-neoforge.jar` | `2.0.2` | `Addons + Create + Energy + Ores and Resources + Technology` | 22/11/2026 - 19:29 |
 | 198 | Create: Ornithopter Glider | `createornithopterglider-1.2.0-1.21.1.jar` | `1.2.0-1.21.1 (runtime/filename); publicação 1.2.0+1.21.1` | `Addons + Armor, Tools, and Weapons + Create + Player Transport + Utility & QoL` | 23/10/2026 - 15:15 |
 | 199 | Create: Prismatic Shine | `createprism-1.2.2.jar` | `1.2.2` | `Addons + Create` | 24/09/2026 - 00:20 |
-| 200 | Create Propulsion: Simulated | `createpropulsion-1.1.5.jar` | `1.1.5` | `Addons + Create + Player Transport + Technology` | 24/09/2026 - 00:20 |
+| 200 | Create Propulsion: Simulated | `createpropulsion-2.0.jar` | `2.0` Release (instalação declarada; metadata não relida) | `Addons + Create + Player Transport + Technology` | 01/12/2026 - 16:00 |
 | 201 | Create : radiologistics | `CreateRadiologistics-1.1.1.jar` | `1.1.1` | `Create` | 21/11/2026 - 12:42 |
 | 202 | Create: Schematic Checker | `createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar` | `3.30.63-6.0` Release (instalação declarada; metadata não relida) | `Addons + Bug Fixes + Create` | 27/11/2026 - 15:28 |
 | 203 | Create : Teleporters | `createteleporters-remastered-2.0.2b-neoforge-1.21.1.jar` | `2.0.2b (filename/publicação); metadata runtime 2.0.2` | `Create + Energy, Fluid, and Item Transport + Technology` | 17/11/2026 - 16:14 |
@@ -1188,7 +1198,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 392 | Mechanicals Lib | `mechanicals-1.21.1-1.1.6.jar` | `1.1.6` | `API and Library` | 25/09/2026 - 12:31 |
 | 393 | Melody | `melody_neoforge_1.0.10_MC_1.21.jar` | `1.0.10` | `API and Library` | 25/09/2026 - 12:31 |
 | 394 | MezzConfig | `mezz_config-1.21.1-neoforge-0.5.9.jar` | `0.5.9` | `API and Library` | 17/11/2026 - 15:09 |
-| 395 | MineColonies | `minecolonies-1.1.1426-1.21.1-snapshot.jar` | `1.1.1426-1.21.1-snapshot` Beta (instalação declarada) | `Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures` | 27/11/2026 - 15:17 |
+| 395 | MineColonies | `minecolonies-1.1.1427-1.21.1-snapshot.jar` | `1.1.1427-1.21.1-snapshot` Beta (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures` | 01/12/2026 - 16:00 |
 | 396 | Compatibility addon for MineColonies | `MineColonies_Compatibility-1.21.1-3.57.jar` | `3.57` | `Addons + Utility & QoL` | 18/11/2026 - 08:55 |
 | 397 | Tweaks addon for MineColonies | `MineColonies_Tweaks-1.21.1-3.34.jar` | `3.34` Beta (instalação declarada; metadata não relida) | `Addons + Utility & QoL` | 27/11/2026 - 15:28 |
 | 398 | Miner's Delight + | `minersdelight-1.21.1-1.4.5.jar` | `1.4.5` | `Cosmetic + Farming + Food` | 25/09/2026 - 12:31 |
@@ -1262,7 +1272,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 470 | Steam 'n' Rails Neoforge | `railways-0.3.0-beta.2+neoforge-mc1.21.1.jar` | `0.3.0-beta.2+neoforge-mc1.21.1` | `Addons + Cosmetic + Create + Player Transport + Technology` | 27/09/2026 - 16:30 |
 | 471 | Rechiseled | `rechiseled-1.2.6-neoforge-mc1.21.jar` | `1.2.6` | `Cosmetic` | 27/09/2026 - 16:30 |
 | 472 | Iron's Spells 'n Spellbooks: Recolor | `recolor_tablet-1.3.3+1.21.1.jar` | `1.3.3+1.21.1` | `Cosmetic + Magic` | 21/11/2026 - 01:03 |
-| 473 | Reese's Sodium Options | `reeses-sodium-options-neoforge-2.2.7-beta.1-mc1.21.1.jar` | `2.2.7-beta.1+mc1.21.1` Beta (instalação declarada) | `Miscellaneous` | 27/11/2026 - 15:17 |
+| 473 | Reese's Sodium Options | `reeses-sodium-options-neoforge-2.2.7-beta.2-mc1.21.1.jar` | `2.2.7-beta.2+mc1.21.1` Beta (instalação declarada; metadata não relida) | `Miscellaneous` | 01/12/2026 - 16:00 |
 | 474 | Relics | `relics-1.21.1-0.12.8.jar` | `0.12.8` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources` | 17/11/2026 - 18:40 |
 | 475 | Reliquified L_Ender 's Cataclysm new relics fix | `reliquified-lenders-cataclysm-new-relics-fix-1.0.2.jar` | `1.0.2` | `Addons + Bug Fixes + Server Utility` | 27/09/2026 - 17:03 |
 | 476 | Reliquified Ars Nouveau | `reliquified_ars_nouveau-1.21.1-0.8.1.jar` | `0.8.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 22/10/2026 - 22:49 |
@@ -1724,7 +1734,7 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 
 | Pedido | Projeto | Dossiê | Versão documental/física preservada | Upstream 22/10/2026 | Estado |
 |---:|---|---|---|---|---|
-| 01 | MineColonies | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1426-1.21.1-snapshot.md) | `1.1.1387-1.21.1-snapshot` | 1.1.1403 Release; 1.1.1405-snapshot Beta | **PENDENTE; snapshot BLOQUEADO** |
+| 01 | MineColonies | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1427-1.21.1-snapshot.md) | `1.1.1387-1.21.1-snapshot` | 1.1.1403 Release; 1.1.1405-snapshot Beta | **PENDENTE; snapshot BLOQUEADO** |
 | 02 | Easy NPC | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.20.0.md) | `7.12.1` | 7.17.0 | **COORDENADO com Core/UI/EME** |
 | 03 | Alex's Mobs Continued | [Abrir `.md`](./Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) | `2.1.13` | 2.2.4 (Release NeoForge 1.21.1, 19/10) | **PENDENTE QA — nova Release 2.2.4; cadeia 2.1.14→2.2.4 auditada** |
 | 04 | Ars 'n Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.3.md) | `3.3.4` | 3.3.7 | **PENDENTE** |

@@ -1,4 +1,27 @@
-# Create: Blaze Burner Fuels
+# Create: Blaze Burner Fuels — 1.0.2
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create: Blaze Burner Fuels
+- **Arquivo JAR instalado (declarado):** `create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar`
+- **Versão instalada declarada (Minecraft 1.21.1 / NeoForge):** `1.0.2` — Release.
+- **Categoria CurseForge / pasta:** Automation + Create + Energy + Ores and Resources + Processing
+- **Ordem física histórica:** #135 (preservada).
+- **Estado no pack:** versão confirmada pela declaração do usuário; sem leitura do binário local.
+- **Estado da pesquisa:** cadeia de publicações e deltas oficiais documentados; metadata e QA pendentes.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-blaze-burner-fuels/files/all).
+- **Dependências / compatibilidade / riscos:** Create 6.0.10 documentado; nenhum requisito novo publicado. Não revalidada faixa do manifesto.
+- **Atualização/Status:** Revalidação sem mudança de versão. Sem homologação em jogo.
+- **Procedência:** declaração do usuário e publicação oficial; JAR local, hash e metadata novos não inspecionados.
+
+## Auditoria incremental
+
+Revalidação 01/12/2026: catálogo oficial mostra 1.0.2 de 11/01/2026 como publicação mais recente para 1.21.1 NeoForge; sem release posterior identificada. Mantém a remoção de log recycling para evitar conflito com sawing do Create, já auditada abaixo. Nenhum bump artificial. QA de combustíveis, tags, superheat e economia permanece pendente.
+
+## Histórico documental preservado
+
+> Todo conteúdo abaixo antecede 01/12/2026; versões, hashes, presença de providers e gates de promoção referem-se aos snapshots anteriores. Prevalecem os metadados vigentes e deltas acima; não atribuir comportamentos históricos revogados à versão atual.
+
 
 > **Autoridade física atual — 23/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#135**: JAR `create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar`, mod id `create_blaze_burner_fuels`, runtime `1.0.2`, SHA-1 `9f055fedf963a6c352c655cb6d58b720b08256b2`.
 
