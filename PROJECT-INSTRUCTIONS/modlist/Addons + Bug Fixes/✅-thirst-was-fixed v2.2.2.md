@@ -1,3 +1,27 @@
+# ThirstWasFixed — 2.2.2
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** ThirstWasFixed
+- **Arquivo JAR instalado (declarado):** `thirstwasfixed-2.2.2.jar`.
+- **Versão instalada declarada:** `2.2.2` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #542 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Bug Fixes.
+- **Atualização/Status:** `2.2.1` → `2.2.2`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados; limitações de fonte explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** **Dependência aguardando sincronização documental: Thirst Was Reclaimed >=3.0.7** (índice #543 3.0.5). Source histórico NeoForge >=21.1.247; ParCool #433 4.0.0.3, integração, mínimo novo não demonstrado.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/thirstwasfixed/files/9804342
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+2.2.2 (25/11): [commit ff1ed4d](https://github.com/Partonetrain/thirstwasfixed/commit/ff1ed4d7e9a11775267f1e77a62ae805b937bfd7) exige ThirstWasReclaimed 3.0.7+ e adiciona opção que impede montarias de ocultarem HUD de sede. CF index confirma arquivo/ID; ficha individual não abriu integralmente. [Commit 1a2ca45](https://github.com/Partonetrain/thirstwasfixed/commit/1a2ca45c3fdad071bfa1dd4ee8c643641ee37a08) de 26/11 é etapa source 2.2.3 com ajustes configuráveis de posição do HUD de sede e corações de montaria; nenhuma distribuição CF 2.2.3 localizada, não promover nem atribuir à .2. QA de HUD em montarias, sede/stamina, purificação, configs, Linux, client/dedicated. Pendência do provider não bloqueia documentação.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # ThirstWasFixed — 2.2.1
 
 ## Propriedades vigentes — 27/11/2026

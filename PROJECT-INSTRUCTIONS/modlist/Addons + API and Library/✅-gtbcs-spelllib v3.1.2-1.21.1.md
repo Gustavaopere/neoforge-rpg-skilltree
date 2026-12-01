@@ -1,3 +1,27 @@
+# GTBC's SpellLib/API — 3.1.2-1.21.1
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** GTBC's SpellLib/API
+- **Arquivo JAR instalado (declarado):** Não verificado — publicação oficial 9943896 confirmada; basename pendente.
+- **Versão instalada declarada:** `3.1.2-1.21.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #310 (preservada).
+- **Categoria CurseForge / pasta:** Addons + API and Library.
+- **Atualização/Status:** `3.0.0-1.21.1` → `3.1.2-1.21.1`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** versão oficial confirmada; delta .2 e basename pendentes, auditoria integral não certificada; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Consumers Iron's Spells #342 1.21.1-3.16.4 e Geomancy Plus #309 1.1.0-1.21.1; Curios e APIs de acessórios a revalidar; autor alerta consumers próprios ainda não utilizam novas APIs em 3.1.1. Não afirmar compatibilidade de .2.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/9943896
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+[3.1.0](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/9914962) (29/11): novos advancement triggers, MobEffectIconExtension, overlays de diálogo rápido, letterbox e mensagens de boss vindos de T.O; AdvancedEchoCurio renomeado para AdvancedEchoCurioLegacy, IGSLSummon para mensagem custom de desaparecimento, AdvancedTrades para 1.21.1; remove tentativas de leitura de loot modifiers do LootTableFlattener, corrige renderer de cozy smoke e texto de alerta de fotossensibilidade. [3.1.1](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/9929711) (30/11): construtores de AttributeDescriptiveCurio/TalentCurioItem deixam de exigir ID de slot (autor declara compatibilidade anterior); separação de atributo/descrição em 1.21.1 e remoção de MultiAttributeCurio redundante. Autor avisa que seus mods ainda não usam novas APIs. **3.1.2 (01/12)**: [catálogo oficial](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/all) confirma Release 1.21.1 NeoForge, link individual file 9943896, 613.6 KB. Ficha individual e changelog inacessíveis, pesquisa em Modrinth e índice de terceiros não forneceu basename exato nem delta comprovável; projeto não expõe source público no catálogo consultado. **Não inventar JAR**: nome exato não verificado, campo do índice marcado como pendente; não usar JAR de 3.0.0 como vigente. Versão sincronizada por declaração do usuário; certificação histórica não equivale a certificação da nova revisão. QA de ABI, constructors, overlay, loot, Curios, consumers, client/server.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # GTBC's SpellLib/API — 3.0.0-1.21.1 (instalação declarada 22/11/2026)
 
 > **Estado vigente — 22/11/2026:** `2.2.0-1.21.1` → **`3.0.0-1.21.1`**, arquivo de distribuição `gtbcs_spell_lib-3.0.0-1.21.1.jar`; a nova versão é considerada instalada conforme declaração expressa do usuário. [Fonte upstream](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/9729883). Sem inspeção local ou testes.

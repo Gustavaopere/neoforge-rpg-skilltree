@@ -1,3 +1,27 @@
+# Nutritional Balance — 1.21.1-7.0.4
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Nutritional Balance
+- **Arquivo JAR instalado (declarado):** `nutritionalbalance-1.21.1-7.0.4.jar`.
+- **Versão instalada declarada:** `1.21.1-7.0.4` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #422 (preservada).
+- **Categoria CurseForge / pasta:** Adventure and RPG + Food.
+- **Atualização/Status:** `1.21.1-7.0.3` → `1.21.1-7.0.4`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados; limitações de fonte explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** NeoForge 1.21.1; não demonstrado novo requisito externo. Não confundir com Nutritional, Diet ou releases 26.x.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/nutritional-balance/files/9878257
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+7.0.4 (28/11): resultado oficial CF confirma artefato e ID; ficha individual inacessível, source oficial branch 1.21.1 consultada. [Commit 9b58980](https://github.com/dannydjdk/Nutritional-Balance/commit/9b58980892e95516e43de469a1cacc26f67553b2) sincroniza nutrientes ao abrir lunchbox para apresentar dados atualizados (#52). [Commit 0ca83bc](https://github.com/dannydjdk/Nutritional-Balance/commit/0ca83bc4c36e0866de61852534f9108cef1a3fda) corrige shift-scroll no macOS, onde evento horizontal fazia rolar hotbar e não alimento da lunchbox. São os dois commits na branch após fce213e de 25/04 (baseline .3; índice de recipes e bulk sync já auditados). Não atribuir novo sistema de dieta à .4. QA de lunchbox, tags, receitas, reload, login, sync e atributos no pack.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # Nutritional Balance
 
 ## Propriedades do registro

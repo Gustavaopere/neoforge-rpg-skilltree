@@ -10,7 +10,7 @@
 - **Atualização/Status:** `6.2.1` → `6.2.2`.
 - **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
 - **Estado da pesquisa:** sequência publicada e deltas verificáveis identificados; limites binários e de QA registrados; não equivale a homologação de runtime.
-- **Dependências / Compatibilidade/Riscos:** Fragmentum 5.0.0 publicado; #287 ainda 2.4.4, sincronização documental posterior (item 30). YACL #574 3.8.2+1.21.1-neoforge; mínimo exato não verificado. HUD/client, filtros e multiplayer pendentes.
+- **Dependências / Compatibilidade/Riscos:** Fragmentum 5.0.0 publicado; #287 agora registra 5.5.0 (item 30, 01/12/2026): provider sincronizado documentalmente; requisito publicado 5.0.0, faixa exata/ABI não homologadas. YACL #574 3.8.2+1.21.1-neoforge; mínimo exato não verificado. HUD/client, filtros e multiplayer pendentes.
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/loot-journal-neoforge/files/8922056
 - **Procedência:** declaração do usuário, publicações oficiais e histórico Git; sem novo hash ou metadata física.
 

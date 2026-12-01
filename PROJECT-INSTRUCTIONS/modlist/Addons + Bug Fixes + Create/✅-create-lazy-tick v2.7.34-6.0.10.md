@@ -1,3 +1,27 @@
+# Create:LazyTick — 2.7.34-6.0.10
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create:LazyTick
+- **Arquivo JAR instalado (declarado):** `CreateLazyTick-2.7.34-6.0.10-neoforge-1.21.1.jar`.
+- **Versão instalada declarada:** `2.7.34-6.0.10` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #191 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Bug Fixes + Create.
+- **Atualização/Status:** `2.6.25-6.0.10` → `2.7.34-6.0.10`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados; limitações de fonte explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Create 6.0.10, mesmo alvo da distribuição; Phantom integração opcional. Não inferir requisitos de manifesto ou ganho de MSPT.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/create-lazytick/files/9867889
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Reaproveitada a auditoria histórica individual 2.7.29 (25/09, basin multi-fluid, gauges, saw, sequenced deployer, funnels e redstone); 2.7.30 (28/09, refresh de Redstone Links); 2.7.31 (15/10, troca de modo do clock no dedicado); 2.7.32 (23/10, fix de mappings Fabric, não atribuir ao NeoForge); 2.7.33 (29/10, cache do Deployer, transferências de funnel/Portable Storage Interface, saw/Spout). Números não publicados não tratados como releases. **2.7.34 (28/11)**: [commit 860026a](https://github.com/duckgun13476/Create-LazyTick/commit/860026a0e1571ea75d8dfc65ad76cec76587bc49) restaura launch hooks de Create Phantom no loop otimizado de belts NeoForge 1.21.1, integração opcional; autor relata validação de carga e retorno, runway insuficiente, e ausência do addon, não QA deste pack. [Commit f5a2b11](https://github.com/duckgun13476/Create-LazyTick/commit/f5a2b11fb183b01272612611f6a57904edcf5a8c) reduz alocações redundantes no estado de frequência das saws. [Commit de release 1c1b1ab](https://github.com/duckgun13476/Create-LazyTick/commit/1c1b1ab8ea3e2a235b18639ccb06489f8c88bb32). Resultado indexado CF confirma basename/ID, ficha individual não abriu integralmente. [Modrinth exato](https://modrinth.com/mod/createlazytick/version/1.21.1-2.7.34-6.0.10) menciona controle de funnels por redstone; nota da cadeia cumulativa, não atribuir novidade duplicada à .34. Novos comandos de diagnóstico descritos em variante 1.20.1 não confirmados para binário alvo. QA de conservação de itens, redstone, launch hooks, deployer/sequence, PSI, fluids, clock e dedicated pendente.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # Create: Lazy Tick
 
 > **Autoridade física atual — 23/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#191**: JAR `CreateLazyTick-2.6.25-6.0.10-neoforge-1.21.1.jar`, mod id `createlazytick`, runtime `2.6.25-6.0.10`, SHA-1 `0c95270c36bc112e5dc95c962811d3aa3946ffb5`.

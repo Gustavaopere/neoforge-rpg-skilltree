@@ -1,3 +1,27 @@
+# Fragmentum 🧩 NeoForge — 5.5.0
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Fragmentum 🧩 NeoForge
+- **Arquivo JAR instalado (declarado):** `fragmentum-5.5.0-1.21.1-neoforge.jar`.
+- **Versão instalada declarada:** `5.5.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #287 (preservada).
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** `2.4.4` → `5.5.0`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados; limitações de fonte explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Migração breaking 2.x→5.x. Loot Journal #379 6.2.2 requer Fragmentum 5.0.0 publicado; provider 5.5.0 agora sincronizado documentalmente, não comprova faixa de metadata ou ABI. Dependências embarcadas não são mods top-level adicionais.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge/files/9938083
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Todas as etapas da cadeia oficial NeoForge 1.21.1 recuperadas no changelog cumulativo e em auditoria anterior: **5.0.0 (19/09)** migração Modern Stonecutter + Kotlin com breaking changes para consumers; **5.1.1 (30/09)** `buttonOption` em ConfigScreenFactory; **5.2.0 (05/10)** registries vanilla-mapped em ForgeRegistrar em vez de registries próprios Forge, MixinExtras da linha Forge não projetado automaticamente ao NeoForge; **5.3.0 (12/10)** AssetRegistry com resource reload, `stringFieldOption`, Lazy em Deferred e inicialização otimizada; **5.4.0 (15/10 changelog, upload 16/10)** opção Lite sem dependências embarcadas; **5.5.0 (30/11)** Item Data Container API abstrai NBT 1.20.1 e Data Components 1.21.1+, Config Screen DSL com YACL como backend padrão, labels em ConfigGroupBuilder, `dropdownStringOption`, helpers de conversão ATW Color e correção do ícone Fragmentum Layer; demais fixes genéricos. JAR principal full 7.7 MB (não Lite nem sources), filename oficial agora usa hífens em lugar do padrão histórico. Não afirmar lista exata de JarJar sem abrir binário. QA de Kotlin, registries persistidos, config, reload, rede, consumers Obscuria, Loot Journal e dedicated.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # Fragmentum
 
 ## Propriedades do registro

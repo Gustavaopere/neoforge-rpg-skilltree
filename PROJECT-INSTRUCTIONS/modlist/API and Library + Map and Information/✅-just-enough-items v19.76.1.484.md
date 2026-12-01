@@ -1,3 +1,27 @@
+# Just Enough Items (JEI) — 19.76.1.484
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Just Enough Items (JEI)
+- **Arquivo JAR instalado (declarado):** `jei-1.21.1-neoforge-19.76.1.484.jar`.
+- **Versão instalada declarada:** `19.76.1.484` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #349 (preservada).
+- **Categoria CurseForge / pasta:** API and Library + Map and Information.
+- **Atualização/Status:** `19.76.1.482` → `19.76.1.484`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas de source identificados, pin binário e lacunas históricas não resolvidos; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Source da branch 1.21.1 em ad3a87f: NeoForge >=21.1.238, MezzConfig [0.6.10,1.0.0), pin 0.7.1; MezzConfigGui 0.7.1 até <0.8 conforme props e contrato histórico. **Pendência documental: #394 MezzConfig 0.5.9 abaixo do mínimo**. Não bloqueia atualização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/jei/files/9882346
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+[19.76.1.483](https://www.curseforge.com/minecraft/mc-mods/jei/files/9863867) (28/11, Beta): changelog cumulativo inclui atualização de ColorThief vendorizado; [commit cd557de](https://github.com/mezz/JustEnoughItems/commit/cd557de5bdd0d03423e1a5d7bc06398160df65f5) após fed98d9 de 26/11, que já era referência da .482. Não atribuir novamente correções anteriores de contagens/tooltips ou recipe controls à .483. [19.76.1.484](https://www.curseforge.com/minecraft/mc-mods/jei/files/9882346) (29/11, Beta): acrescenta correção de clipping do grid com scroll suave (#4635; [commit ad3a87f](https://github.com/mezz/JustEnoughItems/commit/ad3a87fe797cffc502fd3cb7ee97734f45adbc37)). Changelogs públicos são cumulativos com diferenças de truncagem, não provam retirada da correção de posição da search bar. Deltas de source coerentes com topo das notas, pin exato dos binários não extraído; lacunas granulares anteriores preservadas. [Gradle properties da revisão ad3a87f](https://github.com/mezz/JustEnoughItems/blob/ad3a87fe797cffc502fd3cb7ee97734f45adbc37/gradle.properties) confirma build NeoForge 21.1.251, mínimo 21.1.238, MezzConfig mínimo 0.6.10 e pin 0.7.1. QA de recipe transfer, plugins, clipping, rendering, config, overlay e dedicated. Não confundir testes CI do autor com QA local.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # Just Enough Items (JEI) — 19.76.1.482
 
 ## Propriedades vigentes — 27/11/2026

@@ -1,3 +1,19 @@
+## Sincronização documental — 01/12/2026 (itens 9, 18, 28–35)
+
+Oito versões sincronizadas (SpellLib .2 com basename e changelog pendentes); dois itens sem dossier/posição histórica localizada permanecem bloqueados. Fontes oficiais, histórico e deltas verificáveis descritos nos dossiers. QA e metadata não relidos.
+
+- #108 Controlling: `19.0.5` → [`19.0.7`](https://www.curseforge.com/minecraft/mc-mods/controlling/files/9874881). [Dossier](Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-controlling%20v19.0.7.md).
+- #191 Create:LazyTick: `2.6.25-6.0.10` → [`2.7.34-6.0.10`](https://www.curseforge.com/minecraft/mc-mods/create-lazytick/files/9867889). [Dossier](Addons%20%2B%20Bug%20Fixes%20%2B%20Create/%E2%9C%85-create-lazy-tick%20v2.7.34-6.0.10.md).
+- #287 Fragmentum 🧩 NeoForge: `2.4.4` → [`5.5.0`](https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge/files/9938083). [Dossier](API%20and%20Library/%E2%9C%85-fragmentum%20v5.5.0.md).
+- #542 ThirstWasFixed: `2.2.1` → [`2.2.2`](https://www.curseforge.com/minecraft/mc-mods/thirstwasfixed/files/9804342). [Dossier](Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md).
+- #377 Epic Fight x Better Lock On: Movement & Camera Fixes: `1.0.2` → [`1.0.3`](https://www.curseforge.com/minecraft/mc-mods/epic-fight-x-better-lock-on-better-third-person-qol-fixes/files/9928427). [Dossier](Addons%20%2B%20Bug%20Fixes%20%2B%20Utility%20%26%20QoL/%E2%9C%85-lock-on-movement-fix%20v1.0.3.md).
+- #310 GTBC's SpellLib/API: `3.0.0-1.21.1` → [`3.1.2-1.21.1`](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/9943896). [Dossier](Addons%20%2B%20API%20and%20Library/%E2%9C%85-gtbcs-spelllib%20v3.1.2-1.21.1.md). Basename e delta .2 não verificados; pendência documental.
+- #422 Nutritional Balance: `1.21.1-7.0.3` → [`1.21.1-7.0.4`](https://www.curseforge.com/minecraft/mc-mods/nutritional-balance/files/9878257). [Dossier](Adventure%20and%20RPG%20%2B%20Food/%E2%9C%85-nutritional-balance%20v1.21.1-7.0.4.md).
+- #349 Just Enough Items (JEI): `19.76.1.482` → [`19.76.1.484`](https://www.curseforge.com/minecraft/mc-mods/jei/files/9882346). [Dossier](API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.484.md).
+- #379 Loot Journal: provider Fragmentum #287 agora sincronizado para 5.5.0; compatibilidade exata e QA pendentes.
+- #542 ThirstWasFixed requer Thirst Was Reclaimed >=3.0.7; #543 3.0.5 ainda abaixo do mínimo. #349 JEI requer MezzConfig >=0.6.10, <1.0.0; #394 0.5.9 abaixo do mínimo. Pendências de sincronização, sem veto documental.
+- Respackopts e LibJF: ausência de posição/dossier permanece; nenhum registro novo inferido.
+
 ## Sincronização documental — 01/12/2026 (itens 9, 18, 20–27)
 
 Sete versões sincronizadas, uma revalidação sem bump. Instalação declarada; posições físicas históricas preservadas. Metadata e runtime não homologados.
@@ -56,7 +72,7 @@ Sete bumps e uma revalidação. Posições físicas e categorias preservadas; in
 - #130 Create Aeronautics: Throwable Rope Connector: `0.4.3` → [`0.5.1`](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-throwable-rope-connector/files/all) (limites de evidência no dossier). [Dossier](Addons%20%2B%20Create%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-aeronautics-throwable-rope-connector%20v0.5.1.md).
 - #518 Sophisticated Core: `1.5.42` → [`1.5.43`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9806995). [Dossier](API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md).
 - #301 GeckoLib: `4.9.4` → [`4.9.5`](https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9843659). [Dossier](API%20and%20Library/%E2%9C%85-geckolib-4%20v4.9.6.md).
-- #349 Just Enough Items (JEI): `19.76.1.478` → [`19.76.1.482`](https://www.curseforge.com/minecraft/mc-mods/jei/files/all) (limites de evidência no dossier). [Dossier](API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.482.md).
+- #349 Just Enough Items (JEI): `19.76.1.478` → [`19.76.1.482`](https://www.curseforge.com/minecraft/mc-mods/jei/files/all) (limites de evidência no dossier). [Dossier](API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.484.md).
 - #246 Eidolon : Repraised: `0.5.0.2` → [`0.5.0.9`](https://www.curseforge.com/minecraft/mc-mods/eidolon-repraised/files/9825698). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-eidolon-repraised%20v0.5.0.9.md).
 - #231 Dynamic Trees - VanillaBackport: `1.8.0` → [`2.0.0h`](https://www.curseforge.com/minecraft/mc-mods/dynamictrees-vanillabackport/files/8339928) (limites de evidência no dossier). [Dossier](Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-vanillabackport%20v2.0.0h.md).
 - #332 Integrated API: `1.8.2` → [`1.10.0`](https://www.curseforge.com/minecraft/mc-mods/integrated-api/files/all) (limites de evidência no dossier). [Dossier](Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-api%20v1.10.0.md).
@@ -144,7 +160,7 @@ Instalação declarada pelo usuário; JARs físicos e metadata interna não reli
 - #440 Petrolpark Library: `1.5.11` → [`1.5.13`](https://www.curseforge.com/minecraft/mc-mods/petrolpark-library/files/9725217). [Dossier](Addons%20%2B%20API%20and%20Library%20%2B%20Create/%E2%9C%85-petrolparks-library%20v1.5.13.md).
 - #473 Reese's Sodium Options: `2.2.3+mc1.21.1` → [`2.2.7-beta.1+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9804580). [Dossier](Miscellaneous/%E2%9C%85-reeses-sodium-options%20v2.2.7-beta.2%2Bmc1.21.1.md).
 - #295 Fancy World Animations: `1.2.31` → [`1.3.10`](https://www.curseforge.com/minecraft/mc-mods/fwa/files/9777751). [Dossier](Cosmetic/%E2%9C%85-fancy-world-animations%20v1.3.10.md).
-- #542 ThirstWasFixed: `2.1.6` → [`2.2.1`](https://www.curseforge.com/minecraft/mc-mods/thirstwasfixed/files/9201004). [Dossier](Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md).
+- #542 ThirstWasFixed: `2.1.6` → [`2.2.1`](https://www.curseforge.com/minecraft/mc-mods/thirstwasfixed/files/9201004). [Dossier](Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md).
 - #243 Ecliptic Seasons: `0.15.0-rc-3-1` → [`0.15.6.0.1`](https://www.curseforge.com/minecraft/mc-mods/ecliptic-seasons/files/all). [Dossier](Adventure%20and%20RPG%20%2B%20Cosmetic%20%2B%20Farming%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ecliptic-seasons%20v0.15.6.0.1.md).
 - Create: Cyber Goggles (#179): mantido 8.8.3; possível publicação posterior não confirmada em fonte oficial nesta rodada.
 
@@ -960,7 +976,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 105 | Sinytra Connector | `connector-2.0.0-beta.17+1.21.1-full.jar` | `2.0.0-beta.17+1.21.1` | `Technology` | 22/09/2026 - 22:34 |
 | 106 | Connector Extras | `ConnectorExtras-1.12.1+1.21.1.jar` | `1.12.1+1.21.1` | `Addons + API and Library + Technology + Utility & QoL` | 22/09/2026 - 22:34 |
 | 107 | Continuity | `continuity-3.0.0+1.21.neoforge.jar` | `3.0.0+1.21.neoforge` | `API and Library + Cosmetic` | 22/09/2026 - 22:34 |
-| 108 | Controlling | `Controlling-neoforge-1.21.1-19.0.5.jar` | `19.0.5` | `Cosmetic + Utility & QoL` | 22/09/2026 - 22:34 |
+| 108 | Controlling | `Controlling-neoforge-1.21.1-19.0.7.jar` | `19.0.7` Release (instalação declarada; metadata não relida) | `Cosmetic + Utility & QoL` | 01/12/2026 - 17:27 |
 | 109 | Create: Copycats+ | `copycats-3.0.9+mc.1.21.1-neoforge.jar` | `3.0.9+mc.1.21.1-neoforge` | `Cosmetic + Create + Utility & QoL` | 21/11/2026 - 00:20 |
 | 110 | CorgiLib | `Corgilib-NeoForge-1.21.1-5.0.0.9.jar` | `5.0.0.9` | `API and Library` | 22/09/2026 - 22:35 |
 | 112 | Customizable Player Models OSC Compat | `cpm-osc-compat-1.7.2.jar` | `1.7.2` | `Addons + API and Library + Cosmetic` | 22/09/2026 - 23:33 |
@@ -1041,7 +1057,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 188 | Create: Food | `createfood-neoforge-1.21.1-3.1.0.jar` | `3.1.0` | `Automation + Create + Food` | 22/11/2026 - 16:39 |
 | 189 | Create Goggles (Create Plus) | `creategoggles-1.21.1-6.1.1-[NEOFORGE].jar` | `6.1.1` | `Addons + Armor, Tools, and Weapons + Create` | 23/09/2026 - 23:51 |
 | 190 | Create JEI Compat | `createjeicompat-1.0.3.jar` | `1.0.3` | `Create` | 23/09/2026 - 23:51 |
-| 191 | Create:LazyTick | `CreateLazyTick-2.6.25-6.0.10-neoforge-1.21.1.jar` | `2.6.25-6.0.10` | `Addons + Bug Fixes + Create` | 18/11/2026 - 08:01 |
+| 191 | Create:LazyTick | `CreateLazyTick-2.7.34-6.0.10-neoforge-1.21.1.jar` | `2.7.34-6.0.10` Release (instalação declarada; metadata não relida) | `Addons + Bug Fixes + Create` | 01/12/2026 - 17:27 |
 | 192 | Create: Liquid Fuel | `createliquidfuel-3.0.0-1.21.1.jar` | `3.0.0-1.21.1` | `Addons + API and Library` | 24/09/2026 - 00:20 |
 | 193 | Create: Mechanical Companion | `createmechanicalcompanion-1.9-neoforge-1.21.1.jar` | `1.9 (artefato/publicação); metadata runtime vazia` | `Addons + Adventure and RPG + Create + Mobs + Technology` | 24/09/2026 - 00:20 |
 | 195 | Create: Metalwork | `createmetalwork-neoforge-1.21.1-3.0.0.jar` | `3.0.0` | `Automation + Create + Energy, Fluid, and Item Transport + Processing` | 29/11/2026 - 09:08 |
@@ -1136,7 +1152,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 284 | Create: Fluid | `fluid-2.1.7.jar` | `2.1.7` Release (instalação declarada; metadata não relida) | `Addons + Create` | 27/11/2026 - 15:39 |
 | 285 | Create: FluidLogistics | `fluidlogistics-1.3.3-mc1.21.1.jar` | `1.3.3` | `Create + Utility & QoL` | 22/11/2026 - 16:39 |
 | 286 | Forgified Fabric API | `forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar` | `0.116.15+2.3.5+1.21.1` | `Technology` | 22/10/2026 - 19:46 |
-| 287 | Fragmentum [NeoForge Edition] | `fragmentum-neoforge-1.21.1-2.4.4.jar` | `2.4.4` | `API and Library` | 22/10/2026 - 23:19 |
+| 287 | Fragmentum 🧩 NeoForge | `fragmentum-5.5.0-1.21.1-neoforge.jar` | `5.5.0` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 17:27 |
 | 289 | FTB Library (NeoForge) | `ftb-library-neoforge-2101.1.40.jar` | `2101.1.40` | `API and Library` | 01/12/2026 - 15:48 |
 | 290 | FTB Quests (NeoForge) | `ftb-quests-neoforge-2101.1.39.jar` | `2101.1.39` | `Adventure and RPG + API and Library + Map and Information + Server Utility` | 22/11/2026 - 09:03 |
 | 291 | FTB Teams (NeoForge) | `ftb-teams-neoforge-2101.1.11.jar` | `2101.1.11` | `API and Library` | 01/12/2026 - 15:48 |
@@ -1158,7 +1174,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 307 | Goety Iron | `GoetyIron-1.21.1-NeoForge-3.1.jar` | `3.1` | `Magic + Mobs` | 24/09/2026 - 21:04 |
 | 308 | Grappling Hook Mod: Skybound | `grapplemod-1.1+1.21.1.neoforge.jar` | `1.1+1.21.1.neoforge` | `Player Transport + Skyblock + Utility & QoL` | 24/09/2026 - 21:04 |
 | 309 | GTBC's Geomancy Plus - Iron's Spells Addon | `gtbcs_geomancy_plus-1.1.0-1.21.1.jar` | `1.1.0-1.21.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 24/09/2026 - 21:04 |
-| 310 | GTBC's SpellLib/API | `gtbcs_spell_lib-3.0.0-1.21.1.jar` | `3.0.0-1.21.1` | `Addons + API and Library` | 22/11/2026 - 09:02 |
+| 310 | GTBC's SpellLib/API | Não verificado — publicação oficial 9943896 confirmada; basename pendente | `3.1.2-1.21.1` Release (instalação declarada; metadata não relida; auditoria .2 parcial) | `Addons + API and Library` | 01/12/2026 - 17:27 |
 | 311 | Guide-API Village and Pillage | `Guide-API-VP-1.21.1-2.3.0.jar` | `2.3.0` | `API and Library + Map and Information` | 24/09/2026 - 21:04 |
 | 312 | Hazen 'N Stuff | `hazennstuff-1.4.0.14.jar` | `1.4.0.14` | `Addons + Armor, Tools, and Weapons + Magic` | 24/09/2026 - 21:57 |
 | 313 | HazentouveLib | `hazentouvelib-1.0.9.jar` | `1.0.9` | `API and Library` | 17/11/2026 - 17:09 |
@@ -1196,7 +1212,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 346 | Magic From The East | `iss_magicfromtheeast-1.1.5.jar` | `1.1.5` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic + World Gen` | 25/09/2026 - 01:24 |
 | 347 | Jade 🔍 | `Jade-1.21.1-NeoForge-15.10.6.jar` | `15.10.6+neoforge` | `Map and Information + Utility & QoL` | 25/09/2026 - 01:24 |
 | 348 | Just Enough Effect Descriptions (JEED) | `jeed-1.21-2.3.2.jar` | `1.21-2.3.2` | `Addons + Map and Information` | 17/11/2026 - 18:54 |
-| 349 | Just Enough Items (JEI) | `jei-1.21.1-neoforge-19.76.1.482.jar` (basename corroborado; ficha individual CF não recuperada) | `19.76.1.482` Beta (instalação declarada; metadata não relida; limites de auditoria no dossier) | `API and Library + Map and Information` | 27/11/2026 - 16:02 |
+| 349 | Just Enough Items (JEI) | `jei-1.21.1-neoforge-19.76.1.484.jar` | `19.76.1.484` Beta (instalação declarada; metadata não relida) | `API and Library + Map and Information` | 01/12/2026 - 17:27 |
 | 350 | JinxedLib | `jinxedlib-neoforge-1.21.1-1.0.4.jar` | `1.0.4` | `API and Library + Server Utility + Utility & QoL` | 25/09/2026 - 01:25 |
 | 351 | JourneyMap Integration | `jmi-neoforge-1.21.1-1.9.jar` | `1.21.1-1.9` | `Addons + Map and Information` | 01/12/2026 - 15:48 |
 | 352 | JourneyMap | `journeymap-neoforge-1.21.1-6.0.9.jar` | `1.21.1-6.0.9` | `Map and Information` | 22/11/2026 - 08:11 |
@@ -1219,7 +1235,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 374 | Lionfish API | `lionfishapi-3.1.jar` | `3.1` | `API and Library` | 25/09/2026 - 11:24 |
 | 375 | Lithostitched | `lithostitched-1.8.0+beta6-neoforge-21.1.jar` | `1.8.0+beta6` | `API and Library + Miscellaneous + World Gen` | 23/10/2026 - 02:00 |
 | 376 | Load My F***ing Tags | `lmft-1.1.1+1.21.9-neoforge.jar` | `1.1.1+1.21.9` | `Miscellaneous + Server Utility` | 25/09/2026 - 11:24 |
-| 377 | Epic Fight x Better Lock On: Movement & Camera Fixes | `lockonmovementfix-neoforge-1.0.2.jar` | `1.0.2` | `Addons + Bug Fixes + Utility & QoL` | 25/09/2026 - 11:24 |
+| 377 | Epic Fight x Better Lock On: Movement & Camera Fixes | `lockonmovementfix-neoforge-1.0.3.jar` | `1.0.3` Release (instalação declarada; metadata não relida) | `Addons + Bug Fixes + Utility & QoL` | 01/12/2026 - 17:27 |
 | 378 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | `1.8.2` | `API and Library` | 25/09/2026 - 11:24 |
 | 379 | Loot Journal: Pickup Notifier 🧩 NeoForge | `loot_journal-neoforge-1.21.1-6.2.2.jar` | `6.2.2` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Cosmetic + Map and Information + Utility & QoL` | 01/12/2026 - 16:09 |
 | 380 | Loot Integrations | `lootintegrations-1.21.1-4.7.jar` | `4.7` | `Adventure and RPG + Server Utility` | 29/11/2026 - 09:08 |
@@ -1263,7 +1279,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 419 | Not Enough Glyphs | `not_enough_glyphs-1.21.1-4.6.4.jar` | `4.6.4` Release (instalação declarada; metadata não relida) | `Addons + Magic + Utility & QoL` | 27/11/2026 - 15:39 |
 | 420 | Not Enough Animations | `notenoughanimations-neoforge-1.12.4-mc1.21.1.jar` | `1.12.4` | `Cosmetic + Map and Information` | 17/11/2026 - 15:29 |
 | 421 | [NTGL] NukaTeam's Gun Lib | `ntgl-1.21.1-3.2.0.jar` | `3.2.0` | `API and Library + Armor, Tools, and Weapons` | 25/09/2026 - 14:00 |
-| 422 | Nutritional Balance | `nutritionalbalance-1.21.1-7.0.3.jar` | `1.21.1-7.0.3` | `Adventure and RPG + Food` | 29/09/2026 - 23:37 |
+| 422 | Nutritional Balance | `nutritionalbalance-1.21.1-7.0.4.jar` | `1.21.1-7.0.4` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Food` | 01/12/2026 - 17:27 |
 | 423 | Nyf's Spiders | `nyfsspiders-neoforge-1.21.1-3.0.1.jar` | `3.0.1` | `Mobs` | 25/09/2026 - 14:28 |
 | 424 | Obscure Tooltips | `obscure_tooltips-neoforge-1.21.1-4.2.4.jar` | `4.2.4` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Map and Information` | 25/09/2026 - 14:28 |
 | 425 | ShatterLib \| OctoLib | `OctoLib-NEOFORGE-0.6.3.3-1.21.jar` | `0.6.3.3` Release (instalação declarada) | `API and Library` | 27/11/2026 - 15:22 |
@@ -1379,7 +1395,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 539 | TerraBlender (NeoForge) | `TerraBlender-neoforge-1.21.1-4.1.0.8.jar` | `4.1.0.8` | `API and Library + Biomes + World Gen` | 27/09/2026 - 22:58 |
 | 540 | Terralith | `Terralith_1.21.x_v2.6.2.jar` | `2.6.2` | `Biomes + Structures + World Gen` | 27/09/2026 - 23:18 |
 | 541 | Create: TFMG Community Edition | `tfmg-1.21.1-1.3.1-community.jar` | `1.3.1-community` | `Addons + Armor, Tools, and Weapons + Create + Ores and Resources + Technology` | 21/11/2026 - 00:20 |
-| 542 | ThirstWasFixed | `thirstwasfixed-2.2.1.jar` | `2.2.1` Release (instalação declarada) | `Addons + Bug Fixes` | 27/11/2026 - 15:17 |
+| 542 | ThirstWasFixed | `thirstwasfixed-2.2.2.jar` | `2.2.2` Release (instalação declarada; metadata não relida) | `Addons + Bug Fixes` | 01/12/2026 - 17:27 |
 | 543 | Thirst Was Reclaimed | `ThirstWasReclaimed-1.21.1-3.0.5.jar` | `1.21.1-3.0.5` | `Food` | 17/11/2026 - 14:45 |
 | 544 | Corail Tombstone | `tombstone-neoforge-1.21.1-9.5.6.jar` | `9.5.6` | `Adventure and RPG + Magic + Mobs + Utility & QoL` | 28/09/2026 - 00:04 |
 | 545 | Tom's Simple Storage Mod | `toms_storage-1.21-2.4.2.jar` | `2.4.2` | `Storage + Technology` | 28/09/2026 - 00:04 |
@@ -1507,10 +1523,10 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 | 14 | Easy Model Entities | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Automation%20%2B%20Mobs%20%2B%20Utility%20%26%20QoL/%E2%9C%85-easy-model-entities%20v2.4.0.md) | `2.4.0` | `2.4.0 para NeoForge 1.21.1` | REVALIDADO (source 2.5.0 1.21.1, binário não localizado): EME 2.4.0 NeoForge 1.21.1; incompatível com faixa de Core/UI 7.15.0 quando presente |
 | 15 | Polymorph+ | [Abrir `.md`](./Miscellaneous%20%2B%20Utility%20%26%20QoL/%E2%9C%85-polymorph-plus%20v1.5.0%2B1.21.1.md) | `1.3.1+1.21.1` | `1.5.0+1.21.1` (source) | **PENDENTE**: commits 1.4.2–1.5.0 auditados; falta inventário oficial de publicações para o alvo |
 | 16 | Eidolon: Repraised | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-eidolon-repraised%20v0.5.0.9.md) | `0.5.0.2` | `0.5.0.8` (filename; título 0.5.0.7) | **FECHADO documental 18/11**; cadeia 0.5.0.4–0.5.0.8 revisada; manifest/QA pendentes |
-| 17 | Fragmentum [NeoForge] | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-fragmentum%20v2.4.4.md) | `2.4.4` | `5.3.0` | BLOQUEADO: mudança incompatível de API/Kotlin/registries desde 5.0 |
-| 18 | ThirstWasFixed | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md) | `2.1.6` | `2.1.6` | REVALIDADO: sem nova release 1.21.1 demonstrada |
+| 17 | Fragmentum [NeoForge] | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-fragmentum%20v5.5.0.md) | `2.4.4` | `5.3.0` | BLOQUEADO: mudança incompatível de API/Kotlin/registries desde 5.0 |
+| 18 | ThirstWasFixed | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md) | `2.1.6` | `2.1.6` | REVALIDADO: sem nova release 1.21.1 demonstrada |
 | 19 | Polytone | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-polytone%20v1.21-4.4.0.md) | `1.21-4.4.0` | `5.1.1` | PENDENTE: voxel volume/Veil, shaders, packs; compat de Amendments |
-| 20 | Just Enough Items (JEI) | [Abrir `.md`](./API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.482.md) | `19.56.0.440` | `19.64.0.453 Beta` | PENDENTE: addon APIs, recipe/indexing e integração |
+| 20 | Just Enough Items (JEI) | [Abrir `.md`](./API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.484.md) | `19.56.0.440` | `19.64.0.453 Beta` | PENDENTE: addon APIs, recipe/indexing e integração |
 | 21 | Subtle Effects | [Abrir `.md`](./Cosmetic%20%2B%20Miscellaneous/%E2%9C%85-subtle-effects%20v1.15.3.md) | `1.14.3` | `1.15.1` | PENDENTE: partículas e correções de servidor específicas de 1.21.1 |
 | 22 | Collective | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-collective%20v8.88.md) | `8.39` | `8.47` | PENDENTE: changes específicas do target não isoladas; Serilum consumers |
 | 23 | Aeronautics Player Tilt | [Abrir `.md`](./Addons%20%2B%20Cosmetic%20%2B%20Create/%E2%9C%85-aeronautics-player-tilt%20v0.2.0.md) | `0.2.0` | `0.2.0` | REVALIDADO: sem nova release 1.21.1 demonstrada |
@@ -1655,7 +1671,7 @@ A rechecagem dos **dois projetos oficiais distintos** mantidos por LuminaCherry 
 
 **Limite de evidência:** Modpacks.ch é terceiro agregador de manifests, **não fonte oficial de SHA autenticado**; coincidência de SHA-1 não equivale a ter re-hashado o JAR do usuário ou executado Minecraft. Nenhuma instalação, remoção, nova aprovação ou teste local realizada. O source Reclaimed correspondente à versão 3.0.5 oferece **evidência estática de compatibilidade antiga parcial**, não demonstra funcionalidade do addon `sophisticatedthirst` nem ABI segura do mixin de purity em Core 1.5.11. O gate físico permanece **BLOQUEADO POR AUSÊNCIA DE ARTEFATOS**.
 
-**Dossiês revalidados:** [Ars Backpacks Compat #054](./Magic%20%2B%20Storage%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-sophisticated-compatibility%20v0.3.0.md), [Thirst Upgrade #514](./Miscellaneous/%E2%9C%85-sophisticated-thirst-upgrade%20v0.1.8.md), [Thirst Was Fixed #542](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md), [Thirst Was Reclaimed #543](./Food/%E2%9C%85-thirst-was-reclaimed%20v3.0.5.md).
+**Dossiês revalidados:** [Ars Backpacks Compat #054](./Magic%20%2B%20Storage%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-sophisticated-compatibility%20v0.3.0.md), [Thirst Upgrade #514](./Miscellaneous/%E2%9C%85-sophisticated-thirst-upgrade%20v0.1.8.md), [Thirst Was Fixed #542](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md), [Thirst Was Reclaimed #543](./Food/%E2%9C%85-thirst-was-reclaimed%20v3.0.5.md).
 
 
 ## Candidato externo bloqueado — Soph Upgrade Addons NeoForge 1.21.1 (13/10/2026)
@@ -1723,7 +1739,7 @@ A rechecagem dos **dois projetos oficiais distintos** mantidos por LuminaCherry 
 | Moonlight | [Mixin 2.1.6](https://github.com/Partonetrain/thirstwasfixed/blob/aec5c8a65596ba8162858b22189057edbaa847d4/src/main/java/info/partonetrain/thirstwasfixed/mixin/moonlight/SoftFluidTankMixin.java): alvos SoftFluidTank.isFluidCompatible e addFluidOntoExisting, pureza mínima em água de purezas diferentes, quando opção habilitada; source 2.2.0 igual. | Alvos diferentes do FluidStack global no candidato Reclaimed 3.0.6, mas testar travessia entre Moonlight/Supplementaries, Create e Sophisticated, componentes, purity e volume. |
 | Mixin bootstrap | [JSON 2.1.6](https://github.com/Partonetrain/thirstwasfixed/blob/aec5c8a65596ba8162858b22189057edbaa847d4/src/main/resources/thirstwasfixed.mixins.json) com required=true, defaultRequire=1 e plugin de compatibilidade condicional. | Verificar bytecode real e dedicated server; source não é prova de aplicação de injector. |
 
-**Decisão:** source 2.2.0 identificado, **NÃO INSTALADO/NÃO APROVADO**; dossiê #542 atualizado apenas com evidências e testes pendentes. [Dossiê completo](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md).
+**Decisão:** source 2.2.0 identificado, **NÃO INSTALADO/NÃO APROVADO**; dossiê #542 atualizado apenas com evidências e testes pendentes. [Dossiê completo](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md).
 
 
 **Precisão adicional dos builds ParCool:** [CurseForge 6797814](https://www.curseforge.com/minecraft/mc-mods/parcool/files/6797814) = ParCool **3.4.1.1-NF** (alvo de desenvolvimento do ThirstWasFixed 2.1.6); [CurseForge 9106851](https://www.curseforge.com/minecraft/mc-mods/parcool/files/9106851) = ParCool **4.0.1.2** (alvo de desenvolvimento do source ThirstWasFixed 2.2.0). **Físico do pack: ParCool #433 4.0.0.3**. A versão física está entre os dois targets de desenvolvimento; a presença/ausência de ParCoolAttributes nesse JAR não foi determinada e permanece gate binário obrigatório. Não inferir que a troca de dependência upstream obriga atualização de ParCool na produção.
@@ -1735,7 +1751,7 @@ A rechecagem dos **dois projetos oficiais distintos** mantidos por LuminaCherry 
 
 **Condição de ativação:** [Config.java TWF 2.1.6](https://github.com/Partonetrain/thirstwasfixed/blob/aec5c8a65596ba8162858b22189057edbaa847d4/src/main/java/info/partonetrain/thirstwasfixed/Config.java) declara os defaults de Stamina Bonus/Penalty Requirement iguais a **0**, e `ParCoolHelper.applyModifiers` condiciona acessos ao owner a valores não nulos; a config efetiva **NÃO foi lida**. O [source TWF 2.2.0](https://github.com/Partonetrain/thirstwasfixed/tree/47fb0e7063f9e906aa05da492a938ad45f39cb8c) usa `ParCoolAttributes`, presente já em ParCool 4.0.0.3 source, mas isso **não certifica binary/runtime** nem autoriza update. Range NeoForge ParCool 4.0.0.3 no source `[21.1.248,)` é numericamente atendido por 21.1.250, sem prova de boot do conjunto.
 
-**Decisão operacional:** inspecionar JARs e thresholds reais, aplicar teste de linkage no dedicated server com valores 0/não nulos e verificar modifiers, save/relog; manter versões instaladas no catálogo até demonstração física. O dossiê de [ParCool #433](./Adventure%20and%20RPG%20%2B%20Miscellaneous%20%2B%20Utility%20%26%20QoL/%E2%9C%85-parcool%20v4.0.0.3.md) e o de [TWF #542](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md) detalham a matriz. Sem JAR/boot ou atualização física neste lote.
+**Decisão operacional:** inspecionar JARs e thresholds reais, aplicar teste de linkage no dedicated server com valores 0/não nulos e verificar modifiers, save/relog; manter versões instaladas no catálogo até demonstração física. O dossiê de [ParCool #433](./Adventure%20and%20RPG%20%2B%20Miscellaneous%20%2B%20Utility%20%26%20QoL/%E2%9C%85-parcool%20v4.0.0.3.md) e o de [TWF #542](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md) detalham a matriz. Sem JAR/boot ou atualização física neste lote.
 
 
 ## ParCool #433 — Curios/Epic Fight #521 versus boot dedicado: problemas distintos (13/10/2026)
@@ -1811,16 +1827,16 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 37 | Eidolon : Repraised | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-eidolon-repraised%20v0.5.0.9.md) | `0.5.0.2` | 0.5.0.8 (26/10; filename, título 0.5.0.7) | **AUDITORIA DOCUMENTAL FECHADA 18/11**; locator/summon ritual QA |
 | 38 | [ETF] Entity Texture Features - [Fabric & Forge] | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-entity-texture-features%20v7.2.8.md) | `7.2.1` | 7.2.7 (03/11; 7.2.2→7.2.7) | **REVALIDADO 18/11; 7.2.7 sem delta funcional anunciado para 1.21.1**, apenas traduções não detalhadas; EMF/ETF render QA |
 | 39 | Reliquified Ars Nouveau | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-reliquified-ars-nouveau%20v0.8.1.md) | `0.8.1` | 0.8.1 Beta (sem publicação posterior NeoForge 1.21.1) | **REVALIDADO; zero versões intermediárias** |
-| 40 | Create:LazyTick | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes%20%2B%20Create/%E2%9C%85-create-lazy-tick%20v2.6.25-6.0.10.md) | `2.6.25-6.0.10` | 2.7.33 / Create 6.0.10 (29/10) | **AUDITORIA DOCUMENTAL FECHADA 18/11**; .31–.33 complementadas; QA de automação pendente |
+| 40 | Create:LazyTick | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes%20%2B%20Create/%E2%9C%85-create-lazy-tick%20v2.7.34-6.0.10.md) | `2.6.25-6.0.10` | 2.7.33 / Create 6.0.10 (29/10) | **AUDITORIA DOCUMENTAL FECHADA 18/11**; .31–.33 complementadas; QA de automação pendente |
 | 41 | Ecliptic Seasons | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Cosmetic%20%2B%20Farming%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ecliptic-seasons%20v0.15.6.0.1.md) | `0.15.0-rc-3-1` | 0.15.5.1 (NeoForge 1.21.1, 02/11) | **AUDITORIA DOCUMENTAL FECHADA 18/11**; deltas .5 e .5.1 do source versionado; QA de clima/config/chunks pendente |
-| 42 | Fragmentum ✿ NeoForge | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-fragmentum%20v2.4.4.md) | `2.4.4` | 5.4.0 (NeoForge 1.21.1, 16/10) | **AUDITORIA DOCUMENTAL FECHADA; migração 2.x→5.x exige QA** |
-| 43 | ThirstWasFixed | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.1.md) | `2.1.6` | 2.2.1 (NeoForge 1.21.1, 15/10) | **AUDITORIA DOCUMENTAL FECHADA; ParCool/ABI não homologados** |
+| 42 | Fragmentum ✿ NeoForge | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-fragmentum%20v5.5.0.md) | `2.4.4` | 5.4.0 (NeoForge 1.21.1, 16/10) | **AUDITORIA DOCUMENTAL FECHADA; migração 2.x→5.x exige QA** |
+| 43 | ThirstWasFixed | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes/%E2%9C%85-thirst-was-fixed%20v2.2.2.md) | `2.1.6` | 2.2.1 (NeoForge 1.21.1, 15/10) | **AUDITORIA DOCUMENTAL FECHADA; ParCool/ABI não homologados** |
 | 44 | FamiliarsLib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-familiarslib%20v1.21.1-2.1.md) | `1.21.1-1.7` | 1.8 (NeoForge 1.21.1, 24/09) | **AUDITORIA DOCUMENTAL FECHADA; metadata divergente preservada** |
 | 45 | Cyclops Core | [Abrir `.md`](./API%20and%20Library%20%2B%20Server%20Utility/%E2%9C%85-cyclops-core%20v1.30.0.md) | `1.30.0` | 1.30.0-1205 Beta (18/10) | **AUDITORIA DE DIFF BETA 1205 CONCLUÍDA; QA FÍSICO SEPARADO** |
 | 46 | Apotheosis x Iron's Spellbooks Compat | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-irons-apothic%20v2.2.2.md) | `2.2.2` | 2.2.8+1.21.1 (17/10) | **AUDITORIA DOCUMENTAL FECHADA; QA spell/affix pendente** |
 | 47 | Dynamic Trees - VanillaBackport | [Abrir `.md`](./Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-vanillabackport%20v2.0.0h.md) | `1.7.0` | 1.7.0 (sem release posterior NeoForge 1.21.1) | **REVALIDADO: intervalo vazio; provider 1.2 não homologado** |
 | 48 | Polytone | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-polytone%20v1.21-4.4.0.md) | `1.21-4.4.0` | 5.2.0 NeoForge 1.21.1 (20/10) | **AUDITORIA DOCUMENTAL FECHADA; 5.1.3 changelog genérico** |
-| 49 | Just Enough Items (JEI) | [Abrir `.md`](./API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.482.md) | `19.56.0.440` | 19.64.0.455 Release (16/10); 19.69.0.457 Beta (20/10) | **AUDITORIA DE CHANGELOGS CONCLUÍDA 24/10: GITHUB COMPARE .454→.455 = 2 COMMITS (TESTE FORGE/CI); .456→.457 = 1 COMMIT (VERIFICAÇÃO BYTECODE). LIBERADO PARA RETIRAR #49 DO BLOCO DE NOTAS. UPGRADE FÍSICO BLOQUEADO POR MEZZCONFIG/JARJAR E QA.** |
+| 49 | Just Enough Items (JEI) | [Abrir `.md`](./API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.484.md) | `19.56.0.440` | 19.64.0.455 Release (16/10); 19.69.0.457 Beta (20/10) | **AUDITORIA DE CHANGELOGS CONCLUÍDA 24/10: GITHUB COMPARE .454→.455 = 2 COMMITS (TESTE FORGE/CI); .456→.457 = 1 COMMIT (VERIFICAÇÃO BYTECODE). LIBERADO PARA RETIRAR #49 DO BLOCO DE NOTAS. UPGRADE FÍSICO BLOQUEADO POR MEZZCONFIG/JARJAR E QA.** |
 | 50 | Create Aeronautics: Automated Logistics | [Abrir `.md`](./Addons%20%2B%20Automation%20%2B%20Create/%E2%9C%85-create-aeronautics-automated-logistics%20v0.6.2.md) | `0.6.2` | **0.7.0 Release** (14/10/2026; NeoForge 1.21.1; CF 9184782) | **PESQUISA 0.6.2→0.7.0 DOCUMENTADA EM 25/10**: Display Links/Airship Station, novas integrações de Cargo Link (Connected Silos, Iron Vaults, Propulsion Platinum Tanks), docking/filas/restore, 2 s de estabilização de cargo, Xaero/Jade e animações. Diff oficial +70/−11/107 modificados; Sable físico 2.0.5 vs upstream testado 2.0.6, JourneyMap 6.0.8 vs 6.0.9, Create: Simulated pendente. **Instalado 0.6.2; QA físico pendente; dossier ✅ revisado documentalmente; instalado 0.6.2.** |
 | 51 | Compatibility addon for MineColonies | [Abrir `.md`](./Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-compatibility%20v3.57.md) | `3.57` | 3.60 Beta (19/10; 3.59 corrigiu teach recipes) | **AUDITORIA DOCUMENTAL 3.57→3.60 COMPLETA; QA FÍSICO SEPARADO** |
 | 52 | Collective | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-collective%20v8.88.md) | `8.39` | 8.65 (22/10) | **AUDITORIA DOCUMENTAL 8.39→8.65 COMPLETA (8.48/8.55 NÃO PUBLICADAS 1.21.1); QA FÍSICO SEPARADO** |

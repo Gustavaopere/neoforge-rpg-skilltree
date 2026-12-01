@@ -1,3 +1,27 @@
+# Epic Fight x Better Lock On: Movement & Camera Fixes — 1.0.3
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Epic Fight x Better Lock On: Movement & Camera Fixes
+- **Arquivo JAR instalado (declarado):** `lockonmovementfix-neoforge-1.0.3.jar`.
+- **Versão instalada declarada:** `1.0.3` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #377 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Bug Fixes + Utility & QoL.
+- **Atualização/Status:** `1.0.2` → `1.0.3`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados; limitações de fonte explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Client-side; Epic Fight obrigatório, Better Lock On e Shoulder Surfing Reloaded integrações condicionais; Iron's Spells #342 1.21.1-3.16.4. Não confundir com mod Better Lock On #073.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/epic-fight-x-better-lock-on-better-third-person-qol-fixes/files/9928427
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+1.0.3 (30/11): corrige mira de arcos, tridentes e quick casts de Iron's Spells na terceira pessoa do Epic Fight, evitando apontar para grama/blocos interpostos entre câmera e jogador em vez do alvo da mira. Com Shoulder Surfing Reloaded presente, delega a mira de ataques à distância a SSR, evitando transformação dupla. Projeto oficial #1511653, não o provider betterlockon e não Forge 2.1.7. Sem novo mínimo confirmado além do perfil NeoForge 1.21.1, upstream descreve Epic Fight e NeoForge 21.1.0+ como requisitos gerais. QA camera/lock-on, dodge, projéteis, SSR, combate, spell aim, target filtering e multiplayer.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # Lock-On Movement Fix
 
 ## Propriedades do registro

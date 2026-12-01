@@ -1,3 +1,27 @@
+# Controlling — 19.0.7
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Controlling
+- **Arquivo JAR instalado (declarado):** `Controlling-neoforge-1.21.1-19.0.7.jar`.
+- **Versão instalada declarada:** `19.0.7` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #108 (preservada).
+- **Categoria CurseForge / pasta:** Cosmetic + Utility & QoL.
+- **Atualização/Status:** `19.0.5` → `19.0.7`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados; limitações de fonte explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Client-side; Searchables #498 1.0.2 registrado; mínimo novo não demonstrado.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/controlling/files/9874881
+- **Procedência:** declaração do usuário, publicações oficiais e evidências upstream qualificadas; sem novo SHA de instalação ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+19.0.7 (28/11/2026): corrige impossibilidade de definir teclas modificadoras em determinados casos. [Commit 2f0cefe](https://github.com/Jaredlll08/Controlling/commit/2f0cefec1469b22b477d35a7c7ced253159f17d2) remove chamada redundante ao handler genérico antes do tratamento NeoForge. [Commit 9692ce7](https://github.com/Jaredlll08/Controlling/commit/9692ce7c714bc4bed6bd86e419db48d52bc88edc) corrige publicação, acrescentando tag Client no pipeline; não é novo recurso de gameplay. 19.0.6: não localizada publicação independente para 1.21.1 NeoForge nos catálogos pesquisados; commits da branch mostram duas etapas após baseline, mas não atribuir distribuição .6 sem arquivo demonstrado. QA: atalhos com Ctrl/Shift/Alt, conflito, tecla não vinculada, search e persistência.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo representa snapshots e auditorias anteriores; prevalecem os campos vigentes e mudanças acima. Afirmações históricas de instalação, status, dependências e gates não constituem aprovação de QA da versão nova.
+
 # Controlling
 
 > **Autoridade física atual — 22/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#108**: JAR `Controlling-neoforge-1.21.1-19.0.5.jar`, mod id `controlling`, runtime `19.0.5`, SHA-1 `8a34424fc1428778be2fdbfa4da67b21b70bcbfe`.
