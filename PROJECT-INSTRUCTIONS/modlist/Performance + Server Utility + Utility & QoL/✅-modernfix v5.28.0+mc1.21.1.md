@@ -1,3 +1,27 @@
+# ModernFix — 5.28.0+mc1.21.1
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** ModernFix
+- **Arquivo JAR instalado (declarado):** `modernfix-neoforge-5.28.0-mc1.21.1.jar` (campo File name oficial; título da publicação usa +mc1.21.1).
+- **Versão instalada declarada:** `5.28.0+mc1.21.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #402 (preservada).
+- **Categoria CurseForge / pasta:** Performance + Server Utility + Utility & QoL.
+- **Atualização/Status:** `5.27.24+mc1.21.1` → `5.28.0+mc1.21.1`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados, limitações de origem e granularidade explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** NeoForge 1.21.1; source 1.21.1 usa NeoForge 21.1.111 como referência de build, mínimo de manifesto não relido. Não inferir compatibilidade com outras otimizações/mixins.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/modernfix/files/9861439
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo hash de instalação.
+
+## Auditoria incremental e contrato vigente
+
+Catálogo CF filtrado 1.21.1 confirma todas as quatro publicações após baseline: 5.27.25 e 5.27.26 (08/10), 5.27.27 (24/10), 5.28.0 (28/11). As três primeiras foram individualizadas na auditoria anterior preservada abaixo, com intervalos de commits pinados. **5.28.0**: página CF remete à wiki; histórico da branch oficial 1.21.1 entre a5882ba (.27) e fe4d0fd (28/11) identifica correção de dispatch de model events na ordem de dependência com dynamic resources (31480d3), sprites CTM do bake atual/reload (cf3c87e), cópia de listas de annotations no scan (41cbbbe), prevenção de deadlocks de chunks (b868560), memoização de subtrees de density functions (cdc9bc0), promoção de várias otimizações beta a GA (9579fda; dynamic_languages e zip pack index continuam beta, faster_item_rendering permanece opt-in), consulta de biomas de chunks carregados (20e048f), cache de method handles Architectury (0ce7f03), preloading de dados de crash report/OSHI compartilhado (64ce25a), otimização de árvore de parâmetros climáticos preservando empates (4d9e6b7) e avaliação de clima invariável em altura por coluna (e457e33). Fonte [compare oficial](https://github.com/embeddedt/ModernFix/compare/a5882ba3c779e185115ac37e95c81dd8beb7e44b...fe4d0fd6e704f788627561ce630249ecc7aa5ea8) e histórico 1.21.1 consultado; alterações Forge específicas (NamespacedWrapper, handoff GL) não atribuídas automaticamente ao NeoForge. Pin binário exato e cobertura de commits trazidos no merge 1.20 não comprovados; não alegar equivalência de JAR. **Divergência explícita**: display CF `modernfix-neoforge-5.28.0+mc1.21.1.jar`, campo File name `modernfix-neoforge-5.28.0-mc1.21.1.jar`; registrar este último literalmente e conservar + na versão de distribuição. QA de worldgen determinístico, deadlocks, resource reload, mixins, performance e configs pendente.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Afirmações de instalação, status, dependências, mecânicas e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da versão nova.
+
 # ModernFix
 
 ## Propriedades do registro

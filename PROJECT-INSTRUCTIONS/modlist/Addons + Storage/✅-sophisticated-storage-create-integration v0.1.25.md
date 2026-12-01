@@ -1,3 +1,27 @@
+# Sophisticated Storage Create Integration — 0.1.25
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Sophisticated Storage Create Integration
+- **Arquivo JAR instalado (declarado):** `sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar`.
+- **Versão instalada declarada:** `0.1.25` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #520 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Storage.
+- **Atualização/Status:** `0.1.23` → `0.1.25`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados, limitações de origem e granularidade explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Source pin 3036eda4: ss_version=[1.21.1-1.6.23,1.21.2), sc_version=[1.21.1-1.5.44,1.21.2), Create build 6.0.7-159, NeoForge >=21.1.229. #519 Storage 1.6.22 abaixo da faixa source; **dependência aguardando sincronização documental em item 47: Storage >=1.6.23**. #518 Core 1.5.44 coincide numericamente, #116 Create 6.0.10 acima do alvo. Não inferir requisito direto de Core além da evidência source.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration/files/9895343
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo hash de instalação.
+
+## Auditoria incremental e contrato vigente
+
+**0.1.24.252**, 25/11, Release: corrige linked storage em contraptions que não recolhia itens, identificado por [commit 682c7e8](https://github.com/P3pp3rF1y/SophisticatedStorageCreateIntegration/commit/682c7e894fb959201060518447346fbe7e43a9cc) e catálogo CF. **0.1.25.260**, 29/11, Release: adiciona tanques de armazenamento às contraptions do Create, [commit 3036eda](https://github.com/P3pp3rF1y/SophisticatedStorageCreateIntegration/commit/3036eda4f4a8bef96829b68d427ea06bfab6aee7) e ficha oficial CF 9895343. [Gradle properties pinadas](https://github.com/P3pp3rF1y/SophisticatedStorageCreateIntegration/blob/3036eda4f4a8bef96829b68d427ea06bfab6aee7/gradle.properties) confirmam nova faixa Storage e Core; não inventar manifesto expandido do binário. Preservar distinction versão runtime 0.1.25 documentada versus número de build .260 no JAR; runtime não relido. QA de conservação de itens/fluidos, linked groups, tanks em movimento, upgrades, assemble/destruction, reload e restart; não presumir capacidades universais. Pendência Storage não impede atualização documental.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Afirmações de instalação, status, dependências, mecânicas e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da versão nova.
+
 # Sophisticated Storage Create Integration — 0.1.23
 
 ## Propriedades vigentes — 27/11/2026

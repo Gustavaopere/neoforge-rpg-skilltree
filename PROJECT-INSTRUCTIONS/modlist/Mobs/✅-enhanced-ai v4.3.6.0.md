@@ -1,3 +1,27 @@
+# Enhanced AI — 4.3.6.0
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Enhanced AI
+- **Arquivo JAR instalado (declarado):** `enhancedai-4.3.6.0.jar`.
+- **Versão instalada declarada:** `4.3.6.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #252 (preservada).
+- **Categoria CurseForge / pasta:** Mobs.
+- **Atualização/Status:** `4.3.4.0` → `4.3.6.0`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados, limitações de origem e granularidade explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** InsaneLib >=2.5.0.0-alpha era requisito publicado na linha anterior; índice #331 2.4.33.0. Novo range não verificado, pendência de sincronização documental; MPR/Explosion Tweaks condicionais.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/enhanced-ai/files/9944297
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo hash de instalação.
+
+## Auditoria incremental e contrato vigente
+
+Três releases posteriores, catalogadas oficialmente para NeoForge 1.21.1. [4.3.5.0](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai/files/9916450), 29/11: só 30% dos mobs fazem lunge; integração MPR adiciona chance de 5% de zombies mineradores ao ar livre na lua cheia. [4.3.5.1](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai/files/9933379), 30/11: adapta integração Explosion Overhaul ao nome Explosion Tweaks. **4.3.6.0**, 01/12: aldeões e wandering traders não quebram veículos; aumenta default do atraso de salto de slimes; animais em fuga não interrompem fuga por comida/reprodução/wander; mineradores param quando o bloco muda; evita fugir de fontes de explosão já extintas; corrige projéteis de fisher/web thrower/witch com alvo vertical; mobs carregando outros mobs atualizam alvo; drowning targets impede dismount do jogador (espectadores sempre podem sair); respeita exclusões de AI por spawn types/tags em targeting, portas, slime jump delay e Slow Falling de witches; magma cube lava speed respeita tag; evita scan de mobs no BreakAnger quando bloco fora da lista. [Changelog oficial pinado](https://github.com/Insane96/EnhancedAI/blob/866013560c20f19f86108a50c3df36c79538a454/changelog.md) recupera notas .1/.0 mesmo com fichas CF individuais inacessíveis. [PR 283](https://github.com/Insane96/EnhancedAI/pull/283) também registra prevenção de goals duplicados em reload. JAR e release 4.3.6.0 confirmados por catálogo oficial e resultado individual indexado; metadata binária não lida. QA de difficulty, pathfinding, exclusões, projéteis, mounts, explosões, villagers, proteção de construção e MSPT.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Afirmações de instalação, status, dependências, mecânicas e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da versão nova.
+
 # Enhanced AI — 4.3.4.0
 
 ## Propriedades vigentes — 27/11/2026

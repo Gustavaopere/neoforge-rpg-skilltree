@@ -1,3 +1,27 @@
+# Create: Cyber Goggles — 8.8.9
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create: Cyber Goggles
+- **Arquivo JAR instalado (declarado):** `create_cyber_goggles-neoforge-1.21.1-8.8.9.jar` (regra de nomenclatura oficial do build com publicação CI bem-sucedida; ficha individual CF .9 inacessível).
+- **Versão instalada declarada:** `8.8.9` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #179 (preservada).
+- **Categoria CurseForge / pasta:** Create + Utility & QoL.
+- **Atualização/Status:** `8.8.5` → `8.8.9`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados, limitações de origem e granularidade explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Create >=6.0.10 no alvo de publicação; #116 satisfaz. FlexConfig 0.3.1 jarJar no build; não cadastrar sources ou dependência interna. Sable 2.0.6, Aeronautics 1.3.2, JEI 19.76.1.481 e NeoForge 21.1.268 são pins de build, não mínimos. Client-only; Aeronautics opcional.
+- **Fonte:** https://github.com/ForgeStove/CreateCyberGoggles/actions/runs/46591278069
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo hash de instalação.
+
+## Auditoria incremental e contrato vigente
+
+[8.8.6](https://www.curseforge.com/minecraft/mc-mods/create-cyber-goggles/files/9845163), 27/11, Beta: corrige partículas, EMI, preview de filtro, logging e outline de Encased Fans/Nozzles ([changelog pinado](https://github.com/ForgeStove/CreateCyberGoggles/blob/208513832f3ea627b0ad15fca0f17c6e3e26d729/CHANGELOG.md)). **8.8.7**, 29/11: fan processing tracker, tooltip de redstone inductor, localização e overlay de forças/labels no Sable; [commit de versão](https://github.com/ForgeStove/CreateCyberGoggles/commit/afbc9794f089ef6da6c915ac75717e7ca441f64f), hotfix 08245d2 no mesmo dia (delta exato não recuperado). **8.8.8**, 30/11: issue #117, traduções Crowdin, arquitetura de registries unificada, animação fade de cálculo de tempo corrigida ([changelog](https://github.com/ForgeStove/CreateCyberGoggles/blob/abe149075dbb9715782b51454c03a9d9db64b5d9/CHANGELOG.md)); espelhos listam .7/.8, não inventar IDs CF. **8.8.9**, 01/12: atualização de ícone, [commit de versão 1008601](https://github.com/ForgeStove/CreateCyberGoggles/commit/1008601ede20ed4b7b76c03017c2afa4c5948f70). Confirmação de distribuição por workflow Publish Mods bem-sucedido 46591278069, step Publish Mods success, pin 3121144aa94429bb05ea2f6d639e6349e6855a95. [Gradle do pin](https://github.com/ForgeStove/CreateCyberGoggles/blob/3121144aa94429bb05ea2f6d639e6349e6855a95/build.gradle.kts) publica tasks.jar para projetos CF 1233804 e Modrinth TlQAWQCY, tipo BETA; [propriedades](https://github.com/ForgeStove/CreateCyberGoggles/blob/3121144aa94429bb05ea2f6d639e6349e6855a95/gradle.properties) declaram modId, loader, MC e versão que determinam basename registrado. Nome obtido da configuração oficial de build publicado, não da ficha individual CF, que não abriu; catálogo secundário https://www.maikuai.net/mod/create-cyber-goggles corrobora .9. Source .10 e hotfix 401436e têm builds bem-sucedidos, mas nenhum Publish Mods posterior identificado; não promover source-only. Nenhum file ID .9 ou metadata binária inventado. Testar overlays, preview/filtros, EMI/JEI, wrench, Sable e Aeronautics/shaders.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Afirmações de instalação, status, dependências, mecânicas e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da versão nova.
+
 # Create: Cyber Goggles — v8.8.5
 
 ## Estado documental vigente — 27/11/2026

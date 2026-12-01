@@ -1,3 +1,27 @@
+# Create: Fast SchematicCannon — 2.6.3-neoforge
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create: Fast SchematicCannon
+- **Arquivo JAR instalado (declarado):** `CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar`.
+- **Versão instalada declarada:** `2.6.3-neoforge` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #185 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Bug Fixes + Create.
+- **Atualização/Status:** `2.6.1-neoforge` → `2.6.3-neoforge`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados, limitações de origem e granularidade explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Create #116 6.0.10; piso novo de manifesto não demonstrado. Proteção de orçamento e conservação de material não devem ser confundidas; comando administrativo.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/create-fast-schematiccannon/files/9882715
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo hash de instalação.
+
+## Auditoria incremental e contrato vigente
+
+2.6.3, 29/11/2026, Release NeoForge 1.21.1, file 9882715: nova opção `EnableCannonTickProtection`, habilitada por padrão, controla orçamento de trabalho e backoff em ticks lentos separadamente da aceleração e das salvaguardas de material. Novo comando de operador `/cfc reload` aplica TOML sem restart, rejeitando atomicamente edições inválidas. Não concluir que desativar proteção relaxa conservação. Não foi localizada publicação independente 2.6.2 específica NeoForge 1.21.1, changelog individual ou fonte correspondente; não afirmar que foi publicada ou que seu delta foi recuperado. Catálogo oficial confirma alvo .3 e basename; metadata runtime da .3 não relida, sufixo -neoforge segue identidade de distribuição. QA: reload inválido/válido, permissões, MSPT, budget/backoff, pausa/fuel/material, conservação, cursor, chunk unload, schematics remotas e completion única.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Afirmações de instalação, status, dependências, mecânicas e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da versão nova.
+
 # Create: Fast Schematic Cannon
 
 > **Autoridade física atual — 23/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#185**: JAR `CreateFastSchematicCannon-2.6.1-neoforge-1.21.1.jar`, mod id `createfastschematiccannon`, runtime `2.6.1-neoforge`, SHA-1 `ed8dbc6eb169ddf2ff5d95ed86d668f87b7e8cdc`.

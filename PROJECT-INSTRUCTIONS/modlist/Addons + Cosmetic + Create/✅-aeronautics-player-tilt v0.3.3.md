@@ -1,3 +1,27 @@
+# Aeronautics Player Tilt — 0.3.3
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Aeronautics Player Tilt
+- **Arquivo JAR instalado (declarado):** `aero_player_tilt-0.3.3.jar` (basename corroborado por catálogo secundário CF; ficha individual .3 inacessível).
+- **Versão instalada declarada:** `0.3.3` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #011 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Cosmetic + Create.
+- **Atualização/Status:** `0.2.0` → `0.3.3`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas verificáveis documentados, limitações de origem e granularidade explicitadas abaixo; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Sable #486 2.0.5 e Aeronautics Camera Sync #010 1.4.0; source 0.3.3 usa Sable 2.0.3, ACS 1.4.0, Aeronautics 1.3.0 e Create 6.0.10-280 como alvos de build, não inferir mínimos exatos. Integrar Epic Fight/Pehkui, Better Climbing, shaders e colisão server-side.
+- **Fonte:** https://github.com/MrLemonHog/aero-player-tilt/blob/088b7b6b42c5d085873598887c74acb4f360f35b/CHANGELOG.md
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo hash de instalação.
+
+## Auditoria incremental e contrato vigente
+
+Reaproveitada e conferida no changelog oficial a cadeia 0.2.1 (compat Physics Mod Pro; camera e sticky tilt); 0.2.2 (Pehkui/Pocket Sized, escala de ray/tilt, crouch); 0.2.3 (ledge height e Magnetic Boots/rotação); 0.2.4 (som e otimização); 0.2.5 (carga dedicada e persistência de teclas); 0.3.0 (API pública de tilt, gravidade, eventos, tag `aero_player_tilt:upright`, listas server-side mobList/itemList e Real Camera); [0.3.1](https://www.curseforge.com/minecraft/mc-mods/aero-player-tilt/files/9455293), 05/11 (câmera suave, detach, head clipping, respiração e sliders). **0.3.2** — commit [01ed02e](https://github.com/MrLemonHog/aero-player-tilt/commit/01ed02efa254d92ed82268ed9d7e88bb02365b61) de 28/11: barcos inclinam e carregam riders com tilt, reduz custo server de mobs/itens e de sublevels próximos, compat Better Climbing, corrige mobilidade de montarias em sublevels e preview de inventário sempre ereto. **0.3.3** — [088b7b6](https://github.com/MrLemonHog/aero-player-tilt/commit/088b7b6b42c5d085873598887c74acb4f360f35b), 01/12: não expulsa cliente de servidores sem mod (tilt desativa), corrige ghost blocks ao colocar bloco na borda e sombra do jogador deslocada com shaders. Gradle properties oficial no mesmo pin confirma 0.3.3/NeoForge 1.21.1. [Catálogo secundário espelha CF projeto 1681706](https://modpacks.ch/mods/minecraft/1681706/aeronautics-player-tilt) identifica as publicações .2/.3 e basename .3. A ficha individual CF .3 não foi recuperada; snapshots oficiais acessíveis mostram .1, desatualizados. Alvo corroborado por código do próprio autor e catálogo secundário; não atribuir file ID nem metadata nova. QA de barcos/montarias, autoridade server, servidor sem mod, ghost blocks, tilt/shaders, API e colisões pendente.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Afirmações de instalação, status, dependências, mecânicas e gates antigos são históricas; prevalecem as propriedades e alterações vigentes acima. Não equivale a QA da versão nova.
+
 # Aeronautics Player Tilt
 
 > **Autoridade física atual — 22/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#11**: `aero_player_tilt-0.2.0.jar`, mod id `aero_player_tilt`, runtime `0.2.0`.
