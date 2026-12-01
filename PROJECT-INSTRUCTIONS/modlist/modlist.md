@@ -1,3 +1,15 @@
+## Sincronização documental — 01/12/2026 (itens 9, 11–19)
+
+Sete bumps; CreativeCore 2.13.56 revalidada no catálogo oficial, sem bump. Respackopts e LibJF não possuem dossier elegível nem posição histórica localizada; não criar entrada sem posição. Sodium #512 agora corresponde ao requisito exato de Reese's #473; incompatibilidade sodiumoptionsapi permanece pendente. QA e metadata binária não verificados.
+
+- #397 Tweaks addon for MineColonies: `3.34` → [`3.36`](https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks/files/9859177). [Dossier](Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-tweaks%20v3.36.md).
+- #026 Amendments: `1.21-2.3.1` → [`1.21-2.3.2`](https://www.curseforge.com/minecraft/mc-mods/amendments/files/9930489). [Dossier](Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.2.md).
+- #512 Sodium: `0.8.14-beta.2+mc1.21.1` → [`0.8.14-beta.3+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/sodium/files/9877478). [Dossier](Performance/%E2%9C%85-sodium%20v0.8.14-beta.3%2Bmc1.21.1.md).
+- #474 Relics: `0.12.8` → [`0.12.13`](https://www.curseforge.com/minecraft/mc-mods/relics-mod/files/9929862). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Ores%20and%20Resources/%E2%9C%85-relics%20v0.12.13.md).
+- #515 Sophisticated JEI Index: `1.2.3` → [`1.2.4`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-jei-index/files/9089418). [Dossier](Addons%20%2B%20Applied%20Energistics%202%20%2B%20Refined%20Storage%20%2B%20Storage/%E2%9C%85-sophisticated-jei-index%20v1.2.4.md).
+- #049 Ars Sable: `1.2.1` → [`1.3.0`](https://www.curseforge.com/minecraft/mc-mods/ars-sable/files/9737994). [Dossier](Addons%20%2B%20API%20and%20Library%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-sable%20v1.3.0.md).
+- #301 GeckoLib: `4.9.5` → [`4.9.6`](https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9939003). [Dossier](API%20and%20Library/%E2%9C%85-geckolib-4%20v4.9.6.md).
+
 ## Sincronização documental — 01/12/2026 (itens 6–10)
 
 Instalação declarada; posição física histórica preservada; três bumps. QA e metadata binária pendentes.
@@ -28,7 +40,7 @@ Sete bumps e uma revalidação. Posições físicas e categorias preservadas; in
 - #450 Pondus Inventory [Sable]: `0.15-Beta` → [`0.15-Beta`](https://www.curseforge.com/minecraft/mc-mods/pondus-inventory/files/all) (revalidação). [Dossier](Addons%20%2B%20API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-pondus-inventory%20v0.15-Beta.md).
 - #130 Create Aeronautics: Throwable Rope Connector: `0.4.3` → [`0.5.1`](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-throwable-rope-connector/files/all) (limites de evidência no dossier). [Dossier](Addons%20%2B%20Create%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-aeronautics-throwable-rope-connector%20v0.5.1.md).
 - #518 Sophisticated Core: `1.5.42` → [`1.5.43`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9806995). [Dossier](API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md).
-- #301 GeckoLib: `4.9.4` → [`4.9.5`](https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9843659). [Dossier](API%20and%20Library/%E2%9C%85-geckolib-4%20v4.9.5.md).
+- #301 GeckoLib: `4.9.4` → [`4.9.5`](https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9843659). [Dossier](API%20and%20Library/%E2%9C%85-geckolib-4%20v4.9.6.md).
 - #349 Just Enough Items (JEI): `19.76.1.478` → [`19.76.1.482`](https://www.curseforge.com/minecraft/mc-mods/jei/files/all) (limites de evidência no dossier). [Dossier](API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.482.md).
 - #246 Eidolon : Repraised: `0.5.0.2` → [`0.5.0.9`](https://www.curseforge.com/minecraft/mc-mods/eidolon-repraised/files/9825698). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-eidolon-repraised%20v0.5.0.9.md).
 - #231 Dynamic Trees - VanillaBackport: `1.8.0` → [`2.0.0h`](https://www.curseforge.com/minecraft/mc-mods/dynamictrees-vanillabackport/files/8339928) (limites de evidência no dossier). [Dossier](Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-vanillabackport%20v2.0.0h.md).
@@ -59,7 +71,7 @@ Sete bumps e uma revalidação. Posições físicas e categorias preservadas. In
 
 Oito versões declaradas sincronizadas; posições e categorias preservadas. Tabelas anteriores são snapshots, não substituem a tabela vigente. Instalação declarada, sem leitura física nova. Create : New Furnitures tem auditoria parcial da 2.0.2, com alerta crítico de migração; não equivale a nova certificação integral.
 
-- #026 Amendments: `1.21-2.3.0` → [`1.21-2.3.1`](https://www.curseforge.com/minecraft/mc-mods/amendments/files/9827599). [Dossier](Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.1.md).
+- #026 Amendments: `1.21-2.3.0` → [`1.21-2.3.1`](https://www.curseforge.com/minecraft/mc-mods/amendments/files/9827599). [Dossier](Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.2.md).
 - #144 Create : New Furnitures: `1.1.2` → [`2.0.2`](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures) (sincronização da versão; auditoria parcial, alerta de migração de saves). [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Create%20%2B%20Structures%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-furnitures%20v2.0.2.md).
 - #336 Integrated Villages: `1.3.3+1.21.1-neoforge` → [`1.4.0+1.21.1-neoforge`](https://www.curseforge.com/minecraft/mc-mods/integrated-villages/files/9804662). [Dossier](Adventure%20and%20RPG%20%2B%20Create%20%2B%20Magic%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-villages%20v1.4.0%2B1.21.1-neoforge.md).
 - #587 Zeta: `1.1-40` → [`1.1-41`](https://www.curseforge.com/minecraft/mc-mods/zeta/files/9804404). [Dossier](API%20and%20Library/%E2%9C%85-zeta%20v1.1-41.md).
@@ -77,7 +89,7 @@ Oito versões declaradas sincronizadas; posições e categorias preservadas. Tab
 Oito versões declaradas sincronizadas; posições históricas e categorias preservadas. Tabelas anteriores são snapshots, não substituem a tabela vigente. A instalação deriva da declaração do usuário e não de leitura física nova.
 
 - #006 Advanced Core Info (ACI): `1.1.0` → [`1.6.0`](https://www.curseforge.com/minecraft/mc-mods/advanced-core-info/files/all?page=1&pageSize=20&showAlphaFiles=hide&version=1.21.1). [Dossier](API%20and%20Library/%E2%9C%85-advanced-core-info%20v1.6.0.md).
-- #397 Tweaks addon for MineColonies: `3.33` → [`3.34`](https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks/files/9454104). [Dossier](Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-tweaks%20v3.34.md).
+- #397 Tweaks addon for MineColonies: `3.33` → [`3.34`](https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks/files/9454104). [Dossier](Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-tweaks%20v3.36.md).
 - #463 Pufferfish's Attributes [Fabric & Forge & NeoForge]: `0.8.3` → [`0.8.4`](https://modrinth.com/mod/attributes/version/lUoRvJpE) (nome de arquivo corroborado por evidência cruzada). [Dossier](Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-pufferfishs-attributes%20v0.8.4.md).
 - #252 Enhanced AI: `4.3.3.0` → [`4.3.4.0`](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai/files/9842952). [Dossier](Mobs/%E2%9C%85-enhanced-ai%20v4.3.4.0.md).
 - #426 Oh The Biomes We've Gone: `2.6.0` → [`2.6.4`](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone/files/9839882). [Dossier](Biomes%20%2B%20Farming%20%2B%20Mobs%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-oh-the-biomes-weve-gone%20v2.6.4.md).
@@ -97,7 +109,7 @@ Instalação declarada pelo usuário, sem releitura física. Seis bumps e duas r
 - #519 Sophisticated Storage: `1.6.20` → [`1.6.22`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/all?page=1&pageSize=20&version=1.21.1). [Dossier](Storage/%E2%9C%85-sophisticated-storage%20v1.6.22.md).
 - #226 Dynamic Trees - BetterEnd: `2.4.0h` → [`2.4.0h`](https://www.curseforge.com/minecraft/mc-mods/dynamictrees-betterend/files/9752449) (já documentada; revalidação). [Dossier](Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-betterend%20v2.4.0h.md).
 - #227 Dynamic Trees - BetterNether: `2.4.0h` → [`2.4.0h`](https://www.curseforge.com/minecraft/mc-mods/dynamictrees-betternether/files/9752433) (já documentada; revalidação). [Dossier](Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-betternether%20v2.4.0h.md).
-- #512 Sodium: `0.8.13+mc1.21.1` → [`0.8.14-beta.2+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/sodium/files/9804257). [Dossier](Performance/%E2%9C%85-sodium%20v0.8.14-beta.2%2Bmc1.21.1.md).
+- #512 Sodium: `0.8.13+mc1.21.1` → [`0.8.14-beta.2+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/sodium/files/9804257). [Dossier](Performance/%E2%9C%85-sodium%20v0.8.14-beta.3%2Bmc1.21.1.md).
 - #316 IceAndFire Community Edition: `2.2.1-bugfix` → [`2.2.2`](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce/files/9784982). [Dossier](Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Ores%20and%20Resources%20%2B%20World%20Gen/%E2%9C%85-ice-and-fire-community-edition%20v2.2.2.md).
 - #425 ShatterLib | OctoLib: `0.6.2` → [`0.6.3.3`](https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib/files/9809320). [Dossier](API%20and%20Library/%E2%9C%85-shatterlib-octolib%20v0.6.3.3.md).
 - #335 Integrated Stronghold: `1.1.4+1.21.1-neoforge` → [`1.2.0+1.21.1-neoforge`](https://www.curseforge.com/minecraft/mc-mods/integrated-stronghold/files/9804405). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Create%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-stronghold%20v1.2.0%2B1.21.1-neoforge.md).
@@ -851,7 +863,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 023 | Alshanex's Familiars | `alshanex_familiars-1.21.1_v5.1.jar` | `1.21.1_v5.1` | `Addons + Magic + Mobs` | 22/11/2026 - 07:43 |
 | 024 | Alternate Current | `alternate_current-mc1.21-1.9.0.jar` | `1.9.0` | `Redstone + Server Utility + Technology + Utility & QoL` | 19/09/2026 - 12:06 |
 | 025 | AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar` | `6.3.8` | `Miscellaneous` | 23/10/2026 - 15:22 |
-| 026 | Amendments | `amendments-1.21-2.3.1-neoforge.jar` | `1.21-2.3.1` Release (instalação declarada; metadata não relida) | `Cosmetic + Utility & QoL` | 27/11/2026 - 15:39 |
+| 026 | Amendments | `amendments-1.21-2.3.2-neoforge.jar` | `1.21-2.3.2` Release (instalação declarada; metadata não relida) | `Cosmetic + Utility & QoL` | 01/12/2026 - 16:36 |
 | 027 | Amplified Nether | `Amplified_Nether_26.2_v1.2.16.jar` | `1.2.16` | `Biomes + Dimensions + World Gen` | 19/09/2026 - 12:06 |
 | 028 | Animal Husbandry | `AnimalHusbandry-neoforge-0.7.0.jar` | `0.7.0` | `Farming + Genetics + Mobs` | 22/11/2026 - 09:03 |
 | 029 | Create: Apokinetics | `apokinetics-1.0.6.jar` | `1.0.6` | `Addons + Automation + Create + Magic + Technology` | 17/11/2026 - 18:34 |
@@ -874,7 +886,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 046 | Ars 'n Spells | `ars_n_spells-3.4.3.jar` | `3.4.3` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Magic + Utility & QoL` | 27/11/2026 - 15:39 |
 | 047 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | `5.14.0` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Mobs` | 01/12/2026 - 16:00 |
 | 048 | Ars Polymorphia | `ars_polymorphia-1.0.3.jar` | `1.0.3` | `Addons + Magic + Storage + Utility & QoL` | 17/11/2026 - 16:11 |
-| 049 | Ars Sable | `ars_sable-1.21.1-1.2.1.jar` | `1.2.1` | `Addons + API and Library + Magic + Utility & QoL` | 22/11/2026 - 07:43 |
+| 049 | Ars Sable | `ars_sable-1.21.1-1.3.0.jar` | `1.3.0` Release (instalação declarada; metadata não relida) | `Addons + API and Library + Magic + Utility & QoL` | 01/12/2026 - 16:36 |
 | 050 | Ars Technica | `ars_technica-1.21.1-2.7.6.jar` | `2.7.6` | `Armor, Tools, and Weapons + Magic + Technology + Utility & QoL` | 23/09/2026 - 00:58 |
 | 051 | Ars Nouveau: Two-Way Portals (with immersive portal support) | `ars_two_way_portals-2.0.0.jar` | `2.0.0` | `Addons` | 19/09/2026 - 17:10 |
 | 052 | Ars Zero | `ars_zero-1.21.1-2.0.2.jar` | `2.0.2` | `Addons + Cosmetic + Magic + Technology` | 19/09/2026 - 17:10 |
@@ -1122,7 +1134,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 298 | Create Aeronautics: Gadgets & Gizmos | `gadgets-and-gizmos-bundled-V1.2.2.jar` | `1.2.2` | `Addons + Create` | 18/11/2026 - 11:28 |
 | 299 | Create: Garnished | `garnished-2.1.9.2+1.21.1-neoforged.jar` | `2.1.9.2` | `Addons + Automation + Create + Food` | 24/09/2026 - 19:05 |
 | 300 | Gaze - A Malum Addon | `gaze-1.1.7.1.jar` | `1.1.7.1` | `Addons` | 24/09/2026 - 19:05 |
-| 301 | GeckoLib | `geckolib-neoforge-1.21.1-4.9.5.jar` | `4.9.5` Release (instalação declarada; metadata não relida) | `API and Library` | 27/11/2026 - 16:02 |
+| 301 | GeckoLib | `geckolib-neoforge-1.21.1-4.9.6.jar` | `4.9.6` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 16:36 |
 | 302 | Global Packs | `globalpacks-neoforge-1.21.1-21.0.6.jar` | `21.0.6` | `Map and Information + Utility & QoL` | 24/09/2026 - 21:04 |
 | 303 | Glodium | `Glodium-1.21-2.2-neoforge.jar` | `1.21-2.2-neoforge` | `API and Library` | 24/09/2026 - 21:04 |
 | 304 | GroovyModLoader (GML) | `gml-6.0.2.jar` | `6.0.2` | `API and Library` | 24/09/2026 - 21:04 |
@@ -1211,7 +1223,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 394 | MezzConfig | `mezz_config-1.21.1-neoforge-0.5.9.jar` | `0.5.9` | `API and Library` | 17/11/2026 - 15:09 |
 | 395 | MineColonies | `minecolonies-1.1.1427-1.21.1-snapshot.jar` | `1.1.1427-1.21.1-snapshot` Beta (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures` | 01/12/2026 - 16:00 |
 | 396 | Compatibility addon for MineColonies | `MineColonies_Compatibility-1.21.1-3.57.jar` | `3.57` | `Addons + Utility & QoL` | 18/11/2026 - 08:55 |
-| 397 | Tweaks addon for MineColonies | `MineColonies_Tweaks-1.21.1-3.34.jar` | `3.34` Beta (instalação declarada; metadata não relida) | `Addons + Utility & QoL` | 27/11/2026 - 15:28 |
+| 397 | Tweaks addon for MineColonies | `MineColonies_Tweaks-1.21.1-3.36.jar` | `3.36` Beta (instalação declarada; metadata não relida) | `Addons + Utility & QoL` | 01/12/2026 - 16:36 |
 | 398 | Miner's Delight + | `minersdelight-1.21.1-1.4.5.jar` | `1.4.5` | `Cosmetic + Farming + Food` | 25/09/2026 - 12:31 |
 | 399 | Ragdoll mob corpses | `mob_ragdoll_corpse-1.1.5.jar` | `1.1.5` | `Addons + Mobs` | 25/09/2026 - 12:31 |
 | 400 | Mobstein : Revive animals and necromancy! | `mobstein-5.4.4-neoforge-1.21.1.jar` | `5.4.4` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Mobs` | 25/09/2026 - 12:31 |
@@ -1284,7 +1296,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 471 | Rechiseled | `rechiseled-1.2.6-neoforge-mc1.21.jar` | `1.2.6` | `Cosmetic` | 27/09/2026 - 16:30 |
 | 472 | Iron's Spells 'n Spellbooks: Recolor | `recolor_tablet-1.3.3+1.21.1.jar` | `1.3.3+1.21.1` | `Cosmetic + Magic` | 21/11/2026 - 01:03 |
 | 473 | Reese's Sodium Options | `reeses-sodium-options-neoforge-2.2.7-beta.2-mc1.21.1.jar` | `2.2.7-beta.2+mc1.21.1` Beta (instalação declarada; metadata não relida) | `Miscellaneous` | 01/12/2026 - 16:00 |
-| 474 | Relics | `relics-1.21.1-0.12.8.jar` | `0.12.8` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources` | 17/11/2026 - 18:40 |
+| 474 | Relics | `relics-1.21.1-0.12.13.jar` | `0.12.13` Beta (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources` | 01/12/2026 - 16:36 |
 | 475 | Reliquified L_Ender 's Cataclysm new relics fix | `reliquified-lenders-cataclysm-new-relics-fix-1.0.2.jar` | `1.0.2` | `Addons + Bug Fixes + Server Utility` | 27/09/2026 - 17:03 |
 | 476 | Reliquified Ars Nouveau | `reliquified_ars_nouveau-1.21.1-0.8.1.jar` | `0.8.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 22/10/2026 - 22:49 |
 | 477 | Reliquified Artifacts | `reliquified_artifacts-1.21.1-1.0.8.jar` | `1.0.8` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 27/09/2026 - 17:03 |
@@ -1322,10 +1334,10 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 509 | Create: Smart Bounds | `smart_bounds-1.0.0.jar` | `1.0.0` | `Bug Fixes + Create + Performance + Technology` | 27/09/2026 - 19:02 |
 | 510 | SmartBrainLib (Forge/Fabric/Quilt) | `SmartBrainLib-neoforge-1.21.1-1.16.11.jar` | `1.16.11` | `API and Library` | 27/09/2026 - 19:02 |
 | 511 | Snow! Real Magic! ⛄ (Neo/Forge) | `SnowRealMagic-1.21.1-NeoForge-12.2.7.jar` | `12.2.7` Release (instalação declarada; metadata não relida; revalidação) | `Cosmetic + Utility & QoL + World Gen` | 27/11/2026 - 15:45 |
-| 512 | Sodium | `sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar` | `0.8.14-beta.2+mc1.21.1` Beta (instalação declarada) | `Performance` | 27/11/2026 - 15:22 |
+| 512 | Sodium | `sodium-neoforge-0.8.14-beta.3-mc1.21.1.jar` | `0.8.14-beta.3+mc1.21.1` Beta (instalação declarada; metadata não relida) | `Performance` | 01/12/2026 - 16:36 |
 | 513 | Somake Spells - Iron's Spells Addon | `somakespells-1.0.9-1.21.1.jar` | `1.0.9` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 18/11/2026 - 08:55 |
 | 514 | Thirst Upgrade for Sophisticated Backpacks (Thirst Was Taken) | `sophisticated-thirst-upgrade.jar` | `0.1.8` | `Miscellaneous` | 27/09/2026 - 21:19 |
-| 515 | Sophisticated JEI Index | `sophisticated_jei_index-1.2.3+1.21.1.jar` | `1.2.3` | `Addons + Applied Energistics 2 + Refined Storage + Storage` | 27/09/2026 - 20:56 |
+| 515 | Sophisticated JEI Index | `sophisticated_jei_index-1.2.4+1.21.1.jar` | `1.2.4` Release (instalação declarada; metadata não relida) | `Addons + Applied Energistics 2 + Refined Storage + Storage` | 01/12/2026 - 16:36 |
 | 516 | Sophisticated Backpacks | `sophisticatedbackpacks-1.21.1-3.26.22.2257.jar` | `3.26.22` (JAR build .2257; metadata não relido) | `Armor, Tools, and Weapons + Storage` | 22/11/2026 - 15:25 |
 | 517 | Sophisticated Backpacks Create Integration | `sophisticatedbackpackscreateintegration-1.21.1-0.2.0.168.jar` | `0.2.0` | `Addons + Storage` | 27/09/2026 - 21:19 |
 | 518 | Sophisticated Core | `sophisticatedcore-1.21.1-1.5.44.2506.jar` | `1.5.44` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 16:09 |
@@ -1596,7 +1608,7 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 
 **Gates ainda PENDENTES:** inspecionar os quatro JARs e metadados reais (IDs/ranges/hash/JarJar); comparar recipe JSON e KubeJS para #160; validar ABI Source/linked lifecycle para #054; JEI protocol, packet, Mixin e config client/server para #515; hidratação Reclaimed/Fixed para #514. Em cópia com backup de mundo: dedicated server + cliente, dois jogadores, Tom's recipe transfer, Source upgrade/linked groups, Create contraptions, save/restart, chunk unload/reload, anti-dupe e rollback. **CI do repositório não constitui essa certificação.** Core/Backpacks/Storage e bridges da PR #893 permanecem candidatos, não instalação.
 
-**Dossiês correspondentes:** [#054](./Magic%20%2B%20Storage%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-sophisticated-compatibility%20v0.3.0.md), [#160](./Addons%20%2B%20Create%20%2B%20Processing/%E2%9C%85-create-sophisticated-backpacks-compat%20v1.0.md), [#514](./Miscellaneous/%E2%9C%85-sophisticated-thirst-upgrade%20v0.1.8.md), [#515](./Addons%20%2B%20Applied%20Energistics%202%20%2B%20Refined%20Storage%20%2B%20Storage/%E2%9C%85-sophisticated-jei-index%20v1.2.3.md).
+**Dossiês correspondentes:** [#054](./Magic%20%2B%20Storage%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-sophisticated-compatibility%20v0.3.0.md), [#160](./Addons%20%2B%20Create%20%2B%20Processing/%E2%9C%85-create-sophisticated-backpacks-compat%20v1.0.md), [#514](./Miscellaneous/%E2%9C%85-sophisticated-thirst-upgrade%20v0.1.8.md), [#515](./Addons%20%2B%20Applied%20Energistics%202%20%2B%20Refined%20Storage%20%2B%20Storage/%E2%9C%85-sophisticated-jei-index%20v1.2.4.md).
 
 
 ## Errata prioritária — projeto do Ars Compat #054 (13/10/2026, após PR #894)
@@ -1763,10 +1775,10 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 16 | Vanilla Backport | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Biomes%20%2B%20Mobs%20%2B%20Ores%20and%20Resources%20%2B%20World%20Gen/%E2%9C%85-vanillabackport%20v1.1.7.10.md) | `1.1.7.10` | 1.2 (Release NeoForge 1.21.1, 18/10) | **AUDITORIA DOCUMENTAL; MIGRAÇÃO MAJOR E BRIDGES EXIGEM QA** |
 | 17 | Platform | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-platform%20v1.3.3.md) | `1.3.3` | 1.4 | **PENDENTE** |
 | 18 | FTB XMod Compat | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-ftb-xmod-compat%20v21.1.11.md) | `21.1.11` | 21.1.14 (Release NeoForge 1.21.1, 27/10) | **DOCUMENTAÇÃO REVISADA; UPGRADE BLOQUEADO: FTB Library 2101.1.38+** |
-| 19 | Amendments | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.1.md) | `1.21-2.1.10` | 2.2.0 | **PENDENTE** |
+| 19 | Amendments | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.2.md) | `1.21-2.1.10` | 2.2.0 | **PENDENTE** |
 | 20 | Alshanex's Familiars | [Abrir `.md`](./Addons%20%2B%20Magic%20%2B%20Mobs/%E2%9C%85-alshanexs-familiars%20v1.21.1_v5.1.md) | `1.21.1_v4.0.3` | 5.0 (Release NeoForge 1.21.1, 21/10) | **AUDITORIA DOCUMENTAL; BACKUP E FAMILIARSLIB EXIGIDOS** |
 | 21 | Create:Tracks+ | [Abrir `.md`](./Create/%E2%9C%85-create-tracks-plus%20v1.0.6b6.md) | `1.0.6b6` | Anunciado beta6; JAR publicado `tracks_plus-1.0.6b7.jar` (15/10) | **BLOQUEADO: ausência de changelog/diff b6→b7** |
-| 22 | Relics | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Ores%20and%20Resources/%E2%9C%85-relics%20v0.12.8.md) | `0.12.8` | 0.12.9 Beta (18/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; Beta não promovida** |
+| 22 | Relics | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Ores%20and%20Resources/%E2%9C%85-relics%20v0.12.13.md) | `0.12.8` | 0.12.9 Beta (18/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; Beta não promovida** |
 | 23 | Lychee [Neo/Forge] | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-lychee-tweaker%20v6.7.0%2Bneoforge.md) | `6.7.0+neoforge` | 6.7.1 Beta (17/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; Beta não promovida** |
 | 24 | EMF Compat: Core | [Abrir `.md`](./API%20and%20Library%20%2B%20Cosmetic/%E2%9C%85-emf-compat-core%20v2.0.0.md) | `2.0.0` | 2.3.2 (NeoForge 1.21.1, 16/10) | **BLOQUEADO: delta individual 2.3.1 não isolado** |
 | 25 | Supplementaries | [Abrir `.md`](./Cosmetic%20%2B%20Miscellaneous%20%2B%20Redstone%20%2B%20Storage/%E2%9C%85-supplementaries%20v1.21.1-4.1.4.md) | `1.21.1-3.9.9` | 4.0.2 (16/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; QA físico pendente** |

@@ -1,3 +1,27 @@
+# Sophisticated JEI Index — 1.2.4
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Sophisticated JEI Index
+- **Arquivo JAR instalado (declarado):** `sophisticated_jei_index-1.2.4+1.21.1.jar`
+- **Versão instalada declarada:** `1.2.4` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #515.
+- **Categoria CurseForge / pasta:** Addons + Applied Energistics 2 + Refined Storage + Storage.
+- **Atualização/Status:** `1.2.3` → `1.2.4`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/sophisticated-jei-index/files/9089418
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+1.2.4 (07/10): CF sem changelog; upstream [notas de release fa06464](https://github.com/AmicBeam/Sophisticated-JEI-Index/commit/fa06464034db2c86ce483008630c4e9690bbc91c), [5e2b83a](https://github.com/AmicBeam/Sophisticated-JEI-Index/commit/5e2b83aa5f1433c20b08ee0cf7bcd840082c8f77) suporte à API realocada de linked backpacks 1.21.1, [54bcfae](https://github.com/AmicBeam/Sophisticated-JEI-Index/commit/54bcfaeae749f17c47afd62136e985b9132ea1a2) suporte a protocolos JEI anteriores selecionados, [a2fe398](https://github.com/AmicBeam/Sophisticated-JEI-Index/commit/a2fe398d33f04586bf70f1f2c887edf25e4a0510) verificação upstream com JEI/backpacks recentes. Histórico de commits consultado; delta binário e mínimos exatos não verificados. Commit de source 1.2.5 posterior não é publicação CF demonstrada, não promover. Testar recipe transfer server-authoritative, linked backpacks, Tom's Storage, JEI e prevenção de dupe/loss.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # Sophisticated JEI Index
 
 > **Autoridade física atual — 27/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física **#515**: JAR `sophisticated_jei_index-1.2.3+1.21.1.jar`, mod id `sophisticated_jei_index`, runtime `1.2.3`, SHA-1 `0b32bc2fef551923b37356e747d6eca835e521d5`.

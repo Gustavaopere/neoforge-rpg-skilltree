@@ -1,3 +1,27 @@
+# Sodium — 0.8.14-beta.3+mc1.21.1
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Sodium
+- **Arquivo JAR instalado (declarado):** `sodium-neoforge-0.8.14-beta.3-mc1.21.1.jar`
+- **Versão instalada declarada:** `0.8.14-beta.3+mc1.21.1` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #512.
+- **Categoria CurseForge / pasta:** Performance.
+- **Atualização/Status:** `0.8.14-beta.2+mc1.21.1` → `0.8.14-beta.3+mc1.21.1`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/sodium/files/9877478
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Beta.3 (28/11): notas do CF repetem a cadeia de fixes anterior (vertexIndex, early window, prefixo de mixins, retorno Iris, render distance, fullscreen Linux e modelo pitcher plant); não atribuir novamente esses deltas à beta.3. [Compare oficial beta.2→beta.3](https://github.com/CaffeineMC/sodium/compare/mc1.21.1-0.8.14-beta.2...mc1.21.1-0.8.14-beta.3): dois commits; mudanças em BuildConfig.kt, fabric.mod.json e manifesto NeoForge; sem novo delta de código de renderer identificado. Versão com + na identificação, - no filename oficial. Requisito exato de Reese's Sodium Options 2.2.7-beta.2 agora corresponde ao índice; incompatibilidade separada com sodiumoptionsapi continua pendente. Testar Iris, mixins de addons, ETF, Create/Sable e fullscreen.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # Sodium — 0.8.14-beta.2+mc1.21.1
 
 ## Propriedades vigentes — 27/11/2026

@@ -1,3 +1,27 @@
+# Amendments — 1.21-2.3.2
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Amendments
+- **Arquivo JAR instalado (declarado):** `amendments-1.21-2.3.2-neoforge.jar`
+- **Versão instalada declarada:** `1.21-2.3.2` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #026.
+- **Categoria CurseForge / pasta:** Cosmetic + Utility & QoL.
+- **Atualização/Status:** `1.21-2.3.1` → `1.21-2.3.2`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/amendments/files/9930489
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+2.3.2 (30/11): smart pickup despawn permite que mobs que coletaram itens desapareçam após 10 minutos, devolvendo o item como drop; tags permitem personalização, IDs/defaults exatos não verificados. Correções menores não individualizadas pelo autor. Testar persistência, despawn, drops, ownership e tags; evitar assumir que aplica a todos os mobs. Moonlight Lib e Supplementaries: mínimos novos não confirmados, item 26 da lista para Moonlight.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # Amendments — 1.21-2.3.1
 
 ## Propriedades vigentes — 27/11/2026

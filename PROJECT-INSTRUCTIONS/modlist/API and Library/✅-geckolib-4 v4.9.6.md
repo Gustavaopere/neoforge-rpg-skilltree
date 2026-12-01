@@ -1,3 +1,27 @@
+# GeckoLib — 4.9.6
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** GeckoLib
+- **Arquivo JAR instalado (declarado):** `geckolib-neoforge-1.21.1-4.9.6.jar`
+- **Versão instalada declarada:** `4.9.6` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #301.
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** `4.9.5` → `4.9.6`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9939003
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+4.9.6 (30/11): corrige avaliação de rotação em expressões Molang; restaura campos dummy em GeoModel para evitar crashes de mixins antigos, sem efeito funcional desses campos. Não assumir ABI geral corrigida. Regressar animações, models, controllers, tooltips Relics e consumers Ice and Fire, Ars Nouveau e outros; mínimos novos não demonstrados.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # GeckoLib — 4.9.5
 
 ## Propriedades vigentes — 27/11/2026

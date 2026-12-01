@@ -1,3 +1,27 @@
+# Ars Sable — 1.3.0
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Ars Sable
+- **Arquivo JAR instalado (declarado):** `ars_sable-1.21.1-1.3.0.jar`
+- **Versão instalada declarada:** `1.3.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #049.
+- **Categoria CurseForge / pasta:** Addons + API and Library + Magic + Utility & QoL.
+- **Atualização/Status:** `1.2.1` → `1.3.0`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/ars-sable/files/9737994
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+1.3.0 (21/11): novo glyph Target Simulated Level permite aplicar força ao sublevel simulado inteiro com Gravity, Knockback, Launch, Leap, Pull e Rotate. Não confundir força sobre corpo físico com dano/efeito de entidade individual. Testar direção, escala, autoridade server, repetição, energia e lifecycle Sable; não inferir fórmula de força ou IDs de registro. Ars Nouveau 5.14.0 no índice; compatibilidade exata com este release e Sable 2.0.5 não demonstrada.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # Ars Sable — versão 1.2.1 (atualização declarada em 22/11/2026)
 
 > **Estado vigente — 22/11/2026:** versão `1.2.1`, JAR oficial `ars_sable-1.21.1-1.2.1.jar`, **instalação declarada pelo usuário**; [CurseForge file 9642466](https://www.curseforge.com/minecraft/mc-mods/ars-sable/files/9642466). Posição histórica preservada. A confirmação deriva do pedido, não de novo dump do diretório local.

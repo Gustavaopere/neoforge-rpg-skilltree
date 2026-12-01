@@ -1,3 +1,35 @@
+# Relics — 0.12.13
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Relics
+- **Arquivo JAR instalado (declarado):** `relics-1.21.1-0.12.13.jar`
+- **Versão instalada declarada:** `0.12.13` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #474.
+- **Categoria CurseForge / pasta:** Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources.
+- **Atualização/Status:** `0.12.8` → `0.12.13`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/relics-mod/files/9929862
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+Todas as publicações posteriores são Beta NeoForge 1.21.1:
+
+- [0.12.9](https://www.curseforge.com/minecraft/mc-mods/relics-mod/files/9241566) (18/10): mimificação de Shield of Retaliation; corrige spam com tecla não vinculada; possíveis fixes de shader Glitchy Mantle e falling star.
+- [0.12.10](https://www.curseforge.com/minecraft/mc-mods/relics-mod/files/9304148) (24/10): UI creative e crash ao mover relíquia inspecionada; targeting de villagers, otimização Backpacks, efeitos client Glitchy Mantle/Jellyfish Necklace/Leafy Mantle/Ring of Seven Deadly Sins, possível fix Experience Disperser, sparks Roller Skate, compat Stellara, crash dedicated appendHoverText e traduções pt_br/zh_cn/ja_jp.
+- [0.12.11](https://www.curseforge.com/minecraft/mc-mods/relics-mod/files/9339150) (outubro): animações de research UI e partículas/frames de tooltips; corrige FPS ligado ao fog shader e grandes quantidades de XP, tradução zh_cn.
+- [0.12.12](https://www.curseforge.com/minecraft/mc-mods/relics-mod/files/9916916) (29/11): **progressão substituída**. Nível fortalece automaticamente habilidades desbloqueadas; upgrades manuais e respectivos pontos removidos. Níveis/ranks/XP existentes migram, stats recalculados. Rank-up consome XP do jogador e 1 Rank Point do tipo; ranks elevam level cap e desbloqueiam efeitos. Shatter consome cópia e concede 1 ponto + 1 por rank, compartilhado pelo tipo. Locks abertos por personagem/tipo, cada cópia ainda respeita level/rank, alguns locks podem precisar reabertura. Toggle individual de habilidades. Stacking de cópias por stat: diminishing returns 100%/50%/25% para as três primeiras ordenadas; outros stats best-only ou trigger independente; regras de sinergia e tooltips de contribuição. Midnight Mantle skybox, gradients, compat de borda GeckoLib e menus Sophisticated Core; configs antigos usam defaults para stats ausentes. Alerta upstream AE2: cópias idênticas após migração em uma mesma ME cell podem desaparecer; retirar antes da atualização se AE2 presente (não consta como top-level no snapshot histórico).
+- 0.12.13 (30/11): stacking entre relíquias distintas no mesmo grupo, tooltip identifica membros; corrige sparks Jellyfish Necklace atingindo dono; possível fix render Glitchy Mask.
+
+Contrato vigente: qualquer descrição histórica de ability points/upgrade manual não é aplicável à .13. Para perks, não duplicar scaling/stacking nativo, nem reintroduzir pontos removidos; revalidar ABI e ownership de Rank Points/locks, persistência e sincronização antes de implementar. Curios e ShatterLib/OctoLib historicamente requeridos; mínimos novos não confirmados. QA de migração de save, addons Reliquified, shatter, locks, stacking e multiplayer pendente.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # Relics
 
 > **Autoridade física atual — 27/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física **#474**: JAR `relics-1.21.1-0.12.8.jar`, mod id `relics`, runtime `0.12.8`, SHA-1 `1fe7d57ebfa56ebd0aeecfed01075f8b55b94ef7`. Curios `9.5.1+1.21.1`, OctoLib `0.6.2`, Sophisticated Backpacks `3.26.3` e Artifacts `13.2.5` permanecem presentes. A versão do próprio Relics continua `0.12.8`.

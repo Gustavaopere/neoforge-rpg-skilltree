@@ -10,7 +10,7 @@
 - **Estado da pesquisa:** publicação, changelog/delta e requisitos documentados; metadata e QA pendentes.
 - **Estado no pack:** instalação confirmada por declaração do usuário, não inspeção do JAR local.
 - **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9922679).
-- **Dependências / compatibilidade / riscos:** Template NeoForge e build do tag mc1.21.1-2.2.7-beta.2 exigem Sodium exatamente 0.8.14-beta.3+mc1.21.1; #512 ainda beta.2, dependência aguardando sincronização documental no item 14. Controlify opcional >=3.0.0; sodiumoptionsapi incompatível em qualquer versão. O registro histórico de Sodium Options API 1.0.10 precisa de reconciliação, não é veto documental.
+- **Dependências / compatibilidade / riscos:** Template NeoForge e build do tag mc1.21.1-2.2.7-beta.2 exigem Sodium exatamente 0.8.14-beta.3+mc1.21.1; #512 agora registra beta.3, requisito exato reconciliado documentalmente em 01/12/2026 (item 14); sem QA de runtime. Controlify opcional >=3.0.0; sodiumoptionsapi incompatível em qualquer versão. O registro histórico de Sodium Options API 1.0.10 precisa de reconciliação, não é veto documental.
 - **Atualização/Status:** atualizado documentalmente para 2.2.7-beta.2+mc1.21.1; sem homologação em jogo.
 - **Procedência:** declaração do usuário + fontes oficiais; SHA e metadata binária não verificados.
 

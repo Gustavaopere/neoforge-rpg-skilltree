@@ -1,3 +1,27 @@
+# Tweaks addon for MineColonies — 3.36
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Tweaks addon for MineColonies
+- **Arquivo JAR instalado (declarado):** `MineColonies_Tweaks-1.21.1-3.36.jar`
+- **Versão instalada declarada:** `3.36` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #397.
+- **Categoria CurseForge / pasta:** Addons + Utility & QoL.
+- **Atualização/Status:** `3.34` → `3.36`.
+- **Estado no pack:** instalação declarada pelo usuário; sem nova inspeção física.
+- **Estado da pesquisa:** publicações identificadas; deltas e lacunas documentados na seção vigente; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** consultar contrato vigente abaixo; mínimos novos não inferidos, nenhuma pendência de dependência bloqueia a sincronização.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks/files/9859177
+- **Procedência:** declaração do usuário, publicações oficiais e histórico upstream quando indicado; sem novos hashes ou metadata binária.
+
+## Auditoria incremental e contrato vigente
+
+3.35 (26/11, CF 9826713): atualiza dependência MineColonies e remove `dyerDisableBleaching`, pois o core removeu bleaching de lã. 3.36 (28/11): adiciona `disableFoodTierEatingTimeMultiplier` (default: alimentos usam tempo-base independente do tier); reparos/upgrades em lote usam o builder selecionado na janela. Alvos publicados: MineColonies 1.1.1426-snapshot, Structurize 1.0.840, Multi-Piston 1.2.58, BlockUI 1.0.212-snapshot, Domum Ornamentum 1.0.237-snapshot. Índice MineColonies 1.1.1427 e Domum 1.0.236: último abaixo do alvo publicado, não confundir alvo com mínimo de manifesto. Testar AI de citizens, migração de configs e requests. [3.35](https://www.curseforge.com/minecraft/mc-mods/minecolonies-tweaks/files/9826713).
+
+## Histórico documental preservado
+
+> O conteúdo abaixo corresponde às versões e auditorias anteriores. Afirmações de instalação, dependências, mecânicas, status e gates antigos são históricas; prevalecem as propriedades e mudanças vigentes acima. Não interpretar como QA da nova versão.
+
 # Tweaks addon for MineColonies — 3.34
 
 ## Propriedades vigentes — 27/11/2026
