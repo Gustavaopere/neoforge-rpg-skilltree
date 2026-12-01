@@ -1,3 +1,27 @@
+# Modonomicon — 1.123.2
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Modonomicon
+- **Arquivo JAR instalado (declarado):** `modonomicon-1.21.1-neoforge-1.123.2.jar`.
+- **Versão instalada declarada:** `1.123.2` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #404 (preservada).
+- **Categoria CurseForge / pasta:** Adventure and RPG + API and Library + Map and Information.
+- **Atualização/Status:** `1.123.1` → `1.123.2`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas documentados; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Biblioteca de livros/guias e progressão por advancements; consumidores existentes devem ser testados. CommonMark embarcada historicamente, sem inventar metadata ou mínimos novos.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/9915764
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo SHA de instalação.
+
+## Auditoria incremental e contrato vigente
+
+1.123.2 (29/11/2026), Release NeoForge 1.21.1, CF 9915764. [Commit 9ca431f](https://github.com/klikli-dev/modonomicon/commit/9ca431f) indicado pelo changelog oficial: trata advancements sem informações de display e agrega atualizações de desbloqueios por advancement, evitando atualizações redundantes; relevância para livros que desbloqueiam entradas por condições de progresso, especialmente chains de advancements sem display. Não inferir novo formato de livro ou migração obrigatória. Sem outras publicações intermediárias após 1.123.1 localizadas para o alvo; não usar linha 26.x nem sources.jar. QA: avanços com/sem display, unlocks encadeados, progresso sincronizado, reload, bookmarks e consumidores.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Prevalecem as propriedades e alterações vigentes acima. Gates antigos não constituem QA da nova versão.
+
 # Modonomicon — 1.123.1 (instalação declarada em 22/11/2026)
 
 > **Versão vigente declarada pelo usuário:** 1.120.4 → **1.123.1**, arquivo oficial `modonomicon-1.21.1-neoforge-1.123.1.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/9646793)). O novo JAR local e seu metadata/SHA não foram inspecionados nesta sessão.

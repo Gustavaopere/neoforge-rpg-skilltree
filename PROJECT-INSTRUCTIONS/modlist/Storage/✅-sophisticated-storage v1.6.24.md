@@ -1,3 +1,27 @@
+# Sophisticated Storage — 1.6.24
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Sophisticated Storage
+- **Arquivo JAR instalado (declarado):** `sophisticatedstorage-1.21.1-1.6.24.2256.jar`.
+- **Versão instalada declarada:** `1.6.24` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #519 (preservada).
+- **Categoria CurseForge / pasta:** Storage.
+- **Atualização/Status:** `1.6.22` → `1.6.24`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas documentados; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** [Gradle pin 87a0a12](https://github.com/P3pp3rF1y/SophisticatedStorage/blob/87a0a12d07a0174a1a8c1c94a4f62214da27c037/gradle.properties) e [template](https://github.com/P3pp3rF1y/SophisticatedStorage/blob/87a0a12d07a0174a1a8c1c94a4f62214da27c037/src/main/templates/META-INF/neoforge.mods.toml): Core requerido [1.21.1-1.5.44,1.21.2), NeoForge ≥21.1.229, JEI opcional ≥19.9.0. #518 Core 1.5.44 já registrado, requisito numérico satisfeito. #520 Storage Create Integration 0.1.25 exige Storage ≥1.6.23 conforme source; 1.6.24 resolve a pendência documental. Não homologar compatibilidade de runtime, Backpacks é referência de build e integração.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/9922514
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo SHA de instalação.
+
+## Auditoria incremental e contrato vigente
+
+**1.6.23.2253** (29/11/2026, [listagem oficial CF](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/all), Release): adiciona suporte a tanques móveis para integrações de storage, conforme [commit aba8df4](https://github.com/P3pp3rF1y/SophisticatedStorage/commit/aba8df4ef089b026ba0cc5bd827a1ae8ea39227a) de 26/11 e gradle.properties do mesmo pin (mod_version=1.6.23, Core 1.5.44). **1.6.24.2256** (30/11, CF 9922514): corrige prévias duplicadas de arraste em shulker boxes novas, [commit 87a0a12](https://github.com/P3pp3rF1y/SophisticatedStorage/commit/87a0a12d07a0174a1a8c1c94a4f62214da27c037). Não confundir duplicação visual com duplicação de itens. JAR oficial confirmado; versão de source 1.6.24 e build .2256 preservados separadamente, metadata local não lida. QA: tanks móveis, fluid conservation, linked storage groups, Create assemble/disassemble, preview shulker e upgrades, packed storage, restart, multiplayer. Integração #520 reconciliada neste lote.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Prevalecem as propriedades e alterações vigentes acima. Gates antigos não constituem QA da nova versão.
+
 # Sophisticated Storage — 1.6.22
 
 ## Propriedades vigentes — 27/11/2026

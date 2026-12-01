@@ -1,3 +1,27 @@
+# Create: Ratatouille — 1.4.1
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create: Ratatouille
+- **Arquivo JAR instalado (declarado):** `create_ratatouille-1.21.1-1.4.1.jar`.
+- **Versão instalada declarada:** `1.4.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #155 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Automation + Create + Farming + Food.
+- **Atualização/Status:** `1.4.0` → `1.4.1`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** versão oficial e deltas upstream confirmados; ausência de changelog e pin binário exato explicitados; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Create ≥6.0.7, Farmer's Delight ≥1.2.9, NeoForge ≥21.1.219 conforme [template upstream](https://github.com/TeamStarfruit/Ratatouille/blob/df53a2beab474d2fe9ee04cf5fb7d75fe73093d0/src/main/templates/META-INF/neoforge.mods.toml) e gradle.properties pinados; Sable opcional [2.0.0,3.0.0), Create Central Kitchen opcional ≥2.1.3. Build usa Create 6.0.10-281 e inclui Sable Companion API via JarJar com preferência 1.6.0; não cadastrar dependência embarcada como mod top-level. #116 Create 6.0.10 e #486 Sable 2.0.5 registrados. Manifesto binário não extraído.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/create-ratatouille/files/9873274
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo SHA de instalação.
+
+## Auditoria incremental e contrato vigente
+
+1.4.1 (28/11/2026, Release NeoForge 1.21.1), catálogo oficial CF 9873274 identifica o JAR e informa ausência de changelog; [Modrinth do autor](https://modrinth.com/mod/create-ratatouille/version/1.4.1) também sem changelog. A branch upstream `1.21.1-create0.6` confirma versão 1.4.1 em [gradle.properties do pin df53a2b](https://github.com/TeamStarfruit/Ratatouille/blob/df53a2beab474d2fe9ee04cf5fb7d75fe73093d0/gradle.properties). Deltas comprovados em source: [0b628e2](https://github.com/TeamStarfruit/Ratatouille/commit/0b628e2aab156fb7b33a774972655d0b58d0ef22) (11/07) evita render de filterbox em faces internas do mesmo Oven; [PR 41](https://github.com/TeamStarfruit/Ratatouille/pull/41) (merge 19/09) corrige verificação de inventário de saída da Compost Tower; [dea3ab3](https://github.com/TeamStarfruit/Ratatouille/commit/dea3ab37670b132cefdbdab3757a21bb36133d69) (28/11) adiciona `c:bio_gas` com fluido flowing e refatora registro JEI; [8b3f035](https://github.com/TeamStarfruit/Ratatouille/commit/8b3f035a6b364939e521b297dba4906f5e371cf6) remove melão, abóbora e cacto de `ratatouille:compostable_items_1to1`; [6144110](https://github.com/TeamStarfruit/Ratatouille/commit/6144110eecd89b8ad001e64e9775e971d6bad2f2) adiciona definição de combustível biogás para Create Diesel Generators (integração condicional; valores fonte normal 64 rpm/1024 su, modular 64/1536, huge 128/3072, burn_rate 0.1 e burner_multiplier 0.4, unidades/consumo efetivos dependem do consumer); [df53a2b](https://github.com/TeamStarfruit/Ratatouille/commit/df53a2beab474d2fe9ee04cf5fb7d75fe73093d0) faz Spreader resolver alvos fertilizáveis incluindo sublevels Sable, sem confundir capim/ar com alvos válidos. Deltas source do período não constituem prova de pin exato do JAR publicado. Nenhuma release intermediária 1.21.1 entre 1.4.0 e 1.4.1 localizada. QA: Oven, output/overflow de compostagem, recipes/tags e JEI, biogás, Spreader em contraptions, reload, saves e dedicado.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Prevalecem as propriedades e alterações vigentes acima. Gates antigos não constituem QA da nova versão.
+
 # Ratatouille
 
 > **Autoridade física atual — 23/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#155**: JAR `create_ratatouille-1.21.1-1.4.0.jar`, mod id `ratatouille`, runtime `1.4.0`, SHA-1 `443f8625eb7df0c56bfef86f8dcc982d295f566c`.

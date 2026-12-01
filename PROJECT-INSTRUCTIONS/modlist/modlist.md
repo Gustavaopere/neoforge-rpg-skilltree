@@ -1,3 +1,18 @@
+## Sincronização documental — 01/12/2026 (itens 9, 18, 33, 40, 43–48)
+
+Cinco versões sincronizadas, uma pendência resolvida e uma revalidação sem bump. Instalação declarada; posições históricas preservadas. Metadata binária e runtime não inspecionados.
+
+- #310 GTBC's SpellLib/API 3.1.2-1.21.1: [ficha oficial 9943896](https://www.curseforge.com/minecraft/mc-mods/gtbcs-spelllib/files/9943896) agora acessível; filename e changelog .2 confirmados, pendência do lote anterior encerrada. [Dossier](Addons%20%2B%20API%20and%20Library/%E2%9C%85-gtbcs-spelllib%20v3.1.2-1.21.1.md).
+- #155 Create: Ratatouille: `1.4.0` → [`1.4.1`](https://www.curseforge.com/minecraft/mc-mods/create-ratatouille/files/9873274). [Dossier](Addons%20%2B%20Automation%20%2B%20Create%20%2B%20Farming%20%2B%20Food/%E2%9C%85-ratatouille%20v1.4.1.md).
+- #404 Modonomicon: `1.123.1` → [`1.123.2`](https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/9915764). [Dossier](Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-modonomicon%20v1.123.2.md).
+- #254 [EMF] Entity Model Features [Fabric & Forge]: `3.3.5` → [`3.3.15`](https://www.curseforge.com/minecraft/mc-mods/entity-model-features/files/all?page=1&version=1.21.1). [Dossier](Cosmetic%20%2B%20Mobs%20%2B%20Utility%20%26%20QoL/%E2%9C%85-entity-model-features%20v3.3.15.md).
+- #138 Create: Connected: `1.3.3-mc1.21.1` → [`1.3.4-mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/create-connected/files/9868814). [Dossier](Addons%20%2B%20Automation%20%2B%20Cosmetic%20%2B%20Create%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-connected%20v1.3.4-mc1.21.1.md). Categoria Cosmetic acrescentada conforme CF.
+- #519 Sophisticated Storage: `1.6.22` → [`1.6.24`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/9922514). [Dossier](Storage/%E2%9C%85-sophisticated-storage%20v1.6.24.md).
+- #520 Storage Create Integration: requisito Storage >=1.6.23 agora atendido documentalmente por #519 1.6.24; Core #518 1.5.44 registrado. Sem QA de runtime. Dossier de integração atualizado.
+- #484 Create: Rubberworks 1.1.4 revalidada no [catálogo oficial](https://www.curseforge.com/minecraft/mc-mods/create-rubberworks/files/all) e Modrinth do autor, sem versão posterior demonstrada; JAR e data do dossier preservados.
+- #575 Fundamental Principles: [fonte secundária](https://modpacks.ch/mods/minecraft/1347399/fundamental-principles-iron-s-spells-addon) indica 1.1.8 (29/11), display fundamental_principles_v_1.1.8.jar e basename ypfundamentals-1.1.8.jar, mas a ficha oficial não foi recuperada, catálogo oficial disponível ainda indica 1.1.7.1 e source main não confirma 1.1.8. Não promover sem identificação primária da publicação. Dossier/linha preservados.
+- Itens 9 Respackopts e 18 LibJF: nenhum dossier elegível nem posição histórica localizada; não criar entrada arbitrária.
+
 ## Sincronização documental — 01/12/2026 (itens 9, 18, 33, 36–42)
 
 Seis versões sincronizadas. Instalação declarada, sem novo dump físico; fontes oficiais e ressalvas por item. Dossiers e posições históricas preservados. QA/metadata pendentes.
@@ -152,7 +167,7 @@ Oito versões declaradas sincronizadas; posições históricas e categorias pres
 Instalação declarada pelo usuário, sem releitura física. Seis bumps e duas revalidações. Posições físicas históricas preservadas. Dependências e QA não bloqueiam a documentação. As tabelas históricas registram estados de suas datas; as linhas vigentes são a autoridade documental atual.
 
 - #207 CreativeCore: `2.13.55` → [`2.13.56`](https://www.curseforge.com/minecraft/mc-mods/creativecore/files/9788664). [Dossier](API%20and%20Library/%E2%9C%85-creativecore%20v2.13.56.md).
-- #519 Sophisticated Storage: `1.6.20` → [`1.6.22`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/all?page=1&pageSize=20&version=1.21.1). [Dossier](Storage/%E2%9C%85-sophisticated-storage%20v1.6.22.md).
+- #519 Sophisticated Storage: `1.6.20` → [`1.6.22`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/all?page=1&pageSize=20&version=1.21.1). [Dossier](Storage/%E2%9C%85-sophisticated-storage%20v1.6.24.md).
 - #226 Dynamic Trees - BetterEnd: `2.4.0h` → [`2.4.0h`](https://www.curseforge.com/minecraft/mc-mods/dynamictrees-betterend/files/9752449) (já documentada; revalidação). [Dossier](Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-betterend%20v2.4.0h.md).
 - #227 Dynamic Trees - BetterNether: `2.4.0h` → [`2.4.0h`](https://www.curseforge.com/minecraft/mc-mods/dynamictrees-betternether/files/9752433) (já documentada; revalidação). [Dossier](Addons%20%2B%20World%20Gen/%E2%9C%85-dynamic-trees-betternether%20v2.4.0h.md).
 - #512 Sodium: `0.8.13+mc1.21.1` → [`0.8.14-beta.2+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/sodium/files/9804257). [Dossier](Performance/%E2%9C%85-sodium%20v0.8.14-beta.3%2Bmc1.21.1.md).
@@ -1019,7 +1034,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 135 | Create: Blaze Burner Fuels | `create_blaze_burner_fuels-1.0.2-neoforge-1.21.1.jar` | `1.0.2` Release (instalação declarada; metadata não relida) | `Automation + Create + Energy + Ores and Resources + Processing` | 01/12/2026 - 16:00 |
 | 136 | Create: Cold Sweat | `create_cold_sweat-1.1.2.jar` | `1.1.2` | `Addons + Create + Utility & QoL` | 23/09/2026 - 08:34 |
 | 137 | Create: Colony Logistics | `create_colony_logistics-1.3.3.jar` | `1.3.3` | `Addons + Create` | 23/09/2026 - 08:34 |
-| 138 | Create: Connected | `create_connected-1.3.3-mc1.21.1.jar` | `1.3.3-mc1.21.1` | `Addons + Automation + Create + Utility & QoL` | 23/09/2026 - 08:34 |
+| 138 | Create: Connected | `create_connected-1.3.4-mc1.21.1.jar` | `1.3.4-mc1.21.1` Release (instalação declarada; metadata não relida) | `Addons + Automation + Cosmetic + Create + Utility & QoL` | 01/12/2026 - 20:08 |
 | 139 | Create: Arm-made Cuisine | `create_cuisine-1.0.0-mc1.21.1-neoforge.jar` | `1.0.0` | `Automation + Create + Food` | 23/09/2026 - 08:35 |
 | 140 | Create: Curios Backtank | `create_curios_backtank-neoforge-1.21.1-1.0.1.jar` | `1.0.1` | `Addons + Armor, Tools, and Weapons + Automation + Create` | 23/10/2026 - 02:18 |
 | 141 | Create: Deep Dark | `create_deep_dark-3.0.2-neoforge-1.21.1.jar` | `3.0.2` | `Adventure and RPG + Armor, Tools, and Weapons + Biomes + Create + Ores and Resources` | 23/09/2026 - 08:35 |
@@ -1036,7 +1051,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 152 | Create: Pattern Schematics | `create_pattern_schematics-2.0.10.jar` | `2.0.10` | `Automation + Create + Structures + Utility & QoL` | 23/09/2026 - 11:22 |
 | 153 | Create: Pillager Arise | `create_pillagers_arise NeoForge 1.21.1-132.36.jar` | `132.36` | `Create + Mobs + Structures + World Gen` | 23/09/2026 - 11:22 |
 | 154 | Create: Radars | `create_radar-5.1.3-1.21.1.jar` | `5.1.3` Release (instalação declarada; metadata não relida; filename 5.1.3-1.21.1) | `Addons + Armor, Tools, and Weapons + Create + Map and Information + Technology` | 27/11/2026 - 15:45 |
-| 155 | Create: Ratatouille | `create_ratatouille-1.21.1-1.4.0.jar` | `1.4.0` | `Addons + Automation + Create + Farming + Food` | 23/09/2026 - 11:23 |
+| 155 | Create: Ratatouille | `create_ratatouille-1.21.1-1.4.1.jar` | `1.4.1` Release (instalação declarada; metadata não relida) | `Addons + Automation + Create + Farming + Food` | 01/12/2026 - 20:08 |
 | 156 | Create Recycle Everything (Continued) | `create_recycle_everything-2.1.0.jar` | `2.1.0 (distribuição); metadata interna 1.1` | `Addons + Create + Ores and Resources + Processing + Utility & QoL` | 23/09/2026 - 11:23 |
 | 157 | Create: Rock & Stone | `create_rns-1.3.1-1.21.1-6.jar` | `1.3.1-1.21.1-6` | `Addons + Automation + Create + Ores and Resources + Processing` | 23/09/2026 - 11:23 |
 | 158 | Create Stuff & Additions Curios Jetpacks | `create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar` | `1.2.4 (distribuição); metadata interna 1.2.22` | `Addons + Create` | 23/09/2026 - 11:23 |
@@ -1134,7 +1149,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 251 | Ender's Delight | `endersdelight-1.3.1.jar` | `1.3.1` | `Addons + Farming + Food` | 24/09/2026 - 14:02 |
 | 252 | Enhanced AI | `enhancedai-4.3.6.0.jar` | `4.3.6.0` Release (instalação declarada; metadata não relida) | `Mobs` | 01/12/2026 - 17:47 |
 | 253 | Enhanced Boss Bars (Fabric/Forge/NeoForge) | `enhancedbossbars-1.0.0.jar` | `1.0.0` | `Adventure and RPG + Cosmetic + Miscellaneous + Mobs` | 24/10/2026 - 14:58 |
-| 254 | [EMF] Entity Model Features [Fabric & Forge] | `entity_model_features-3.3.5-1.21-neoforge.jar` | `3.3.5` | `Cosmetic + Mobs + Utility & QoL` | 23/10/2026 - 14:33 |
+| 254 | [EMF] Entity Model Features [Fabric & Forge] | `entity_model_features-3.3.15-1.21-neoforge.jar` (basename corroborado por manifesto secundário; ficha individual CF .15 inacessível) | `3.3.15` Release (instalação declarada; metadata não relida) | `Cosmetic + Mobs + Utility & QoL` | 01/12/2026 - 20:08 |
 | 255 | [ESF] Entity Sound Features | `entity_sound_features-0.8.2-1.21-neoforge.jar` | `0.8.2` | `Cosmetic + Mobs + Utility & QoL` | 24/09/2026 - 16:02 |
 | 256 | [ETF] Entity Texture Features - [Fabric & Forge] | `entity_texture_features-7.2.8-1.21-neoforge.jar` | `7.2.8` Release (instalação declarada; metadata não relida; publicação Modrinth oficial; CF individual inacessível) | `Cosmetic + Utility & QoL` | 01/12/2026 - 16:58 |
 | 257 | Entity Culling Fabric/Forge | `entityculling-neoforge-1.12.2-mc1.21.1.jar` | `1.12.2` (release; metadata novo não relido) | `Miscellaneous + Utility & QoL` | 22/11/2026 - 19:13 |
@@ -1189,7 +1204,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 307 | Goety Iron | `GoetyIron-1.21.1-NeoForge-3.1.jar` | `3.1` | `Magic + Mobs` | 24/09/2026 - 21:04 |
 | 308 | Grappling Hook Mod: Skybound | `grapplemod-1.1+1.21.1.neoforge.jar` | `1.1+1.21.1.neoforge` | `Player Transport + Skyblock + Utility & QoL` | 24/09/2026 - 21:04 |
 | 309 | GTBC's Geomancy Plus - Iron's Spells Addon | `gtbcs_geomancy_plus-1.1.0-1.21.1.jar` | `1.1.0-1.21.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 24/09/2026 - 21:04 |
-| 310 | GTBC's SpellLib/API | Não verificado — publicação oficial 9943896 confirmada; basename pendente | `3.1.2-1.21.1` Release (instalação declarada; metadata não relida; auditoria .2 parcial) | `Addons + API and Library` | 01/12/2026 - 17:27 |
+| 310 | GTBC's SpellLib/API | `gtbcs_spell_lib-3.1.2-1.21.1.jar` | `3.1.2-1.21.1` Release (instalação declarada; metadata não relida) | `Addons + API and Library` | 01/12/2026 - 20:08 |
 | 311 | Guide-API Village and Pillage | `Guide-API-VP-1.21.1-2.3.0.jar` | `2.3.0` | `API and Library + Map and Information` | 24/09/2026 - 21:04 |
 | 312 | Hazen 'N Stuff | `hazennstuff-1.4.0.14.jar` | `1.4.0.14` | `Addons + Armor, Tools, and Weapons + Magic` | 24/09/2026 - 21:57 |
 | 313 | HazentouveLib | `hazentouvelib-1.0.9.jar` | `1.0.9` | `API and Library` | 17/11/2026 - 17:09 |
@@ -1276,7 +1291,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 401 | Model Gap Fix | `modelfix-1.21-1.10.jar` | `1.21-1.10` | `API and Library + Cosmetic + Utility & QoL` | 25/09/2026 - 12:31 |
 | 402 | ModernFix | `modernfix-neoforge-5.28.0-mc1.21.1.jar` (campo File name oficial; título da publicação usa +mc1.21.1) | `5.28.0+mc1.21.1` Release (instalação declarada; metadata não relida) | `Performance + Server Utility + Utility & QoL` | 01/12/2026 - 17:47 |
 | 403 | Modern UI | `ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar` | `3.13.0.1` | `API and Library + Cosmetic + Miscellaneous + Utility & QoL` | 25/09/2026 - 13:25 |
-| 404 | Modonomicon | `modonomicon-1.21.1-neoforge-1.123.1.jar` | `1.123.1` | `Adventure and RPG + API and Library + Map and Information` | 22/11/2026 - 16:39 |
+| 404 | Modonomicon | `modonomicon-1.21.1-neoforge-1.123.2.jar` | `1.123.2` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library + Map and Information` | 01/12/2026 - 20:08 |
 | 405 | MonoLib | `monolib-neoforge-1.21.1-4.1.0.jar` | `4.1.0` | `API and Library + Education + Utility & QoL` | 25/09/2026 - 13:25 |
 | 406 | Monsters & Spellbooks: Iron's Spells 'n Spellbooks Addon | `monsterspellbooks-0.0.16.3.jar` | `0.0.16.3` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs` | 25/09/2026 - 13:25 |
 | 407 | Moonlight Lib | `moonlight-1.21.1-3.9.0-neoforge.jar` | `1.21.1-3.9.0` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 16:58 |
@@ -1387,8 +1402,8 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 516 | Sophisticated Backpacks | `sophisticatedbackpacks-1.21.1-3.26.22.2257.jar` | `3.26.22` (JAR build .2257; metadata não relido) | `Armor, Tools, and Weapons + Storage` | 22/11/2026 - 15:25 |
 | 517 | Sophisticated Backpacks Create Integration | `sophisticatedbackpackscreateintegration-1.21.1-0.2.0.168.jar` | `0.2.0` | `Addons + Storage` | 27/09/2026 - 21:19 |
 | 518 | Sophisticated Core | `sophisticatedcore-1.21.1-1.5.44.2506.jar` | `1.5.44` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 16:09 |
-| 519 | Sophisticated Storage | `sophisticatedstorage-1.21.1-1.6.22.2244.jar` | `1.6.22` Release (instalação declarada) | `Storage` | 27/11/2026 - 15:22 |
-| 520 | Sophisticated Storage Create Integration | `sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar` | `0.1.25` Release (instalação declarada; metadata não relida) | `Addons + Storage` | 01/12/2026 - 17:47 |
+| 519 | Sophisticated Storage | `sophisticatedstorage-1.21.1-1.6.24.2256.jar` | `1.6.24` Release (instalação declarada; metadata não relida) | `Storage` | 01/12/2026 - 20:08 |
+| 520 | Sophisticated Storage Create Integration | `sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar` | `0.1.25` Release (instalação declarada; metadata não relida) | `Addons + Storage` | 01/12/2026 - 20:08 |
 | 521 | Soul fire'd | `soul-fire-d-neoforge-1.21-6.1.0.jar` | `6.1.0` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Utility & QoL` | 27/09/2026 - 20:57 |
 | 522 | Sound Physics: Aeronautics | `sound-physics-remastered-neoforge-1.4.0.1.jar` | `1.4.0.1` | `Create + Utility & QoL` | 27/09/2026 - 22:12 |
 | 523 | Sounds | `sounds-2.4.22+lts+1.21.1-neoforge.jar` | `2.4.22+lts` | `Adventure and RPG + Cosmetic + Utility & QoL` | 27/09/2026 - 22:12 |
@@ -1551,7 +1566,7 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 | 27 | BlockUI | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-blockui%20v1.0.212-1.21.1-snapshot.md) | `1.0.212-1.21.1-snapshot` | `1.0.212-1.21.1-snapshot` | REVALIDADO: possível republicação; conferir file ID/SHA, sem bump |
 | 28 | Sophisticated Storage Create Integration | [Abrir `.md`](./Addons%20%2B%20Storage/%E2%9C%85-sophisticated-storage-create-integration%20v0.1.25.md) | `0.1.21` | `0.1.23.246` | PENDENTE: Storage ≥1.6.3 + Create ≥6.0.7 no source, linked groups/QA |
 | 29 | Integrated API | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-api%20v1.10.0.md) | `1.8.2` | `1.9.0` | PENDENTE: consumers Integrated Structures e registries worldgen |
-| 30 | Sophisticated Storage | [Abrir `.md`](./Storage/%E2%9C%85-sophisticated-storage%20v1.6.22.md) | `1.5.91` | `1.6.5.2176` | PENDENTE: 1.6.5 corrige crash sem Backpacks; Core ≥1.5.9, groups/QA |
+| 30 | Sophisticated Storage | [Abrir `.md`](./Storage/%E2%9C%85-sophisticated-storage%20v1.6.24.md) | `1.5.91` | `1.6.5.2176` | PENDENTE: 1.6.5 corrige crash sem Backpacks; Core ≥1.5.9, groups/QA |
 
 > **Auditoria de rastreabilidade — 13/10/2026:** os 30 links da coluna **Dossiê técnico** foram reconciliados com caminhos existentes na `main`; cada filename `✅-... vX.md` retém a **última evidência física histórica**, não a release candidata. O endereço CurseForge `easy-npc/files/9151672` citado nos dossiês Easy NPC corresponde a um JAR **Fabric**: ele é fonte do changelog comum, mas **NÃO** é o artefato NeoForge. Verificar o JAR NeoForge 1.21.1 e manter o bloqueio EME 2.5.0+ até publicação compatível comprovada.
 
@@ -1878,9 +1893,9 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 73 | Cold Sweat | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-cold-sweat%20v2.4.3.1.md) | `2.4.3.1` | 2.4.4 Release (16/10) | **PESQUISA DE CHANGELOG CONCLUÍDA EM 23/10; MIGRAÇÃO TÉRMICA/JEI E QA PENDENTES** |
 | 74 | Knight Lib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-knight-lib%20v2.0.5.md) | `2.0.1` | 2.0.5 Release (15/10) | **PESQUISA DOCUMENTAL 2.0.2–2.0.5 CONCLUÍDA EM 23/10; API/QA COM COMPANIONS PENDENTES** |
 | 75 | Create: Creating Space | [Abrir `.md`](./Create%20%2B%20Dimensions%20%2B%20Player%20Transport%20%2B%20Technology%20%2B%20World%20Gen/%E2%9C%85-creating-space%20v1.7.22.md) | `1.7.22` | 1.7.23 Release (21/10) | **PESQUISA DOCUMENTAL CONCLUÍDA EM 24/10: RELEASE TAG v1.21.1-1.7.23, JAR SHA-256 E PRS #130–132 IDENTIFICADOS; BACKLOG RENÚMERADO #17; HASH CROSS-PLATFORM E QA/PROMOÇÃO PENDENTES** |
-| 76 | [EMF] Entity Model Features [Fabric & Forge] | [Abrir `.md`](./Cosmetic%20%2B%20Mobs%20%2B%20Utility%20%26%20QoL/%E2%9C%85-entity-model-features%20v3.3.5.md) | `3.3.5` | 3.3.12 Release (15/10) | **PESQUISA DOCUMENTAL 3.3.6–3.3.12 CONCLUÍDA EM 23/10; ETF 7.2.6 E QA GRÁFICO PENDENTES** |
+| 76 | [EMF] Entity Model Features [Fabric & Forge] | [Abrir `.md`](./Cosmetic%20%2B%20Mobs%20%2B%20Utility%20%26%20QoL/%E2%9C%85-entity-model-features%20v3.3.15.md) | `3.3.5` | 3.3.12 Release (15/10) | **PESQUISA DOCUMENTAL 3.3.6–3.3.12 CONCLUÍDA EM 23/10; ETF 7.2.6 E QA GRÁFICO PENDENTES** |
 | 77 | Vampirism Iron's Spells Compatibility | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Food%20%2B%20Magic/%E2%9C%85-vampire-spells-addon%20v1.21.1-0.0.9.md) | `1.21.1-0.0.9` | 0.0.10 Release (17/10) | **PESQUISA DOCUMENTAL CONCLUÍDA EM 23/10; CONFIGS HOLY/BLOOD SCHOOL DETALHADAS; QA E PROMOÇÃO PENDENTES** |
-| 78 | Sophisticated Storage | [Abrir `.md`](./Storage/%E2%9C%85-sophisticated-storage%20v1.6.22.md) | `1.5.91` | 1.6.9.2199 Release (23/10) | **PESQUISA DOCUMENTAL 1.6.0–1.6.9 CONCLUÍDA EM 23/10; CORE ≥1.5.12, BACKPACKS/CREATE E QA ANTI-DUPE PENDENTES** |
+| 78 | Sophisticated Storage | [Abrir `.md`](./Storage/%E2%9C%85-sophisticated-storage%20v1.6.24.md) | `1.5.91` | 1.6.9.2199 Release (23/10) | **PESQUISA DOCUMENTAL 1.6.0–1.6.9 CONCLUÍDA EM 23/10; CORE ≥1.5.12, BACKPACKS/CREATE E QA ANTI-DUPE PENDENTES** |
 | 79 | WunderLib: New Dawn | [Abrir `.md`](./API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-wunderlib-neoforge%20v21.0.10.md) | `21.0.10` | 21.0.11 Release (14/10) | **PESQUISA DOCUMENTAL CONCLUÍDA EM 23/10: BUMP/BUILD E METADATA DO SOURCE IDENTIFICADOS; BYTECODE E QA NEW DAWN PENDENTES** |
 | 80 | Create: Ornithopter Glider | [Abrir `.md`](./Addons%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Create%20%2B%20Player%20Transport%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-ornithopter-glider%20v1.2.0-1.21.1.md) | `1.2.0-1.21.1` | 1.2.0+1.21.1 Release (03/06) | **REVALIDADO EM 23/10: SEM UPGRADE NEOFORGE 1.21.1; CHANGELOG DA VERSÃO FÍSICA CERTIFICADO; QA IN-GAME PENDENTE** |
 | 81 | AmbientSounds 6 | [Abrir `.md`](./Miscellaneous/%E2%9C%85-ambientsounds-6%20v6.3.8.md) | `6.3.8` | 6.3.11 Release (19/10) | **PESQUISA DOCUMENTAL 6.3.9–6.3.11 CONCLUÍDA EM 23/10; CREATIVECORE/QA DE ÁUDIO PENDENTES** |

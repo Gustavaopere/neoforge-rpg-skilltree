@@ -1,3 +1,27 @@
+# [EMF] Entity Model Features [Fabric & Forge] — 3.3.15
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** [EMF] Entity Model Features [Fabric & Forge]
+- **Arquivo JAR instalado (declarado):** `entity_model_features-3.3.15-1.21-neoforge.jar` (basename corroborado por manifesto secundário; ficha individual CF .15 inacessível).
+- **Versão instalada declarada:** `3.3.15` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #254 (preservada).
+- **Categoria CurseForge / pasta:** Cosmetic + Mobs + Utility & QoL.
+- **Atualização/Status:** `3.3.5` → `3.3.15`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e changelogs confirmados, basename .15 corroborado por manifesto secundário; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** ETF obrigatório. [Gradle pin 5ffd9fc](https://github.com/Traben-0/Entity_Model_Features/blob/5ffd9fc585cdfd1512fc9af4eb7f6dacc2317ffa/gradle.properties) declara etf_version=7.2.8 (referência de build, não necessariamente mínimo de manifesto); #256 ETF 7.2.8 já sincronizado. Client-only; revalidar ESF, EMF Compat Core/Create/Iron's Spells, Sodium/Iris e packs CEM.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/entity-model-features/files/all?page=1&version=1.21.1
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo SHA de instalação.
+
+## Auditoria incremental e contrato vigente
+
+Reaproveitada e conferida cadeia 3.3.6 (limite ASM e primeiro modelo do frame, export villager); 3.3.7 (texture override, render cancelado por mixins, flechas/tridentes no chão; variáveis 1.21.9+ segregadas); 3.3.8 (parrot attachments, posição automática, id por lado, head yaw/pitch com ETF atualizado); 3.3.9 (corrige boot de 1.21.1/1.20.1); 3.3.10 (GUI entities, carregamento de animações, cubos ausentes em vanilla/attach=true; mudanças 1.21.9+ segregadas); 3.3.11 (keyframeloop com matemática compilada e logs); 3.3.12 (otimizações ASM de animação). Todas já individualizadas no histórico. **3.3.13** (29/11, [CF 9884448](https://www.curseforge.com/minecraft/mc-mods/entity-model-features/files/9884448)): modelo default para block entities no inventário; corrige race NPE de LOD frame skipping, flechas presas no jogador e animações de GUI anteriores a 1.21.2, integração ISMAH em first person, perda de glint após texture override de sibling em 1.20.6+, crash #577; features copper chest e camel husk pertencem a versões de MC com tais entidades/blocos, fixes 26.x e baby piglin armor 1.21.2–4 não projetados para 1.21.1. **3.3.14** (29/11, [CF 9885965](https://www.curseforge.com/minecraft/mc-mods/entity-model-features/files/9885965)): corrige crash em versões anteriores a 1.21.2. **3.3.15** (29/11): corrige partes vanilla omitidas do .jem que deixaram de renderizar na .13. Fonte [CHANGELOG oficial pinado](https://github.com/Traben-0/Entity_Model_Features/blob/5ffd9fc585cdfd1512fc9af4eb7f6dacc2317ffa/CHANGELOG.MD) e [catálogo oficial CF](https://www.curseforge.com/minecraft/mc-mods/entity-model-features/files/all?page=1&version=1.21.1) confirmam .13/.14/.15 NeoForge 1.21.1; .15 filename e file ID 9921707 corroborados por [manifesto secundário](https://modpacks.ch/modpacks/1840917/patikerealismlus); ficha individual CF não abriu. Não atribuir commits pós-release de otimização Embeddium 1.20.1 à .15. QA: modelos vanilla parciais, attach, glint, GUI, papagaios, CEM, shader e render cancellations, reload e API consumers.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Prevalecem as propriedades e alterações vigentes acima. Gates antigos não constituem QA da nova versão.
+
 # Entity Model Features
 
 > **Autoridade física atual — 24/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#254**: JAR `entity_model_features-3.3.5-1.21-neoforge.jar`, mod id `entity_model_features`, runtime `3.3.5`, SHA-1 `e78060b9a01bf41b5628bd45ce5ac741f68f092c`.

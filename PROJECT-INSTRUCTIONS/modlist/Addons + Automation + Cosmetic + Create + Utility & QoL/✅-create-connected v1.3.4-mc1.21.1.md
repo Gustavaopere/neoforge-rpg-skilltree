@@ -1,3 +1,27 @@
+# Create: Connected — 1.3.4-mc1.21.1
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Create: Connected
+- **Arquivo JAR instalado (declarado):** `create_connected-1.3.4-mc1.21.1.jar`.
+- **Versão instalada declarada:** `1.3.4-mc1.21.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #138 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Automation + Cosmetic + Create + Utility & QoL.
+- **Atualização/Status:** `1.3.3-mc1.21.1` → `1.3.4-mc1.21.1`.
+- **Estado no pack:** instalação declarada pelo usuário; JAR local e metadata não reinspecionados.
+- **Estado da pesquisa:** publicações e deltas documentados; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Create ≥6.0.7 conforme contrato anterior; #116 6.0.10. Não inferir novo mínimo de manifesto. Integrações com Create Dragons Plus e Dye Depot condicionais; API de registries movida na 1.2.0 permanece histórico.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/create-connected/files/9868814
+- **Procedência:** declaração do usuário, fontes oficiais e evidências qualificadas abaixo; sem novo SHA de instalação.
+
+## Auditoria incremental e contrato vigente
+
+1.3.4 (28/11/2026), Release NeoForge 1.21.1 CF 9868814; [changelog upstream](https://github.com/hlysine/create_connected/blob/2c9cb0588c920375a6f4cd927f635ef51c38f22b/CHANGELOG.md): access ports/bridges passam a preservar informação de versioned inventories para evitar lag; corrige textura do item vertical brass gearbox, conexão de encased chain cogwheels ao mudar shape, orientação de ports/bridges colocados frente a frente, posição do boiler gauge em fluid vessel e contagem de itens ao colocar Item Silo. Commits upstream do dia correspondem aos fixes. 1.2.4 do mesmo dia é exclusiva de MC 1.20.1; não importar sua correção de wait instructions. Nenhuma release intermediária 1.21.1 localizada desde 1.3.3. **Categorias oficiais atuais CF 947914 incluem Cosmetic além de Addons, Automation, Create e Utility & QoL**; dossier movido para combinação completa normalizada. QA: port/bridge versioning e filtros, stock networks, packagers, mechanical crafters, silo, chain cogwheels, fluid vessel e interação Aeronautics.
+
+## Histórico documental preservado
+
+> O material abaixo representa snapshots e auditorias anteriores. Prevalecem as propriedades e alterações vigentes acima. Gates antigos não constituem QA da nova versão.
+
 # Create: Connected
 
 > **Autoridade física atual — 23/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#138**: JAR `create_connected-1.3.3-mc1.21.1.jar`, mod id `create_connected`, runtime `1.3.3-mc1.21.1`, SHA-1 `72c3653116562dbab38dac123f8effc73c747cc9`.
