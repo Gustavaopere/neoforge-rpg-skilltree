@@ -1,6 +1,6 @@
 # Create: Power Loader — 2.0.5-mc1.21.1
 
-> **Instalação confirmada por declaração do usuário — 01/12/2026.** Versão 2.0.5 instalada; arquivo oficial corroborado no CurseForge. Sem leitura do JAR local, ordinal físico ou selo ✅. Homologação em jogo pendente; este é o único dossier individual.
+> **Instalação confirmada por declaração do usuário — 01/12/2026.** Versão 2.0.5 instalada; arquivo oficial corroborado no CurseForge. Selo ✅ atribuído à revisão documental concluída e à versão instalada declarada, conforme autorização expressa do usuário. Sem leitura do JAR local ou ordinal físico. Homologação em jogo pendente; este é o único dossier individual.
 
 ## Propriedades do registro
 
@@ -20,7 +20,7 @@ Adiciona dois blocos de chunk loading: Andesite (1 chunk) e Brass (área configu
 
 ## 2. Autoridade e compatibilidade
 
-Power Loader é responsável por seus blocos e política de tickets; Create continua responsável por rotação, contraptions e trens. Sable/Aeronautics continuam responsáveis por geometria, persistência e simulação física dos subníveis. O [addon Sable Power Loader Compat](sable-power-loader-compat%20v1.0.1.md) é a bridge de simulação a avaliar; manter chunk de terreno carregado não garante que um subnível móvel continue simulado.
+Power Loader é responsável por seus blocos e política de tickets; Create continua responsável por rotação, contraptions e trens. Sable/Aeronautics continuam responsáveis por geometria, persistência e simulação física dos subníveis. O [addon Sable Power Loader Compat](../Addons%20%2B%20Create/%E2%9C%85-sable-power-loader-compat%20v1.0.1.md) é a bridge de simulação a avaliar; manter chunk de terreno carregado não garante que um subnível móvel continue simulado.
 
 A substituição do sistema anterior de force-loading foi realizada pelo usuário em 01/12/2026. Power Loader e a bridge Sable passam a compor o perfil vigente; registrar tickets e seu descarregamento durante o QA. Chunky #093 é pregenerator, não substituto.
 
@@ -61,6 +61,6 @@ Não conceder XP por tick de chunk carregado. Se houver quest de engenharia, usa
 - [Relações](https://www.curseforge.com/minecraft/mc-mods/create-power-loader/relations/dependencies)
 - [Source](https://github.com/hlysine/create_power_loader) · [Changelog](https://github.com/hlysine/create_power_loader/blob/main/CHANGELOG.md) · [Wiki](https://github.com/hlysine/create_power_loader/wiki)
 - [Issue #80](https://github.com/hlysine/create_power_loader/issues/80) · [#81](https://github.com/hlysine/create_power_loader/issues/81) · [#76](https://github.com/hlysine/create_power_loader/issues/76) · [#87](https://github.com/hlysine/create_power_loader/issues/87)
-- [Índice mestre](modlist.md)
+- [Índice mestre](../modlist.md)
 
-**Promoção estrutural pendente:** versão instalada confirmada pelo usuário; posição física e auditoria restante ainda não verificadas. Pasta-alvo `Addons + Create + Processing + Server Utility + Utility & QoL`. Não criar cópia paralela.
+**Organização documental concluída:** categorias e publicação oficial revalidadas em 01/12/2026; versão instalada confirmada pelo usuário. Metadata, hash, ordinal físico, inspeção binária e QA permanecem pendentes; o selo não homologa runtime.

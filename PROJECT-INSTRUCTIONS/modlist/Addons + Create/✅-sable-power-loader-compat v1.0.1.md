@@ -1,6 +1,6 @@
 # Sable Power Loader Compat — 1.0.1
 
-> **Instalação confirmada por declaração do usuário — 01/12/2026.** Versão 1.0.1 instalada; arquivo oficial corroborado no CurseForge. Sem leitura do JAR local, ordinal ou selo ✅. Homologação em jogo pendente.
+> **Instalação confirmada por declaração do usuário — 01/12/2026.** Versão 1.0.1 instalada; arquivo oficial corroborado no CurseForge. Selo ✅ atribuído à revisão documental concluída e à versão instalada declarada, conforme autorização expressa do usuário. Sem leitura do JAR local ou ordinal físico. Homologação em jogo pendente.
 
 ## Propriedades do registro
 
@@ -10,7 +10,7 @@
 - **Ambiente:** Client & Server.
 - **Licença:** All Rights Reserved, conforme CurseForge. Não copiar código/assets sem permissão.
 - **Categorias oficiais CurseForge:** Addons + Create (consulta 01/12/2026).
-- **Decisão:** Manter, em conjunto com [Create: Power Loader](create-power-loader%20v2.0.5.md).
+- **Decisão:** Manter, em conjunto com [Create: Power Loader](../Addons%20%2B%20Create%20%2B%20Processing%20%2B%20Server%20Utility%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-power-loader%20v2.0.5.md).
 - **Estado da pesquisa:** identidade, publicação, descrição, categorias e changelog verificados; relações detalhadas indisponíveis na consulta; manifesto/source binário e QA pendentes.
 - **Dependências funcionais:** Create: Power Loader e Sable, identificados pelo autor; Create Aeronautics 1.3.2 é a versão de teste declarada, não um mínimo de manifesto confirmado. Índice atual registra Aeronautics 1.3.3 e Sable 2.0.5, não comprovados como combinação homologada.
 
@@ -52,6 +52,6 @@ Sem QA executado. Nenhum hook RPG certificado. Não vincular progressão a ticks
 - [Power Loader upstream](https://www.curseforge.com/minecraft/mc-mods/create-power-loader)
 - [Sable upstream](https://www.curseforge.com/minecraft/mc-mods/sable)
 - [Issue de armazenamento de subníveis](https://github.com/ryanhcode/sable/issues/1098) — relato em outra versão; não prova falha da combinação atual.
-- [Índice mestre](modlist.md)
+- [Índice mestre](../modlist.md)
 
-**Promoção estrutural pendente:** versão instalada confirmada pelo usuário; posição real e auditoria restante pendentes. Pasta-alvo `Addons + Create`, revalidada na data da promoção. Não duplicar este dossier.
+**Organização documental concluída:** categorias e publicação oficial revalidadas em 01/12/2026; versão instalada confirmada pelo usuário. Metadata, hash, ordinal físico, inspeção binária e QA permanecem pendentes; o selo não homologa runtime.

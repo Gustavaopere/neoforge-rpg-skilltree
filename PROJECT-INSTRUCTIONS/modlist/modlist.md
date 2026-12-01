@@ -790,12 +790,12 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 
 ## Inclusões instaladas pós-snapshot — 01/12/2026
 
-> Instalação e versões confirmadas pelo usuário; JARs oficiais corroborados no CurseForge. Sem novo dump físico, leitura de metadata/SHA ou QA. Os dossiers foram incorporados à raiz de modlist/ sem selo de auditoria, com promoção estrutural e posição ordinal pendentes. Não são entradas provisórias de instalação.
+> Instalação e versões confirmadas pelo usuário; JARs oficiais corroborados no CurseForge. Sem novo dump físico, leitura de metadata/SHA ou QA. Os dossiers foram organizados nas pastas oficiais e receberam o selo documental por autorização expressa do usuário. Posições ordinais pendentes; inspeção binária e homologação não foram realizadas. Não são entradas provisórias de instalação.
 
 | Nº | Nome oficial no CurseForge | Arquivo JAR oficial (instalação declarada) | Versão instalada | Pasta atual / categorias oficiais | Última edição |
 |---|---|---|---|---|---|
-| — | [Create: Power Loader](create-power-loader%20v2.0.5.md) | `create_power_loader-2.0.5-mc1.21.1.jar` | 2.0.5 (Release; declarada) | Raiz `modlist/` / Addons + Create + Processing + Server Utility + Utility & QoL | 01/12/2026 - 15:48 |
-| — | [Sable Power Loader Compat](sable-power-loader-compat%20v1.0.1.md) | `sablepowerloadercompat-1.0.1.jar` | 1.0.1 (Release; declarada) | Raiz `modlist/` / Addons + Create | 01/12/2026 - 15:48 |
+| — | [Create: Power Loader](Addons%20%2B%20Create%20%2B%20Processing%20%2B%20Server%20Utility%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-power-loader%20v2.0.5.md) | `create_power_loader-2.0.5-mc1.21.1.jar` | 2.0.5 (Release; declarada) | `Addons + Create + Processing + Server Utility + Utility & QoL` | 01/12/2026 - 15:48 |
+| — | [Sable Power Loader Compat](Addons%20%2B%20Create/%E2%9C%85-sable-power-loader-compat%20v1.0.1.md) | `sablepowerloadercompat-1.0.1.jar` | 1.0.1 (Release; declarada) | `Addons + Create` | 01/12/2026 - 15:48 |
 
 Os dois novos mods substituem a solução de force-loading anterior, removida localmente por declaração do usuário. A homologação permanece pendente e não impede a sincronização do inventário documental. JourneyMap Integration permanece pela integração opcional com Waystones. A ordem histórica dos demais mods é preservada.
 
