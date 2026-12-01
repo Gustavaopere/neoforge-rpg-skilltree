@@ -12,8 +12,8 @@
 - **Fonte:** https://github.com/FTBTeam/FTB-Teams/tree/1.21.1/main
 - **Função:** Autoridade de equipes/parties do ecossistema FTB: personal teams, membership, owner/officers, propriedades, convites, team chat, team stages, limited lives e persistência SNBT.
 - **Dependências:** FTB Library; source 2101.1.11 usa baseline FTB Library 2101.1.30, Architectury 13.0.8 e NeoForge 21.1.209. O pack instala FTB Library 2101.1.36.
-- **Compatibilidade/Riscos:** Riscos: membership duplicado/cached por consumidores, races em convites/owner transfer, limited lives com death systems, edição externa de SNBT e ABI drift. FTB Chunks/Quests devem consumir a equipe efetiva da API em vez de manter ownership paralelo.
-- **Sobreposição:** Não é substituto de FTB Chunks/Quests: Teams é authority de identidade/membership; Chunks mantém claims/protection e Quests mantém quest state. Evitar uma segunda fonte de verdade de party/owner.
+- **Compatibilidade/Riscos:** Riscos: membership duplicado/cached por consumidores, races em convites/owner transfer, limited lives com death systems, edição externa de SNBT e ABI drift. FTB Quests deve consumir a equipe efetiva da API em vez de manter ownership paralelo.
+- **Sobreposição:** Não é substituto de FTB Quests: Teams é authority de identidade/membership; Quests mantém quest state. Evitar uma segunda fonte de verdade de party/owner.
 - **Observações:** Persistência confirmada em `<world>/ftbteams/ftbteams.snbt` + arquivos SNBT por team/type. `max_party_size=0` e `limited_lives=0` por default. Team properties e Team Stage foram auditados no source.
 - **Procedência:** modlist.txt física atual de 21/09/2026 — 587 entradas top-level incluindo o modloader — confirma `ftb-teams-neoforge-2101.1.11.jar`, mod id `ftbteams`, runtime `2101.1.11` e SHA-1 `62b65f752d0326edd13244e58d5f2aec035da4e9`. A versão física não mudou nesta rodada; as evidências técnicas já registradas permanecem preservadas.
 - **Atualização/Status:** REAUDITADO EM 21/09/2026 — lote físico #291: FTB Teams 2101.1.11 reconfirmado; referências do stack atual reconciliadas para FTB Library 2101.1.36 e FTB Quests 2101.1.36.
@@ -22,7 +22,7 @@
 > **Autoridade física atual — 24/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física #291: JAR `ftb-teams-neoforge-2101.1.11.jar`, mod id `ftbteams`, runtime `2101.1.11`, SHA-1 `62b65f752d0326edd13244e58d5f2aec035da4e9`.
 
 <callout icon="🔎" color="blue_bg">
-	**ESCOPO CANÔNICO.** Runtime físico: `ftb-teams-neoforge-2101.1.11.jar`, mod id `ftbteams`, Minecraft 1.21.1 / NeoForge. O branch oficial `FTBTeam/FTB-Teams:1.21.1/main` declara exatamente `mod_version=2101.1.11`. FTB Teams é autoridade de **identidade, membership e propriedades de equipe/party**; FTB Chunks, Quests e outros consumidores mantêm autoridade sobre seus próprios dados.
+	**ESCOPO CANÔNICO.** Runtime físico: `ftb-teams-neoforge-2101.1.11.jar`, mod id `ftbteams`, Minecraft 1.21.1 / NeoForge. O branch oficial `FTBTeam/FTB-Teams:1.21.1/main` declara exatamente `mod_version=2101.1.11`. FTB Teams é autoridade de **identidade, membership e propriedades de equipe/party**; FTB Quests e outros consumidores mantêm autoridade sobre seus próprios dados.
 </callout>
 
 ## 1. Identidade e versão
@@ -86,7 +86,7 @@ A linha atual possui toggle per-player para redirecionamento de mensagens ao tea
 - **Servidor:** authority de criação de equipes, convites, roles, membership, lives, stages e persistência.
 - **Cliente:** telas, feedback e edição permitida de propriedades.
 
-Em multiplayer, testar convites concorrentes, owner saindo/morrendo, officer promotion, party cheia, jogador mudando de party e reconexão. Consumers como FTB Chunks devem reagir à equipe efetiva atual e invalidar caches derivados quando membership muda.
+Em multiplayer, testar convites concorrentes, owner saindo/morrendo, officer promotion, party cheia, jogador mudando de party e reconexão. Consumers de equipe devem reagir à equipe efetiva atual e invalidar caches derivados quando membership muda.
 
 ## 10. Integrações concretas do pack
 
@@ -117,7 +117,7 @@ Não presumir integração de qualquer outro mod apenas por exibir grupos/partie
 - [ ] `max_party_size` zero e valor limitado, inclusive party já acima do novo limite.
 - [ ] `limited_lives` em teste controlado: decremento, expulsão e promoção de owner.
 - [ ] `team_stages` persistem e sincronizam sem edição client indevida.
-- [ ] FTB Chunks muda ownership/permissões corretamente após mudança de party.
+- [ ] FTB Quests e consumidores presentes reconciliam ownership/permissões após mudança de party.
 - [ ] FTB Quests atualiza contexto de team progress após membership change.
 - [ ] Save/reload dos `.snbt` sem equipes órfãs ou duplicadas.
 
@@ -135,7 +135,7 @@ Não presumir integração de qualquer outro mod apenas por exibir grupos/partie
 
 **Última release específica NeoForge 1.21.1:** **2101.1.12**, publicada **04/11/2026**, arquivo \`ftb-teams-neoforge-2101.1.12.jar\`, [nota oficial do file 9434081](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/9434081). **Cadeia de publicações posteriores ao baseline: somente 2101.1.12.**
 
-**Delta individual:** correção de um bug de **\`team_stages\`**, propriedade de equipe que **vazava stages entre equipes diferentes**. Impacto potencial relevante para progressão, gating de quests, pré-requisitos de conteúdo, permissões/visibilidade e outros consumidores que avaliam \`team_stages\`: o changelog prova o bug/fix da propriedade, **não** demonstra concretamente exploração, violação de claim ou fuga de stages no mundo do pack. A authority continua no FTB Teams; FTB Chunks conserva claims e FTB Quests conserva progressão de quests.
+**Delta individual:** correção de um bug de **\`team_stages\`**, propriedade de equipe que **vazava stages entre equipes diferentes**. Impacto potencial relevante para progressão, gating de quests, pré-requisitos de conteúdo, permissões/visibilidade e outros consumidores que avaliam \`team_stages\`: o changelog prova o bug/fix da propriedade, **não** demonstra concretamente exploração, violação de claim ou fuga de stages no mundo do pack. A authority continua no FTB Teams; FTB Quests conserva progressão de quests.
 
 **QA antes de qualquer troca de JAR:** snapshot/backup de \`ftbteams.snbt\` e arquivos por team, comparar \`team_stages\` em duas equipes isoladas antes/depois de concessões e remoções, mudar membership de jogadores, migrar owner/officers, logout/relogin e reinício, conferir FTB Quests/Chunks com team context e carga em servidor dedicado. Verificar o manifest e a ABI de FTB Library 2101.1.36 e consumidores antes de promover 2101.1.12. **Nenhum teste runtime, save, config ou JAR foi modificado nesta auditoria.**
 

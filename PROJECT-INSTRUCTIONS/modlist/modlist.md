@@ -179,7 +179,6 @@ Para o conjunto NeoForge Minecraft 1.21.1, o usuário declarou as versões mais 
 
 A declaração do usuário estabelece as versões instaladas para fins de inventário, sem inspeção local. Posições ordinais preservam a modlist física histórica. Raven's RPG Resource Orbs (#22 do pedido) permanece sem dossier certificado e posição top-level confirmada, não recebe linha inventada. **ERRATA 22/11/2026 - 17:32:** correspondência estabelecida ao antigo Dynamic RPG Resource Bars, posição física #232 e dossier certificado agora versionado 1.0.4. A afirmação de ausência acima é histórica e superada.
 
-- Item 57, físico #129: Create Aeronautics: FTB Chunks `1.2.0` → `1.2.1` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-ftb-chunks/files/9663793)); dependências pendentes de conciliação não impedem a atualização documental.
 - Item 58, físico #404: Modonomicon `1.120.4` → `1.123.1` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/9646793)); dependências pendentes de conciliação não impedem a atualização documental.
 - Item 59, físico #188: Create: Food `2.7.1` → `3.1.0` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-food/files/9723450)); dependências pendentes de conciliação não impedem a atualização documental.
 - Item 60, físico #289: FTB Library (NeoForge) `2101.1.36` → `2101.1.40` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/9650381)); dependências pendentes de conciliação não impedem a atualização documental.
@@ -446,12 +445,11 @@ A solicitação do usuário constitui a declaração de atualização das versõ
 | 179 | Create: Cyber Goggles | `8.6.3` | [8.8.1](https://www.curseforge.com/minecraft/mc-mods/create-cyber-goggles/files/9660524); [8.7.0 Release](https://www.curseforge.com/minecraft/mc-mods/create-cyber-goggles/files/9335247) | Parcial: lacuna 8.6.7 fechada (preview 3D); 8.7.0 e 8.8.0 Beta documentadas; notas 8.8.1 e cadeia posterior ainda não verificadas. QA pendente. |
 | 316 | IceAndFire Community Edition | `2.1.2` | [2.2](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce/files/9455119) | Parcial: catálogo confirma 2.1.3, 2.1.4 e 2.2; última release com mudanças relevantes de rede, Dragon Forge, summoning, AI e multiplayer documentada. Changelog genérico 2.1.3 exige delta técnico. QA pendente. |
 
-## Auditoria incremental — 20/11/2026 (FluidLogistics, FTB Library, FTB Chunks e JER)
+## Auditoria incremental — 20/11/2026 (FluidLogistics, FTB Library e JER)
 
 | Nº físico | Projeto | Instalado (snapshot) | Upstream auditado/identificado | Resultado |
 |---:|---|---|---|---|
 | 285 | Create: FluidLogistics | `1.3.0` | [1.3.2](https://www.curseforge.com/minecraft/mc-mods/create-fluidlogistic/files/9340866) | Concluído documentalmente; 1.3.1/.2 individualizadas em catálogo, changelog de release GitHub e CurseForge; novos componentes, substituição de cooler, logística/config. QA pendente. |
-| 288 | FTB Chunks (NeoForge) | `2101.1.22` | [2101.1.24](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge/files/9594476) | Concluído documentalmente; .23/.24 auditadas: política de portais, claims/admin, interoperabilidade/performance e ícones. QA pendente. |
 | 289 | FTB Library (NeoForge) | `2101.1.36` | [2101.1.40](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/9650381) | Concluído documentalmente; .37–.40 auditadas; API CurrencyProvider incompatível com XMod Compat 21.1.11 registrado, requer 21.1.13+; QA coordenado pendente. |
 | 356 | Just Enough Resources (JER) | `1.6.0.17` | [1.6.0.66 Alpha](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer/files/9452611) | Parcial: .54, .57 (release estável) e .66 documentadas, inventário Alpha incompleto. |
 
@@ -790,20 +788,20 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 - **#272 — Factory Construction Registry Probe:** a autoridade física confirma `factory_construction_registry_probe-0.1.0.jar`, mod id `factory_construction_registry_probe`, runtime `0.1.0`. Não existe dossier certificado correspondente; a entrada permanece na tabela física com dossier ausente, sem criação retroativa de documentação.
 - **Create Enchantment Industry Plus:** não está na modlist física atual. O dossier histórico permanece documentado e é organizado separadamente em `Create + Technology/✅-create-enchantment-industry-plus.md`, conforme as categorias atuais do projeto correto no CurseForge.
 
-## Inclusões aprovadas pós-snapshot — 01/12/2026
+## Inclusões instaladas pós-snapshot — 01/12/2026
 
-> Seleção de releases oficiais para NeoForge 1.21.1. Inclusão documental aprovada pelo usuário; instalação/metadata/SHA/ordem física ainda não confirmados. Não atribuir selo nem posição ordinal.
+> Instalação e versões confirmadas pelo usuário; JARs oficiais corroborados no CurseForge. Sem novo dump físico, leitura de metadata/SHA ou QA. Os dossiers foram incorporados à raiz de modlist/ sem selo de auditoria, com promoção estrutural e posição ordinal pendentes. Não são entradas provisórias de instalação.
 
-| Projeto | JAR oficial / versão-alvo | Categorias oficiais CurseForge | Dossier preliminar | Estado |
-|---|---|---|---|---|
-| Create: Power Loader | `create_power_loader-2.0.5-mc1.21.1.jar` / 2.0.5 | Addons + Create + Processing + Server Utility + Utility & QoL | [Dossier](../pendencias-de-inclusao/create-power-loader%20v2.0.5.md) | Inclusão aprovada; confirmação física e QA pendentes |
-| Sable Power Loader Compat | `sablepowerloadercompat-1.0.1.jar` / 1.0.1 | Addons + Create | [Dossier](../pendencias-de-inclusao/sable-power-loader-compat%20v1.0.1.md) | Inclusão aprovada; confirmação física e QA pendentes |
+| Nº | Nome oficial no CurseForge | Arquivo JAR oficial (instalação declarada) | Versão instalada | Pasta atual / categorias oficiais | Última edição |
+|---|---|---|---|---|---|
+| — | [Create: Power Loader](create-power-loader%20v2.0.5.md) | `create_power_loader-2.0.5-mc1.21.1.jar` | 2.0.5 (Release; declarada) | Raiz `modlist/` / Addons + Create + Processing + Server Utility + Utility & QoL | 01/12/2026 - 15:48 |
+| — | [Sable Power Loader Compat](sable-power-loader-compat%20v1.0.1.md) | `sablepowerloadercompat-1.0.1.jar` | 1.0.1 (Release; declarada) | Raiz `modlist/` / Addons + Create | 01/12/2026 - 15:48 |
 
-FTB Chunks e Create Aeronautics: FTB Chunks permanecem até homologação da substituição. A ordem histórica dos demais mods é preservada. A exclusão documental adicional decorre da remoção local declarada pelo usuário em 01/12/2026; nenhum novo dump físico foi recebido.
+Os dois novos mods substituem a solução de force-loading anterior, removida localmente por declaração do usuário. A homologação permanece pendente e não impede a sincronização do inventário documental. JourneyMap Integration permanece pela integração opcional com Waystones. A ordem histórica dos demais mods é preservada.
 
 ## Modlist — organização documental vigente
 
-> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 14 entradas por decisões curatoriais até 01/12/2026, ficando com 573 linhas numeradas; as lacunas são intencionais. As 13 exclusões anteriores foram curatoriais; a exclusão de 01/12/2026 corresponde a remoção local declarada, sem novo dump físico. Nenhuma alteração documental altera a autoridade do snapshot histórico.
+> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 16 entradas por decisões curatoriais até 01/12/2026, ficando com 571 linhas numeradas; as lacunas são intencionais. As 13 exclusões anteriores foram curatoriais; as três exclusões de 01/12/2026 correspondem a remoções locais declaradas, sem novo dump físico. As duas inclusões confirmadas acima ficam sem ordinal até inventário físico atualizado. Nenhuma alteração documental altera a autoridade do snapshot histórico.
 
 | Nº | Nome / projeto | Arquivo JAR instalado | Versão instalada | Pasta / categorias | Última edição |
 |---:|---|---|---|---|---|
@@ -934,7 +932,6 @@ FTB Chunks e Create Aeronautics: FTB Chunks permanecem até homologação da sub
 | 126 | Create Utilities J | `Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar` | `0.3.4+1.21.1` | `Automation + Create` | 23/09/2026 - 08:03 |
 | 127 | Create Aero Radars | `create_aero_radar-0.1.1-1.21.1.jar` | `0.1.1-1.21.1` | `Create + Technology` | 23/09/2026 - 08:03 |
 | 128 | Create Aeronautics: Automated Logistics | `create_aeronautics_automated_logistics-0.6.2.jar` | `0.6.2` | `Addons + Automation + Create` | 25/10/2026 - 00:41 |
-| 129 | Create Aeronautics: FTB Chunks | `create_aeronautics_ftb_chunks-1.21.1-NeoForge-1.2.1.jar` | `1.2.1` | `Create` | 22/11/2026 - 16:39 |
 | 130 | Create Aeronautics: Throwable Rope Connector | `create_aeronautics_throwable_rope_connector-0.5.1.jar` | `0.5.1` Release (instalação declarada; metadata não relida; limites de auditoria no dossier) | `Addons + Create + Utility & QoL` | 27/11/2026 - 16:02 |
 | 131 | create aeronautics：toolgun | `create_aeronautics_toolgun-0.3.6.jar` | `0.3.6` | `Utility & QoL` | 18/11/2026 - 08:32 |
 | 132 | Create Aeronautics: Transmission & Linkage | `create_aeronautics_transmission_linkage-0.2.8.jar` | `0.2.8` | `Create + Technology` | 17/11/2026 - 20:00 |
@@ -1092,10 +1089,9 @@ FTB Chunks e Create Aeronautics: FTB Chunks permanecem até homologação da sub
 | 285 | Create: FluidLogistics | `fluidlogistics-1.3.3-mc1.21.1.jar` | `1.3.3` | `Create + Utility & QoL` | 22/11/2026 - 16:39 |
 | 286 | Forgified Fabric API | `forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar` | `0.116.15+2.3.5+1.21.1` | `Technology` | 22/10/2026 - 19:46 |
 | 287 | Fragmentum [NeoForge Edition] | `fragmentum-neoforge-1.21.1-2.4.4.jar` | `2.4.4` | `API and Library` | 22/10/2026 - 23:19 |
-| 288 | FTB Chunks (NeoForge) | `ftb-chunks-neoforge-2101.1.22.jar` | `2101.1.22` | `Map and Information + Server Utility` | 20/11/2026 - 00:35 |
-| 289 | FTB Library (NeoForge) | `ftb-library-neoforge-2101.1.40.jar` | `2101.1.40` | `API and Library` | 22/11/2026 - 16:39 |
+| 289 | FTB Library (NeoForge) | `ftb-library-neoforge-2101.1.40.jar` | `2101.1.40` | `API and Library` | 01/12/2026 - 15:48 |
 | 290 | FTB Quests (NeoForge) | `ftb-quests-neoforge-2101.1.39.jar` | `2101.1.39` | `Adventure and RPG + API and Library + Map and Information + Server Utility` | 22/11/2026 - 09:03 |
-| 291 | FTB Teams (NeoForge) | `ftb-teams-neoforge-2101.1.11.jar` | `2101.1.11` | `API and Library` | 17/11/2026 - 20:00 |
+| 291 | FTB Teams (NeoForge) | `ftb-teams-neoforge-2101.1.11.jar` | `2101.1.11` | `API and Library` | 01/12/2026 - 15:48 |
 | 292 | FTB Ultimine (NeoForge) | `ftb-ultimine-neoforge-2101.1.15.jar` | `2101.1.15` | `Armor, Tools, and Weapons + Server Utility` | 24/09/2026 - 19:05 |
 | 293 | FTB XMod Compat | `ftb-xmod-compat-neoforge-21.1.11.jar` | `21.1.11` | `API and Library` | 17/11/2026 - 17:33 |
 | 294 | Fusion (Connected Textures) | `fusion-1.3.15a-neoforge-mc1.21.1.jar` | `1.3.15+a` (metadata runtime); filename/release `1.3.15a` | `API and Library + Cosmetic` | 24/09/2026 - 19:05 |
@@ -1154,7 +1150,7 @@ FTB Chunks e Create Aeronautics: FTB Chunks permanecem até homologação da sub
 | 348 | Just Enough Effect Descriptions (JEED) | `jeed-1.21-2.3.2.jar` | `1.21-2.3.2` | `Addons + Map and Information` | 17/11/2026 - 18:54 |
 | 349 | Just Enough Items (JEI) | `jei-1.21.1-neoforge-19.76.1.482.jar` (basename corroborado; ficha individual CF não recuperada) | `19.76.1.482` Beta (instalação declarada; metadata não relida; limites de auditoria no dossier) | `API and Library + Map and Information` | 27/11/2026 - 16:02 |
 | 350 | JinxedLib | `jinxedlib-neoforge-1.21.1-1.0.4.jar` | `1.0.4` | `API and Library + Server Utility + Utility & QoL` | 25/09/2026 - 01:25 |
-| 351 | JourneyMap Integration | `jmi-neoforge-1.21.1-1.9.jar` | `1.21.1-1.9` | `Addons + Map and Information` | 25/09/2026 - 01:25 |
+| 351 | JourneyMap Integration | `jmi-neoforge-1.21.1-1.9.jar` | `1.21.1-1.9` | `Addons + Map and Information` | 01/12/2026 - 15:48 |
 | 352 | JourneyMap | `journeymap-neoforge-1.21.1-6.0.9.jar` | `1.21.1-6.0.9` | `Map and Information` | 22/11/2026 - 08:11 |
 | 353 | Jupiter | `jupiter-2.3.7-1.21.1-neoforge.jar` | `2.3.7` | `API and Library + Server Utility + Utility & QoL` | 25/09/2026 - 02:10 |
 | 354 | Just Enough Breeding (JEBr) | `justenoughbreeding-neoforge-1.21.1-3.2.1.jar` | `3.2.1` | `Addons + Map and Information + Mobs + Utility & QoL` | 25/09/2026 - 02:10 |

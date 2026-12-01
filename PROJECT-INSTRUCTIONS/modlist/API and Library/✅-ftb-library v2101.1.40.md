@@ -21,7 +21,7 @@
 - **Estado da pesquisa:** versão-alvo e artefato oficial confirmados; publicações intermediárias documentadas nas seções históricas; binário e QA pendentes.
 - **Estado no pack:** `2101.1.40` instalado segundo declaração do usuário; documentação sincronizada, sem inspeção local.
 - **Fonte:** https://github.com/FTBTeam/FTB-Library/tree/1.21.1/main
-- **Função:** Core/biblioteca do ecossistema FTB: UI/widgets/panels/sidebar, configuração e SNBT, networking/sync, NBT editor, registry/resource selectors, text/icons/math e APIs compartilhadas por FTB Chunks, Quests, Teams, Ultimine e XMod Compat.
+- **Função:** Core/biblioteca do ecossistema FTB: UI/widgets/panels/sidebar, configuração e SNBT, networking/sync, NBT editor, registry/resource selectors, text/icons/math e APIs compartilhadas pelos consumidores vigentes FTB Quests, Teams, Ultimine e XMod Compat.
 - **Dependências:** FTB XMod Compat >=21.1.13 exigido desde .38; snapshot registra 21.1.11. Dependência aguardando sincronização documental posterior, sem impedir atualização. Outros consumidores FTB requerem conciliação de ABI.
 - **Compatibilidade/Riscos:** Mudanças em permissionamento, tipos CurrencyProvider, networking/config, UI e assets; testes de cliente/servidor não executados.
 - **Sobreposição:** Infraestrutura compartilhada, não substituto de FTB Quests/Teams/Chunks/Ultimine. Pode sobrepor visualmente tooltips/sidebar/UI de outros mods; item_modname é false por default justamente porque outros mods costumam adicionar esse tooltip.
@@ -45,7 +45,7 @@
 - **Minecraft / loader:** 1.21.1 / NeoForge.
 - **Source audit:** a árvore 1.21.1 foi auditada detalhadamente em 2101.1.35; para 2101.1.36, os dois deltas atribuídos nesta ficha vêm do changelog oficial da release.
 - **Papel:** biblioteca/core do ecossistema FTB, fornecendo UI/widgets, configuração/SNBT, networking, registry utilities, sidebar, seleção de recursos, NBT editing, ícones/text, math/utilities e abstrações consumidas por outros mods FTB.
-- **Authority:** FTB Library é dona dos seus contratos de biblioteca, protocolos e componentes de UI. FTB Quests continua autoridade sobre quests; FTB Teams sobre equipes; FTB Chunks sobre claims/map/force-load; FTB Ultimine sobre vein mining.
+- **Authority:** FTB Library é dona dos seus contratos de biblioteca, protocolos e componentes de UI. FTB Quests continua autoridade sobre quests; FTB Teams sobre equipes; FTB Ultimine sobre vein mining.
 
 ## 2. Papel no modpack
 
@@ -209,7 +209,6 @@ Em servidores com múltiplos jogadores, testar simultaneamente abertura/aplicaç
 ## 16. Integrações concretas na modlist física
 
 Os seguintes consumidores FTB estão fisicamente presentes no pack e devem ser tratados como matriz principal:
-- **FTB Chunks 2101.1.22**;
 - **FTB Quests 2101.1.36**;
 - **FTB Teams 2101.1.11**;
 - **FTB Ultimine 2101.1.15**;
@@ -217,7 +216,7 @@ Os seguintes consumidores FTB estão fisicamente presentes no pack e devem ser t
 
 Relações de versão confirmadas no changelog:
 - FTB Library 2101.1.21 moveu entity face loading para Library e declara que essa release **não funciona** com FTB Quests anterior a 2101.1.16 ou FTB Chunks anterior a 2101.1.11;
-- FTB Chunks 2101.1.21+ requer Library 2101.1.34+ por causa do novo panel scrolling; o pack usa Library 2101.1.36, portanto satisfaz essa relação documental.
+- Referências de requisitos de consumidores ausentes são históricas; não impõem gates ao perfil vigente.
 
 Não inferir dependência direta de qualquer outro mod apenas por usar GUI semelhante.
 
@@ -244,7 +243,7 @@ Não inferir dependência direta de qualquer outro mod apenas por usar GUI semel
 - [ ] Cliente/servidor com versões iguais; nenhum packet/codec mismatch.
 - [ ] FTB Quests Tab e Shift-Tab após correção 2101.1.35, inclusive com outras modifier keys.
 - [ ] Sidebar nos quatro cantos, enable/disable e visibilidade sincronizada.
-- [ ] Trackpad/mouse scrolling em painéis X/Y e telas FTB Chunks/Quests.
+- [ ] Trackpad/mouse scrolling em painéis X/Y e telas FTB Quests.
 - [ ] GUI scaling diferente: TextField/reflow/context menus sem clipping.
 - [ ] Abrir e fechar repetidamente sidebar/modals; sem pose-stack leak ou widget sem tick.
 - [ ] `ftblibrary-client` defaults e persistência de alterações.
@@ -255,7 +254,7 @@ Não inferir dependência direta de qualquer outro mod apenas por usar GUI semel
 - [ ] NBT edit simultâneo por dois jogadores sobre objetos diferentes e, em teste controlado, mesmo objeto.
 - [ ] Consumer handlers via `NBTEditResponseHandlers` roteados ao alvo correto.
 - [ ] Game-stage/config/registry sync após relog.
-- [ ] Smoke test individual de FTB Chunks, Quests, Teams, Ultimine e XMod Compat após qualquer update de Library.
+- [ ] Smoke test individual de FTB Quests, Teams, Ultimine e XMod Compat após qualquer update de Library.
 
 ## 19. Evidências e limites
 
@@ -311,4 +310,4 @@ Hotfix da versão incorreta de FTB XMod Compat declarada em metadata NeoForge/Fa
 - `BaseValue#fromFileOnly` permite restringir edição de determinados valores ao arquivo de configuração, camada defensiva adicional à exigência de permissão 4. Não admitir que todo valor seja editável mesmo por operador.
 - Ajuste da renderização de modais em BaseScreen restaura segurança de sobrescrever drawForeground sem chamada a super, segundo o mantenedor.
 
-**Gates:** atualizar/confirmar XMod Compat em conjunto, testar consumidores FTB, moedas acima do intervalo int e ABI, autorização 2/4 e opções file-only, modais em menus, seletores JEI, atlas/resource reload, WebP de diferentes proporções, NBT/config sync e minimapa. O [changelog de FTB Chunks .23](https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge/files/9374151) relata correção dos menus contextuais com Library recente; validar coordenadamente. Auditoria documental das quatro releases concluída, mas promoção física e QA não realizados. Basename e versão física 2101.1.36 preservados.
+**Gates:** atualizar/confirmar XMod Compat em conjunto, testar consumidores FTB, moedas acima do intervalo int e ABI, autorização 2/4 e opções file-only, modais em menus, seletores JEI, atlas/resource reload, WebP de diferentes proporções, NBT/config sync e menus dos consumidores presentes. Auditoria documental das quatro releases concluída, mas promoção física e QA não realizados. Basename e versão física 2101.1.36 preservados.

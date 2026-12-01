@@ -1,5 +1,7 @@
 # JourneyMap Integration
 
+> **Perfil vigente — 01/12/2026:** a integração com claims do provider anterior está inativa após sua remoção declarada pelo usuário. JourneyMap Integration permanece para Waystones e funções próprias. [Relações oficiais](https://www.curseforge.com/minecraft/mc-mods/journeymap-integration/relations/dependencies): JourneyMap obrigatório; integrações com os demais providers opcionais. QA client-side sem o provider de claims pendente.
+
 ## Propriedades do registro
 
 - **Mod:** JourneyMap Integration
@@ -11,7 +13,7 @@
 - **Estado no pack:** Integrado ao Github
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/journeymap-integration/files/6508946
 - **Função:** Bridge client-side para JourneyMap que projeta dados de FTB Chunks e Waystones no mapa sem assumir ownership de claims, teams ou waystones.
-- **Dependências:** JourneyMap obrigatório. Pack físico: JourneyMap 1.21.1-6.0.8. Integrações suportadas: FTB Chunks 2101.1.22 e Waystones 21.1.45, ambos presentes. JMI 1.9 exige JourneyMap 6.0.0.beta45+ para os labels de overlay do FTB Chunks.
+- **Dependências:** JourneyMap obrigatório. Pack físico: JourneyMap 1.21.1-6.0.8. Integração ativa prevista: Waystones 21.1.45. A integração opcional de claims está inativa no perfil vigente. JMI 1.9 exige JourneyMap 6.0.0.beta45+ para os labels de overlay do FTB Chunks.
 - **Compatibilidade/Riscos:** Client-side integration. Riscos: overlays/labels stale após mudança de team color ou unclaim, marker de Waystone órfão após remoção, coordinate/dimension mismatch e API drift do JourneyMap. Não criar segunda autoridade de claims ou teleport.
 - **Sobreposição:** Complementa JourneyMap, FTB Chunks e Waystones; não substitui nenhum deles. A informação de claim/waystone exibida no mapa deve refletir o provider original e nunca ser tratada como ledger independente.
 - **Observações:** JMI 1.9 continua atual para Minecraft 1.21.1. O core JourneyMap físico está em 6.0.8 e Waystones em 21.1.45; qualquer atualização futura desses providers permanece version gate para esta bridge e exige smoke test dos overlays.
@@ -25,17 +27,17 @@
 	**ESCOPO CANÔNICO.** Runtime físico: `jmi-neoforge-1.21.1-1.9.jar`, mod id `jmi`, versão `1.21.1-1.9`. Release NeoForge 1.21.1 oficial. É uma bridge client-side para JourneyMap; claims, teams e waystones continuam pertencendo aos seus providers.
 </callout>
 ## 1. Papel e authority
-JourneyMap Integration conecta JourneyMap a dados de outros mods. No pack vigente, as integrações concretas relevantes são **FTB Chunks 2101.1.22** e **Waystones 21.1.45**. JMI controla somente a tradução/apresentação desses dados no mapa.
+JourneyMap Integration conecta JourneyMap a dados de outros mods. No pack vigente, a integração concreta relevante é **Waystones 21.1.45**; a integração de claims descrita abaixo é capacidade upstream opcional, não conteúdo ativo. JMI controla somente a tradução/apresentação desses dados no mapa.
 ## 2. Dependência JourneyMap
 JourneyMap é requisito obrigatório. O pack usa JourneyMap 6.0.8. A release 1.9 documenta JourneyMap 6.0.0.beta45 como mínimo para o novo render de labels de FTB Chunks, portanto a versão física atual está além desse gate.
-## 3. FTB Chunks
+## 3. Integração opcional de claims (upstream, inativa no perfil)
 JMI pode mostrar claims/territórios do FTB Chunks no mapa. O owner do claim, team membership, permissões e mutation de claim continuam no FTB Chunks/FTB Teams; JMI não deve manter uma segunda verdade persistente.
 ## 4. Claiming mode e overlays
 A 1.9 melhora o modo de claiming e otimiza como labels de overlay são renderizados no cliente. O mesmo changelog corrige overlay color que não atualizava após mudança da cor do time. Esses três pontos são regression gates da build instalada.
 ## 5. Waystones
 Waystones é integração suportada. Marcadores podem representar waystones no JourneyMap, mas teleport, ativação, ownership e permissões continuam no mod Waystones. Um marker visível não prova que o teleport esteja permitido ou que a waystone ainda exista.
 ## 6. Lifecycle de marcadores
-Validar criação/remoção de claim, mudança de team color, quebra/remoção de waystone, troca de dimensão, reconnect e reload de mapa. Dados stale devem desaparecer quando o provider deixa de expô-los.
+Validar quebra/remoção de waystone, troca de dimensão, reconnect e reload de mapa sem o provider opcional de claims. Dados stale devem desaparecer quando o provider deixa de expô-los.
 ## 7. Client / server
 O projeto classifica a build como client-side. O cliente renderiza overlays/markers a partir de dados disponíveis/sincronizados pelos providers. Nenhuma alteração persistente em claims ou waystones deve ser liquidada por um evento puramente visual de JMI.
 ## 8. Coordenadas e dimensões
@@ -53,8 +55,8 @@ A integração depende da API de JourneyMap para overlays/markers. Atualizar Jou
 - cache client-side sobreviver a reconnect indevidamente.
 ## 11. Matriz de testes obrigatória
 - [ ] Cliente inicia com JMI 1.9 + JourneyMap 6.0.8.
-- [ ] Claims FTB Chunks aparecem na área correta.
-- [ ] Claim/unclaim atualiza overlay sem stale region.
+- [ ] Cliente inicializa sem o provider opcional de claims.
+- [ ] Nenhum overlay de claims órfão permanece no perfil atual.
 - [ ] Alterar cor do team atualiza overlay corretamente.
 - [ ] Labels não causam regressão severa de FPS no mapa carregado.
 - [ ] Waystone criada/removida atualiza marker sem órfão.

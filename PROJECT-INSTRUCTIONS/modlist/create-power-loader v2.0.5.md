@@ -1,16 +1,16 @@
 # Create: Power Loader — 2.0.5-mc1.21.1
 
-> **Registro de inclusão aprovada em 01/12/2026, ainda não certificado.** Versão-alvo oficial, não versão instalada comprovada. Sem ordinal físico ou selo ✅. Este é o único dossier individual da inclusão.
+> **Instalação confirmada por declaração do usuário — 01/12/2026.** Versão 2.0.5 instalada; arquivo oficial corroborado no CurseForge. Sem leitura do JAR local, ordinal físico ou selo ✅. Homologação em jogo pendente; este é o único dossier individual.
 
 ## Propriedades do registro
 
 - **Mod:** Create: Power Loader — Lysine; CurseForge 936020.
-- **Artefato-alvo:** `create_power_loader-2.0.5-mc1.21.1.jar` — [file 8126570](https://www.curseforge.com/minecraft/mc-mods/create-power-loader/files/8126570), Release NeoForge 1.21.1, 22/05/2026.
-- **Versão instalada:** não confirmada; metadata, mod ID, hash e ordem física aguardam inspeção do JAR local.
+- **Arquivo JAR oficial:** `create_power_loader-2.0.5-mc1.21.1.jar` — [file 8126570](https://www.curseforge.com/minecraft/mc-mods/create-power-loader/files/8126570), Release NeoForge 1.21.1, 22/05/2026.
+- **Versão instalada declarada:** 2.0.5; metadata, mod ID, hash e ordem física aguardam inspeção do JAR local.
 - **Ambiente:** Client & Server.
 - **Licença informada no CurseForge:** MIT; conferir licença do source exato e condições de distribuição antes de reutilizar código/assets.
 - **Categorias oficiais CurseForge:** Addons + Create + Processing + Server Utility + Utility & QoL (consulta 01/12/2026).
-- **Decisão:** inclusão aprovada para teste; substituir chunk loading por mecânica industrial, sem necessidade de proteção territorial.
+- **Decisão:** Manter; substituição local declarada para chunk loading por mecânica industrial, sem necessidade de proteção territorial.
 - **Estado da pesquisa:** descrição, catálogo, dependências publicadas, changelog e issues revisados; auditoria binária/source pin e QA pendentes.
 - **Dependências:** Create obrigatório, versão 6.0.0+ para a linha 2.x segundo a publicação; JEI opcional nas relações oficiais. Índice registra Create 6.0.10 (#116), Aeronautics 1.3.3 (#117), Sable 2.0.5 (#486). A faixa efetiva do manifesto não foi extraída.
 
@@ -22,7 +22,7 @@ Adiciona dois blocos de chunk loading: Andesite (1 chunk) e Brass (área configu
 
 Power Loader é responsável por seus blocos e política de tickets; Create continua responsável por rotação, contraptions e trens. Sable/Aeronautics continuam responsáveis por geometria, persistência e simulação física dos subníveis. O [addon Sable Power Loader Compat](sable-power-loader-compat%20v1.0.1.md) é a bridge de simulação a avaliar; manter chunk de terreno carregado não garante que um subnível móvel continue simulado.
 
-FTB Chunks #288 e Create Aeronautics: FTB Chunks #129 permanecem instalados no índice até homologação da alternativa. Não usar simultaneamente duas autoridades de force-loading no mesmo objeto durante o teste de substituição; registrar tickets e seu descarregamento. Chunky #093 é pregenerator, não substituto.
+A substituição do sistema anterior de force-loading foi realizada pelo usuário em 01/12/2026. Power Loader e a bridge Sable passam a compor o perfil vigente; registrar tickets e seu descarregamento durante o QA. Chunky #093 é pregenerator, não substituto.
 
 ## 3. Publicações relevantes para 1.21.1
 
@@ -48,7 +48,7 @@ Issues públicas #80 (alta velocidade), #81 (comportamento Sable), #76 (coordena
 - [ ] Contraption convencional: montagem, movimento, desmontagem.
 - [ ] Subnível Sable: testes com bridge, sem jogador a bordo, velocidades variadas e terreno novo.
 - [ ] Save/restart, shutdown limpo, remoção de loader e ausência de tickets órfãos.
-- [ ] Comparar baseline FTB, validar sem os dois mods de force-loading FTB antes de autorizar exclusão.
+- [ ] Validar o novo conjunto já instalado; comparar métricas com baseline anterior somente se disponível.
 
 ## 5. Integração RPG
 
@@ -61,6 +61,6 @@ Não conceder XP por tick de chunk carregado. Se houver quest de engenharia, usa
 - [Relações](https://www.curseforge.com/minecraft/mc-mods/create-power-loader/relations/dependencies)
 - [Source](https://github.com/hlysine/create_power_loader) · [Changelog](https://github.com/hlysine/create_power_loader/blob/main/CHANGELOG.md) · [Wiki](https://github.com/hlysine/create_power_loader/wiki)
 - [Issue #80](https://github.com/hlysine/create_power_loader/issues/80) · [#81](https://github.com/hlysine/create_power_loader/issues/81) · [#76](https://github.com/hlysine/create_power_loader/issues/76) · [#87](https://github.com/hlysine/create_power_loader/issues/87)
-- [Índice mestre](../modlist/modlist.md)
+- [Índice mestre](modlist.md)
 
-**Promoção:** somente após confirmação da versão instalada e posição física, auditoria restante e classificação oficial revalidada; pasta-alvo `Addons + Create + Processing + Server Utility + Utility & QoL`. Não criar cópia paralela.
+**Promoção estrutural pendente:** versão instalada confirmada pelo usuário; posição física e auditoria restante ainda não verificadas. Pasta-alvo `Addons + Create + Processing + Server Utility + Utility & QoL`. Não criar cópia paralela.
