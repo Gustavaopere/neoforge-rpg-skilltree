@@ -13,7 +13,7 @@
 - **Decisão:** 
 - **Categoria:** Magia, RPG, Mobs
 - **Função:** Provider sobrenatural base de Vampire/Hunter: transformation/factions, níveis 1–14, Lord 1–5, blood economy, skills/actions, tasks, refinements, minions, NPCs e villages/world content.
-- **Dependências:** NeoForge 1.21.1 e dependências oficiais. Stack atual inclui Werewolves 2.0.3.3, Vampiric Ageing 1.4.21, Vampirism Integrations 1.10.2 e Vampire Spells Addon 0.0.9.
+- **Dependências:** NeoForge 1.21.1 e dependências oficiais. Perfil vigente inclui Vampiric Ageing 1.4.21, Vampirism Integrations 1.10.2 e Vampire Spells Addon 0.0.9.
 - **Sobreposição:** Compartilha fantasia RPG/sobrenatural, mas é authority canônica de Vampire/Hunter e blood. Addons instalados estendem essa progressão; não constituem substitutos do core.
 - **Compatibilidade/Riscos:** Authority extensa e persistente. Não duplicar blood bar, faction state, skill points, cooldowns, Lord XP, minion ownership ou village state. Riscos principais: double progression, damage/heal stacking, addon version drift e modifiers/state órfãos em lifecycle.
 - **Observações:** Source audit registrado: 14 Vampire actions + 3 Hunter + 2 Lord; 31 Vampire skills + 32 Hunter + 3 Lord; 46 task keys; 10 Entity Actions; 7 Minion Tasks; 47 refinements; 4 attributes. 1 blood unit = 100 mB quando o provider converte para `vampirism:blood`. Runtime QA ainda pendente.
@@ -96,7 +96,6 @@ Outros addons podem traduzir essas regras para seus sistemas; exemplo atual: **V
 Não duplicar dano solar/holy em mod próprio se o provider ou bridge já processou a consequência.
 ## 12. Stack sobrenatural atual
 A modlist atual inclui, entre outros:
-- **Werewolves 2.0.3.3** — terceira facção no ecossistema;
 - **Vampiric Ageing 1.4.21** — Age Ranks/endgame;
 - **Vampirism Integrations 1.10.2** — bridges externas;
 - **Vampire Spells Addon 0.0.9** — Iron's Blood/Holy ↔ Vampirism;
@@ -142,7 +141,7 @@ State externo não deve sobreviver de forma órfã quando o provider remove/tran
 - [ ] Death/respawn preserva/remove state conforme provider.
 - [ ] Minions mantêm ownership sem progresso AFK indevido.
 - [ ] Village/faction state persiste após chunk unload/reload.
-- [ ] Werewolves/Vampiric Ageing não duplicam faction/blood state.
+- [ ] Vampiric Ageing não duplica faction/blood state.
 - [ ] Vampire Spells Addon liquida Blood/Holy exactly-once.
 - [ ] Vampirism Integrations carrega somente compats elegíveis/configuradas.
 Nenhum teste foi marcado como aprovado nesta auditoria documental.

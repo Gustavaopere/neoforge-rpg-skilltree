@@ -12,7 +12,7 @@
 - **Dependências:** NeoForge 1.21.1. É provider-base para vários addons/bridges fisicamente presentes, incluindo Battle Arts API 21.17.7, Epic-API 21.3.1, Better Lock On 2.0.8, EFIS 3.1.0, Curios Compat artifact 2.2/metadata 1.4, Epic Fight Compat 1.1.0 e Epic Colonies 21.0.8. **Epic ParCool não consta do inventário físico histórico de 587 entradas**, portanto não é dependência nem bridge instalada.
 - **Estado no pack:** Integrado ao Github
 - **Estado da pesquisa:** Verificado
-- **Compatibilidade/Riscos:** Núcleo de combate com alta superfície de integração. README 1.21.1 atual lista compatibilidade plena com ParCool, Sodium, Iris, 3D Skin Layers, Shoulder Surfing, playerAnimator, GeckoLib, AzureLib, First-person Model e KubeJS; OptiFine/Controllable são incompatíveis. Werewolves 2.0.3.3 permanece risco de render/forma documentado apesar de o JAR Epic Fight conter mixin de compat. Riscos principais: double-damage/stun, skill-slot collision, entity-patch ownership, weapon capability drift, armor/model render, input conflicts e addon version drift.
+- **Compatibilidade/Riscos:** Núcleo de combate com alta superfície de integração. README 1.21.1 atual lista compatibilidade plena com ParCool, Sodium, Iris, 3D Skin Layers, Shoulder Surfing, playerAnimator, GeckoLib, AzureLib, First-person Model e KubeJS; OptiFine/Controllable são incompatíveis. Riscos principais: double-damage/stun, skill-slot collision, entity-patch ownership, weapon capability drift, armor/model render, input conflicts e addon version drift.
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod
 - **Procedência:** modlist.txt física atual de 21/09/2026 — 587 entradas top-level incluindo o modloader — confirma `epic-fight-21.17.3.1-mc1.21.1-neoforge.jar`, mod id `epicfight`, runtime 21.17.3.1 e SHA-1 `fb199b7bbea2fc402da28ab586e73f47e32f8fc0`. CurseForge oficial revalidado em 21/09/2026 mantém 21.17.3.1 como latest release 1.21.1; arquivo oficial foi testado contra NeoForge 21.1.219, enquanto o pack usa NeoForge 21.1.250.
 - **Observações:** Runtime físico 21.17.3.1. O changelog oficial da build física foi recuperado e incorporado ao corpo em 12/09/2026. A documentação da branch 1.21.1 continua sustentando battle mode, attributes, stamina/skills, weapon capabilities, entity patching, animations/armatures, events/API e input abstractions.
@@ -122,9 +122,8 @@ O README atual da branch 1.21.1 lista como plenamente suportados, entre outros:
 - First-person Model;
 - KubeJS.
 Também lista OptiFine e Controllable como incompatíveis. Compatibilidade upstream não elimina a necessidade de regressão na combinação específica do pack.
-## 20. Werewolves / compat mixin
-`Werewolves 2.0.3.3` está fisicamente presente. O JAR Epic Fight contém `epicfight-compat.werewolves.mixins.json`, mostrando uma superfície de compat código-side, mas a documentação/registro anterior do pack ainda aponta problema de render da forma de lobisomem.
-Presença de mixin **não prova compatibilidade total**. Tratar transformação Werewolf em battle mode como regression gate explícito.
+## 20. Classloading de integrações opcionais
+Confirmar inicialização sem o provider de facção opcional retirado por declaração do usuário em 01/12/2026. Mixins de compatibilidade embarcados não são evidência de conteúdo ativo.
 ## 21. Client / Server
 **Server/common authority:** damage settlement, stamina, skill equip/use, patched entity combat state, target/hit validation, item capability gameplay data.
 **Client-facing:** mesh, animation interpolation, patched renderer, trails, camera/HUD/input presentation.
@@ -161,7 +160,6 @@ Target lock-on é apresentação/controle local; o servidor ainda valida alcance
 11. input conflict com controller/first-person/lock-on;
 12. addon compilado para outra linha Epic Fight;
 13. optional integration classload sem guard;
-14. Werewolves transform/render regression;
 15. KubeJS/datapack aplicar segunda camada de damage/attributes;
 16. battle mode toggle deixar pose/state residual.
 ## 25. Matriz de testes
@@ -180,7 +178,6 @@ Target lock-on é apresentação/controle local; o servidor ainda valida alcance
 13. EFIS casting e cancelamento com Iron's Spells.
 14. Curios equipment render durante attacks/dodge.
 15. ParCool movement → battle transition.
-16. Werewolves transform + battle mode.
 17. Datapack reload de weapon/entity patch em mundo de teste.
 18. Update smoke-test de qualquer addon Epic Fight antes de promover.
 **Esta catalogação não afirma que esses testes foram executados.**
@@ -189,7 +186,7 @@ Target lock-on é apresentação/controle local; o servidor ainda valida alcance
 - GitHub oficial Epic Fight branch `1.21.1` / README: battle mode, inputs, attributes, special attacks, stun, stamina/skills e compatibility matrix;
 - Epic Fight Wiki/docs: weapon/item capabilities, entity datapacks, armor/resource compatibility, custom animations, entity patches, skill slots e NeoForge events;
 - API Input docs 1.21.1: input actions/controller abstraction;
-- mixin configs do JAR físico: compat surfaces para SkinLayers3D, Werewolves, GeckoLib, Vampirism e outras.
+- mixin configs do JAR físico: compat surfaces para SkinLayers3D, GeckoLib, Vampirism e outras.
 > **Boundary canônico:** Epic Fight é a authority do **combat framework que adiciona**. Addons devem registrar/extender capabilities, patches, skills e animations sem criar outra fonte de verdade para damage, stamina ou player patch.
 
 

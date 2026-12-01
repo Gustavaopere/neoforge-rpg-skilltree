@@ -790,9 +790,20 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 - **#272 — Factory Construction Registry Probe:** a autoridade física confirma `factory_construction_registry_probe-0.1.0.jar`, mod id `factory_construction_registry_probe`, runtime `0.1.0`. Não existe dossier certificado correspondente; a entrada permanece na tabela física com dossier ausente, sem criação retroativa de documentação.
 - **Create Enchantment Industry Plus:** não está na modlist física atual. O dossier histórico permanece documentado e é organizado separadamente em `Create + Technology/✅-create-enchantment-industry-plus.md`, conforme as categorias atuais do projeto correto no CurseForge.
 
+## Inclusões aprovadas pós-snapshot — 01/12/2026
+
+> Seleção de releases oficiais para NeoForge 1.21.1. Inclusão documental aprovada pelo usuário; instalação/metadata/SHA/ordem física ainda não confirmados. Não atribuir selo nem posição ordinal.
+
+| Projeto | JAR oficial / versão-alvo | Categorias oficiais CurseForge | Dossier preliminar | Estado |
+|---|---|---|---|---|
+| Create: Power Loader | `create_power_loader-2.0.5-mc1.21.1.jar` / 2.0.5 | Addons + Create + Processing + Server Utility + Utility & QoL | [Dossier](../pendencias-de-inclusao/create-power-loader%20v2.0.5.md) | Inclusão aprovada; confirmação física e QA pendentes |
+| Sable Power Loader Compat | `sablepowerloadercompat-1.0.1.jar` / 1.0.1 | Addons + Create | [Dossier](../pendencias-de-inclusao/sable-power-loader-compat%20v1.0.1.md) | Inclusão aprovada; confirmação física e QA pendentes |
+
+FTB Chunks e Create Aeronautics: FTB Chunks permanecem até homologação da substituição. A ordem histórica dos demais mods é preservada. A exclusão documental adicional decorre da remoção local declarada pelo usuário em 01/12/2026; nenhum novo dump físico foi recebido.
+
 ## Modlist — organização documental vigente
 
-> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 13 entradas por decisão curatorial de 29/11/2026, ficando com 574 linhas numeradas; as lacunas são intencionais. A remoção documental não comprova a desinstalação dos JARs nem altera a autoridade do snapshot histórico.
+> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 14 entradas por decisões curatoriais até 01/12/2026, ficando com 573 linhas numeradas; as lacunas são intencionais. As 13 exclusões anteriores foram curatoriais; a exclusão de 01/12/2026 corresponde a remoção local declarada, sem novo dump físico. Nenhuma alteração documental altera a autoridade do snapshot histórico.
 
 | Nº | Nome / projeto | Arquivo JAR instalado | Versão instalada | Pasta / categorias | Última edição |
 |---:|---|---|---|---|---|
@@ -1053,7 +1064,7 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 257 | Entity Culling Fabric/Forge | `entityculling-neoforge-1.12.2-mc1.21.1.jar` | `1.12.2` (release; metadata novo não relido) | `Miscellaneous + Utility & QoL` | 22/11/2026 - 19:13 |
 | 258 | EpheroLib | `EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar` | `1.2.0` | `API and Library` | 24/09/2026 - 16:02 |
 | 259 | Epic Fight: Curios Compat 4.0 | `Epic Fight x Curios Compat 2.2.jar` | `2.2 (distribuição/filename); metadata runtime 1.4` | `Addons + Bug Fixes + Cosmetic` | 24/10/2026 - 01:00 |
-| 260 | Epic Fight | `epic-fight-21.17.3.1-mc1.21.1-neoforge.jar` | `21.17.3.1` | `Adventure and RPG + API and Library + Armor, Tools, and Weapons` | 24/09/2026 - 16:02 |
+| 260 | Epic Fight | `epic-fight-21.17.3.1-mc1.21.1-neoforge.jar` | `21.17.3.1` | `Adventure and RPG + API and Library + Armor, Tools, and Weapons` | 01/12/2026 - 15:44 |
 | 261 | Epic Fight - Epic-API | `epic_api-21.3.1.jar` | `21.3.1` | `API and Library` | 24/09/2026 - 16:02 |
 | 262 | Minecolonies: Epicfied (Epic Colonies) | `EpicColonies-NeoForge-1.21.1-EFM-21.16.4-21.1.41.jar` | `21.1.41` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Cosmetic` | 22/11/2026 - 08:10 |
 | 263 | Epic Fight - Mod Compat | `epicfightcompat-1.1.0-mc1.21.1-neoforge.jar` | `1.1.0` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Mobs` | 24/09/2026 - 16:58 |
@@ -1339,8 +1350,8 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 554 | Underground Villages, Stoneholm (Fabric/Forge/NeoForge) | `underground_village-neoforge-3.1.2-1.21.1.jar` | `3.1.2` Release (instalação declarada; metadata não relida) | `Biomes + Structures + World Gen` | 27/11/2026 - 15:45 |
 | 555 | Uranus | `uranus-3.0-beta.1.jar` | `3.0-beta.1` | `API and Library + Utility & QoL` | 28/09/2026 - 01:09 |
 | 556 | Vampirism Iron's Spells Compatibility | `vampire_spells_addon-neoforge-1.21.1-0.0.9.jar` | `1.21.1-0.0.9` | `Addons + Adventure and RPG + Food + Magic` | 23/10/2026 - 14:57 |
-| 557 | Vampiric Ageing - A Vampirism Addon | `vampiricageing-1.21-1.4.21.jar` | `1.21-1.4.21` | `Magic` | 28/09/2026 - 01:09 |
-| 558 | Vampirism - Become a vampire! | `Vampirism-1.21-1.10.13.jar` | `1.10.13` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs` | 28/09/2026 - 01:09 |
+| 557 | Vampiric Ageing - A Vampirism Addon | `vampiricageing-1.21-1.4.21.jar` | `1.21-1.4.21` | `Magic` | 01/12/2026 - 15:44 |
+| 558 | Vampirism - Become a vampire! | `Vampirism-1.21-1.10.13.jar` | `1.10.13` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs` | 01/12/2026 - 15:44 |
 | 559 | Vampirism Integrations | `vampirism_integrations-1.21.1-1.10.2.jar` | `1.10.2` | `Magic + Miscellaneous` | 28/09/2026 - 01:09 |
 | 560 | Vanilla Backport | `VanillaBackport-neoforge-1.21.1-1.1.7.10.jar` | `1.1.7.10` | `Armor, Tools, and Weapons + Biomes + Mobs + Ores and Resources + World Gen` | 17/11/2026 - 18:22 |
 | 561 | Village Spawn Point | `villagespawnpoint-1.21.1-4.6.jar` | `4.6` | `Adventure and RPG + World Gen` | 21/11/2026 - 00:47 |
@@ -1352,7 +1363,6 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 | 567 | YDM's Weapon Master | `weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar` | `4.2.7` | `Cosmetic` | 28/09/2026 - 02:10 |
 | 568 | Weapons of Miracles - epic fight | `WeaponsOfMiracles-2.0.178.jar` | `2.0.178` | `Addons + Adventure and RPG + Armor, Tools, and Weapons` | 28/09/2026 - 02:10 |
 | 569 | Create Aeronautics: Weight | `weight-1.2.0.jar` | `1.2.0` | `Addons + Create` | 17/11/2026 - 18:22 |
-| 570 | Werewolves - Become a Beast! | `Werewolves-1.21-2.0.3.3.jar` | `2.0.3.3` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs` | 28/09/2026 - 02:10 |
 | 571 | Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon | `wind_spellbooks-1.0.5.jar` | `1.0.5` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs + Structures` | 28/09/2026 - 02:10 |
 | 572 | WorldWeaver: New Dawn | `worldweaver-21.0.31.jar` | `21.0.31` | `API and Library + Biomes + Utility & QoL + World Gen` | 22/11/2026 - 19:29 |
 | 573 | WunderLib: New Dawn | `wunderlib-21.0.10.jar` | `21.0.10` | `API and Library + Utility & QoL` | 23/10/2026 - 15:15 |

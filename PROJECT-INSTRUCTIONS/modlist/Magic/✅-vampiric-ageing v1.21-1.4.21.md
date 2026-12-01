@@ -1,5 +1,7 @@
 # Vampiric Ageing
 
+> **Perfil vigente — 01/12/2026:** integração opcional de lobisomens não integra mais o pack, conforme remoção local declarada pelo usuário. O provider Vampirism e o addon Vampiric Ageing permanecem. O catálogo source-pinned de capacidades condicionais abaixo é referência upstream, não conteúdo ativo; testar startup e progressão sem o provider opcional.
+
 > **Autoridade física atual — 27/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física **#557**: JAR `vampiricageing-1.21-1.4.21.jar`, mod id `vampiricageing`, runtime `1.21-1.4.21`, SHA-1 `45b93471af93f3a1e7050688935640306c4c3b01`.
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1
 
@@ -13,11 +15,11 @@
 - **Decisão:** 
 - **Categoria:** Magia, RPG
 - **Função:** Addon altamente configurável de progressão tardia para Vampirism. Introduz Age Ranks para Vampires e Hunters e, quando Werewolves está instalado, também para lobisomens. Os ranks podem evoluir por métodos como tempo, drenagem de sangue, infecção ou caça e ampliam vida, dano, mobilidade, regeneração e ações especiais conforme a facção, podendo também intensificar vulnerabilidades. Vampires chegam a rank 5 e podem acessar mecânicas como Celerity, waterwalking e blood-drain em ataques; Hunters recebem bônus contra facções inimigas e a linha opcional de Tainted Blood; Werewolves ganham melhoria de bite, duração de forma, summons e alimentação.
-- **Dependências:** Vampirism 1.10.13; Werewolves 2.0.3.3 opcional upstream e presente; NeoForge 1.21.1 / Java 21.
+- **Dependências:** Vampirism 1.10.13; NeoForge 1.21.1 / Java 21.
 - **Sobreposição:** Camada endgame sobre Vampirism e, quando presente, Werewolves. Reutiliza ACTION/SKILL/OIL registries e altera BloodDrink/Bite/Form/Howl/faction/death/movement por events/mixins; não deve ser duplicada por Black Arcana.
-- **Compatibilidade/Riscos:** Source pin exato 16049e9aeadc47b2307995901c373521cef5fd76. Runtime QA pendente com Vampirism 1.10.13 + Werewolves 2.0.3.3, especialmente Celerity modifier, cooldown units, Wise Eye duration, Limited Bat Mode dimension gate, Hunter Tainted lifecycle e dedicated-server paths.
+- **Compatibilidade/Riscos:** Source pin exato 16049e9aeadc47b2307995901c373521cef5fd76. Runtime QA pendente com Vampirism 1.10.13 sem a extensão opcional de facção, especialmente Celerity modifier, cooldown units, Wise Eye duration, Limited Bat Mode dimension gate, Hunter Tainted lifecycle e dedicated-server paths.
 - **Observações:** Catálogo source-level preservado: 3 Age Types, 8 methods, 9 actions, 10 skills, Tainted acquisition e mixin surface. `AgeingManager`/HunterState são authorities; não reconstruir Age/Tainted em state paralelo.
-- **Procedência:** modlist.txt física atual consultada em 13/09/2026 + source pin `TheDrOfDoctoring/Vampiric-Ageing@16049e9aeadc47b2307995901c373521cef5fd76` + CurseForge oficial Vampiric Ageing 1.4.21 revalidado em 13/09/2026. Vampirism 1.10.13 e Werewolves 2.0.3.3 permanecem no stack; nenhum runtime QA foi executado.
+- **Procedência:** modlist.txt física atual consultada em 13/09/2026 + source pin `TheDrOfDoctoring/Vampiric-Ageing@16049e9aeadc47b2307995901c373521cef5fd76` + CurseForge oficial Vampiric Ageing 1.4.21 revalidado em 13/09/2026. Vampirism 1.10.13 permanece no stack vigente; nenhum runtime QA foi executado.
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/vampiric-ageing-a-vampirism-addon
 - **Atualização/Status:** PADRÃO ALEX'S MOBS REVALIDADO EM 13/09/2026 — Vampiric Ageing 1.4.21 permanece exatamente instalado e continua a release NeoForge 1.21.1 mais recente localizada; catálogo source-pinned preservado e runtime QA continua pendente.
 - **Histórico da decisão:** 07/09/2026: catálogo granular source-level 1.4.21 concluído na PR #74. Confirmados 3 Age Types, 8 methods, 9 actions, 10 skills, 4 items, tainted_blood_effect, seniority_oil, aquisição survival Tainted e mixin surface. Runtime QA permanece pendente; preservar autoridade provider-native.
@@ -29,7 +31,7 @@
 ## Identidade e contexto atual
 - **Release:** 1.4.21 para NeoForge 1.21.1, canal Release.
 - **Provider base instalado:** Vampirism 1.10.13.
-- **Integração opcional instalada:** Werewolves 2.0.3.3.
+- **Integração opcional de facção:** ausente do perfil vigente.
 - **Source pin auditado:** `TheDrOfDoctoring/Vampiric-Ageing@16049e9aeadc47b2307995901c373521cef5fd76`.
 - **Estado de engenharia:** catálogo granular source-level concluído; dedicated-server/runtime QA ainda não executado.
 ## Boundary operacional
@@ -37,10 +39,10 @@ Age Rank, Age Method, Hunter Tainted, actions/skills e seus modifiers pertencem 
 ## Auditoria source-level — 1.21-1.4.21
 Source exato: `TheDrOfDoctoring/Vampiric-Ageing@16049e9aeadc47b2307995901c373521cef5fd76`. O `gradle.properties` desse commit declara `mod_version=1.21-1.4.21`, correspondente ao JAR instalado.
 ### Superfície provider-native
-- **Age Types:** `VAMPIRE`, `HUNTER`, `WEREWOLF` — Werewolf é condicional ao mod Werewolves, que está instalado no pack.
+- **Age Types:** `VAMPIRE`, `HUNTER`, `WEREWOLF` — o terceiro tipo é condicional e não está ativo no perfil vigente.
 - **Age Methods registrados no pack:** `DRAINING`, `BITING`, `TIME`, `V_HUNTING`, `HUNTING`, `DEVOUR`, `W_HUNTING`, `W_MIXED`.
-- **Actions:** 9/9 com Werewolves instalado.
-- **Skills:** 10/10 com Werewolves instalado.
+- **Actions:** 9/9 no catálogo upstream com integração opcional; não representa contagem ativa.
+- **Skills:** 10/10 no catálogo upstream com integração opcional; não representa contagem ativa.
 - **Estado:** `AgeingManager` attachment persistente/sincronizado com tipo, método, Age Rank, rank progress e `TypeState` específico.
 ### Progressão default
 - Vampire `DRAINING`: 150 / 300 / 600 / 900 / 1250 sangue drenado.
@@ -69,7 +71,7 @@ Source exato: `TheDrOfDoctoring/Vampiric-Ageing@16049e9aeadc47b2307995901c373521
 - `WerewolfAgeingType.minFactionRank()` usa `CommonConfig.levelToBeginAgeMechanic`, não o config específico de Werewolf; defaults coincidem em 14.
 - Blood Tap liquida sangue no hook provider-native de dano/bite; integração externa não pode duplicar o payout.
 ### Estado de validação
-**Source-level audit concluída. Runtime QA ainda pendente** para a combinação instalada `Vampirism 1.10.13` + `Vampiric Ageing 1.4.21` + `Werewolves 2.0.3.3`, especialmente dedicated server, movement/flight, timings e lifecycle de attachment/faction/death.
+**Source-level audit concluída. Runtime QA ainda pendente** para a combinação vigente `Vampirism 1.10.13` + `Vampiric Ageing 1.4.21`, especialmente dedicated server, movement/flight, timings e lifecycle de attachment/faction/death.
 ### Aquisição survival Tainted — fechamento
 - O item canônico é `vampiricageing:tainted_blood_bottle`; o `minecraft:damage` do stack carrega o bônus Tainted, não deve ser interpretado apenas como desgaste visual.
 - O source contém cinco receitas `tainted_blood_bottle_1`…`tainted_blood_bottle_5` na Alchemical Table do Vampirism, todas gateadas por `vampiricageing:tainted_blood_skill`.
@@ -88,4 +90,4 @@ Source exato: `TheDrOfDoctoring/Vampiric-Ageing@16049e9aeadc47b2307995901c373521
 A modlist física continua contendo `vampiricageing-1.21-1.4.21.jar`, mod id `vampiricageing`, versão `1.21-1.4.21`. A file list oficial mantém 1.4.21 como release 1.21.1 pertinente.
 O catálogo source-pinned existente foi preservado. O changelog oficial atual da 1.4.21 registra dois métodos alternativos de ageing para Werewolves, correção do hunter trade multiplier e remoção do limite de hunt worth no config. Isto não substitui os achados estáticos já documentados. Nenhum dedicated-server, Celerity, Wise Eye, cooldown, Bat Mode, Hunter Tainted ou lifecycle de attachment/faction/death foi testado nesta recatalogação.
 ## Revalidação física e upstream — 13/09/2026
-O runtime físico permanece `vampiricageing-1.21-1.4.21.jar`, versão `1.21-1.4.21`, e a página oficial continua listando `1.4.21` como a release NeoForge 1.21.1 mais recente. O catálogo source-pinned existente permanece autoridade documental para Age Types, methods, actions, skills, Hunter Tainted e lifecycle; nada foi refeito por inferência. Vampirism `1.10.13` e Werewolves `2.0.3.3` continuam no stack. Nenhum dedicated-server boot, Celerity, Wise Eye, cooldown timing, Limited Bat Mode, Hunter Tainted ou lifecycle de attachment/faction/death foi testado nesta revalidação.
+O runtime físico permanece `vampiricageing-1.21-1.4.21.jar`, versão `1.21-1.4.21`, e a página oficial continua listando `1.4.21` como a release NeoForge 1.21.1 mais recente. O catálogo source-pinned existente permanece autoridade documental para Age Types, methods, actions, skills, Hunter Tainted e lifecycle; nada foi refeito por inferência. Vampirism `1.10.13` continua no stack; a extensão opcional de facção foi retirada por declaração do usuário. Nenhum dedicated-server boot, Celerity, Wise Eye, cooldown timing, Limited Bat Mode, Hunter Tainted ou lifecycle de attachment/faction/death foi testado nesta revalidação.
