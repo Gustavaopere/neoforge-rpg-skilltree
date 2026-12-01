@@ -1,3 +1,27 @@
+# Loot Journal: Pickup Notifier 🧩 NeoForge — 6.2.2
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Loot Journal: Pickup Notifier 🧩 NeoForge
+- **Arquivo JAR instalado (declarado):** `loot_journal-neoforge-1.21.1-6.2.2.jar`
+- **Versão instalada declarada:** `6.2.2` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #379 (preservada).
+- **Categoria CurseForge / pasta:** Adventure and RPG + Cosmetic + Map and Information + Utility & QoL.
+- **Atualização/Status:** `6.2.1` → `6.2.2`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** sequência publicada e deltas verificáveis identificados; limites binários e de QA registrados; não equivale a homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Fragmentum 5.0.0 publicado; #287 ainda 2.4.4, sincronização documental posterior (item 30). YACL #574 3.8.2+1.21.1-neoforge; mínimo exato não verificado. HUD/client, filtros e multiplayer pendentes.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/loot-journal-neoforge/files/8922056
+- **Procedência:** declaração do usuário, publicações oficiais e histórico Git; sem novo hash ou metadata física.
+
+## Auditoria incremental e reconciliação
+
+**6.2.2 — 19/09/2026, Release, NeoForge 1.21.1:** [CF 8922056](https://www.curseforge.com/minecraft/mc-mods/loot-journal-neoforge/files/8922056). Atualiza para Fragmentum 5.0.0; autor recomenda sincronizar os demais mods Obscuria. Unifica manutenção da coleção nas linhas 1.20.1, 1.21.1 e 26+. Nenhuma nova mecânica de loot anunciada; HUD permanece client-side. O projeto Forge separado possui 7.0.0 para 1.20.1, não usar essa versão para NeoForge 1.21.1. A página atual do projeto 1120395 lista 6.2.2 como release mais recente aplicável. Testar inicialização, HUD, stacking, filtros, YACL, resource reload e multiplayer. Dependência aguardando sincronização documental em lote posterior: Fragmentum 5.0.0 (índice #287: 2.4.4; item 30 da lista do usuário). Não impede a atualização deste dossier. Requisito exato YACL e manifesto não relidos. Categoria Map and Information consta no projeto NeoForge e foi acrescentada à pasta.
+
+## Histórico documental preservado
+
+> Todo o material abaixo é histórico. Campos atuais, versões, status de instalação, recomendações de bloqueio, nomes de JAR e SHA antigos não prevalecem sobre as propriedades vigentes acima. Nenhum teste de Minecraft foi executado nesta sincronização.
+
 # Loot Journal
 
 ## Propriedades do registro

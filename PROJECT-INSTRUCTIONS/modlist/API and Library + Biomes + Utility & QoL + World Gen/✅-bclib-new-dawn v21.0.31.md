@@ -1,3 +1,29 @@
+# BCLib: New Dawn — 21.0.31
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** BCLib: New Dawn
+- **Arquivo JAR instalado (declarado):** `bclib-21.0.31.jar`
+- **Versão instalada declarada:** `21.0.31` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #066 (preservada).
+- **Categoria CurseForge / pasta:** API and Library + Biomes + Utility & QoL + World Gen.
+- **Atualização/Status:** `21.0.29` → `21.0.31`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** sequência publicada e deltas verificáveis identificados; limites binários e de QA registrados; não equivale a homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** WorldWeaver #572 21.0.31 e WunderLib #573 21.0.10 no índice; requisitos exatos da nova distribuição não verificados. BetterEnd/BetterNether consumidores; testar worldgen/registries, baús, portais e receitas.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/all
+- **Procedência:** declaração do usuário, publicações oficiais e histórico Git; sem novo hash ou metadata física.
+
+## Auditoria incremental e reconciliação
+
+**21.0.30 — 22/11/2026, Release, NeoForge 1.21.1:** [CF 9750272](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/9750272): corrige limpeza incompleta de espaços de templates de estrutura, melhora compatibilidade com formatos de portais customizados, corrige crafting e drops de baús BetterX e estado residual do servidor integrado após sair do mundo; adiciona transferência automatizada de itens aos baús BetterX. Testar automação, drops, portais, templates e saída/reentrada de mundo.
+
+**21.0.31 — 30/11/2026, Release, NeoForge 1.21.1:** [catálogo CurseForge](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/all) e [Modrinth versão Ye6oLivk](https://modrinth.com/mod/bclib-neoforge/version/Ye6oLivk); JAR `bclib-21.0.31.jar`. O [commit upstream 319ecb2](https://github.com/Reijin2312/BCLib-New-Dawn/commit/319ecb2524fab2b4671e0d997d6483791e3c9b02) altera `mod_version` de 21.0.30 para 21.0.31 em Minecraft 1.21.1, remove registro e implementação de `WoodenChestRecipe` e override `data/minecraft/recipe/chest.json`, restaurando a receita vanilla; `ChunkGeneratorMixin` isola o contador de feature seeds por thread, inicializa antes de `applyBiomeDecoration` e remove no retorno. Não assumir preservação de receita custom de .30 após .31; testar receitas vanilla/BetterX/datapacks, automação, geração concorrente, determinismo e chunks antigos/novos. O source identifica NeoForge 21.1.176 no gradle.properties, não comprova range do manifesto. O file ID específico CF da .31 não foi recuperado; identidade pelo catálogo CF e versão/source upstream. Metadata e ABI binárias não inspecionadas.
+
+## Histórico documental preservado
+
+> Todo o material abaixo é histórico. Campos atuais, versões, status de instalação, recomendações de bloqueio, nomes de JAR e SHA antigos não prevalecem sobre as propriedades vigentes acima. Nenhum teste de Minecraft foi executado nesta sincronização.
+
 # BCLib: New Dawn — 21.0.29 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente — declaração do usuário de 22/11/2026:** `21.0.26` → **`21.0.29`**, NeoForge 1.21.1; JAR oficialmente publicado `bclib-21.0.29.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/9511338)). Arquivo real local, SHA e metadata não relidos. Posição física histórica #066.

@@ -1,3 +1,14 @@
+## Sincronização documental — 01/12/2026 (itens 6–10)
+
+Instalação declarada; posição física histórica preservada; três bumps. QA e metadata binária pendentes.
+
+- #066 BCLib: New Dawn: `21.0.29` → [`21.0.31`](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/all). [Dossier](API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.31.md).
+- #518 Sophisticated Core: `1.5.43` → [`1.5.44`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9893448). [Dossier](API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md).
+- #379 Loot Journal: Pickup Notifier 🧩 NeoForge: `6.2.1` → [`6.2.2`](https://www.curseforge.com/minecraft/mc-mods/loot-journal-neoforge/files/8922056). [Dossier](Adventure%20and%20RPG%20%2B%20Cosmetic%20%2B%20Map%20and%20Information%20%2B%20Utility%20%26%20QoL/%E2%9C%85-loot-journal%20v6.2.2.md).
+- #450 Pondus Inventory [Sable]: 0.15-Beta revalidada no catálogo oficial (Release), sem nova versão; revisão de 27/11 preservada.
+- Respackopts (item 9): [4.14.0+forge Backport.4](https://www.curseforge.com/minecraft/mc-mods/respackopts/files/9855375) identificado para NeoForge 1.21.1; sem dossier elegível ou posição histórica localizada, não incluído na tabela.
+- Loot Journal requer Fragmentum 5.0.0; #287 2.4.4, sincronização posterior (item 30). Nenhuma homologação de runtime.
+
 ## Sincronização documental — 01/12/2026 (itens 1–5)
 
 Instalação declarada; ordem física histórica preservada. Quatro bumps e uma revalidação; QA e metadata binária pendentes.
@@ -16,7 +27,7 @@ Sete bumps e uma revalidação. Posições físicas e categorias preservadas; in
 
 - #450 Pondus Inventory [Sable]: `0.15-Beta` → [`0.15-Beta`](https://www.curseforge.com/minecraft/mc-mods/pondus-inventory/files/all) (revalidação). [Dossier](Addons%20%2B%20API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-pondus-inventory%20v0.15-Beta.md).
 - #130 Create Aeronautics: Throwable Rope Connector: `0.4.3` → [`0.5.1`](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-throwable-rope-connector/files/all) (limites de evidência no dossier). [Dossier](Addons%20%2B%20Create%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-aeronautics-throwable-rope-connector%20v0.5.1.md).
-- #518 Sophisticated Core: `1.5.42` → [`1.5.43`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9806995). [Dossier](API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.43.md).
+- #518 Sophisticated Core: `1.5.42` → [`1.5.43`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9806995). [Dossier](API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md).
 - #301 GeckoLib: `4.9.4` → [`4.9.5`](https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9843659). [Dossier](API%20and%20Library/%E2%9C%85-geckolib-4%20v4.9.5.md).
 - #349 Just Enough Items (JEI): `19.76.1.478` → [`19.76.1.482`](https://www.curseforge.com/minecraft/mc-mods/jei/files/all) (limites de evidência no dossier). [Dossier](API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.482.md).
 - #246 Eidolon : Repraised: `0.5.0.2` → [`0.5.0.9`](https://www.curseforge.com/minecraft/mc-mods/eidolon-repraised/files/9825698). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-eidolon-repraised%20v0.5.0.9.md).
@@ -880,7 +891,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 063 | Backported Spells: Iron's Spells x Vanilla Backport | `backportedspellbooks-0.1.2.jar` | `0.1.2 (distribuição/filename); metadata runtime 0.1.0` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 19/09/2026 - 18:23 |
 | 064 | Balm | `balm-neoforge-1.21.1-21.0.65.jar` | `21.0.65` | `API and Library` | 18/11/2026 - 09:30 |
 | 065 | Battle Arts - API | `battle_arts_api-21.17.7-mc1.21.1-neoforge.jar` | `21.17.7` | `Addons + API and Library` | 19/09/2026 - 21:35 |
-| 066 | BCLib: New Dawn | `bclib-21.0.29.jar` | `21.0.29` | `API and Library + Biomes + Utility & QoL + World Gen` | 22/11/2026 - 19:29 |
+| 066 | BCLib: New Dawn | `bclib-21.0.31.jar` | `21.0.31` Release (instalação declarada; metadata não relida) | `API and Library + Biomes + Utility & QoL + World Gen` | 01/12/2026 - 16:09 |
 | 067 | Create: Bells & Whistles | `bellsandwhistles-0.4.7-1.21.1.jar` | `0.4.7-1.21.1` | `Cosmetic + Create + Player Transport + Technology + Utility & QoL` | 19/09/2026 - 21:35 |
 | 068 | Better Advanced Tooltips | `better-advanced-tooltips-2101.1.0-build.5.jar` | `2101.1.0-build.5` | `API and Library + Map and Information + Utility & QoL` | 19/09/2026 - 21:35 |
 | 069 | Better Library | `better_lib-neoforge-1.21.1-1.0.111.jar` | `1.0.111` | `API and Library + Server Utility + Utility & QoL` | 18/11/2026 - 07:24 |
@@ -1183,7 +1194,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 376 | Load My F***ing Tags | `lmft-1.1.1+1.21.9-neoforge.jar` | `1.1.1+1.21.9` | `Miscellaneous + Server Utility` | 25/09/2026 - 11:24 |
 | 377 | Epic Fight x Better Lock On: Movement & Camera Fixes | `lockonmovementfix-neoforge-1.0.2.jar` | `1.0.2` | `Addons + Bug Fixes + Utility & QoL` | 25/09/2026 - 11:24 |
 | 378 | Lodestone | `lodestone-1.21.1-1.8.2.jar` | `1.8.2` | `API and Library` | 25/09/2026 - 11:24 |
-| 379 | Loot Journal: Pickup Notifier [Forge Edition] | `loot_journal-neoforge-1.21.1-6.2.1.jar` | `6.2.1` | `Adventure and RPG + Cosmetic + Utility & QoL` | 25/09/2026 - 11:24 |
+| 379 | Loot Journal: Pickup Notifier 🧩 NeoForge | `loot_journal-neoforge-1.21.1-6.2.2.jar` | `6.2.2` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Cosmetic + Map and Information + Utility & QoL` | 01/12/2026 - 16:09 |
 | 380 | Loot Integrations | `lootintegrations-1.21.1-4.7.jar` | `4.7` | `Adventure and RPG + Server Utility` | 29/11/2026 - 09:08 |
 | 381 | Loot Integrations: L_Ender 's Cataclysm | `lootintegrations_cataclysm-1.2.jar` | `1.2 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 11:24 |
 | 382 | Loot Integrations: Ice and Fire | `lootintegrations_iceandfire-1.2.jar` | `1.2` | `Addons + Structures` | 25/09/2026 - 12:00 |
@@ -1317,7 +1328,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 515 | Sophisticated JEI Index | `sophisticated_jei_index-1.2.3+1.21.1.jar` | `1.2.3` | `Addons + Applied Energistics 2 + Refined Storage + Storage` | 27/09/2026 - 20:56 |
 | 516 | Sophisticated Backpacks | `sophisticatedbackpacks-1.21.1-3.26.22.2257.jar` | `3.26.22` (JAR build .2257; metadata não relido) | `Armor, Tools, and Weapons + Storage` | 22/11/2026 - 15:25 |
 | 517 | Sophisticated Backpacks Create Integration | `sophisticatedbackpackscreateintegration-1.21.1-0.2.0.168.jar` | `0.2.0` | `Addons + Storage` | 27/09/2026 - 21:19 |
-| 518 | Sophisticated Core | `sophisticatedcore-1.21.1-1.5.43.2504.jar` | `1.5.43` Release (instalação declarada; metadata não relida) | `API and Library` | 27/11/2026 - 16:02 |
+| 518 | Sophisticated Core | `sophisticatedcore-1.21.1-1.5.44.2506.jar` | `1.5.44` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 16:09 |
 | 519 | Sophisticated Storage | `sophisticatedstorage-1.21.1-1.6.22.2244.jar` | `1.6.22` Release (instalação declarada) | `Storage` | 27/11/2026 - 15:22 |
 | 520 | Sophisticated Storage Create Integration | `sophisticatedstoragecreateintegration-1.21.1-0.1.23.246.jar` | `0.1.23` Release (instalação declarada) | `Addons + Storage` | 27/11/2026 - 15:17 |
 | 521 | Soul fire'd | `soul-fire-d-neoforge-1.21-6.1.0.jar` | `6.1.0` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Utility & QoL` | 27/09/2026 - 20:57 |
@@ -1456,7 +1467,7 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 | 01 | Easy NPC (bundle) | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.20.0.md) | `7.12.1` | `7.15.0` | 7.15.0 BLOQUEADO: EME 2.4.0 presente não atende `[2.5.0,3.0.0)`; 7.14.0 CANDIDATO CONDICIONAL: Core/UI declaram EME opcional `[2.4.0,3.0.0)`; JARs/QA pendentes |
 | 02 | Create: Teleporters | [Abrir `.md`](./Create%20%2B%20Energy%2C%20Fluid%2C%20and%20Item%20Transport%20%2B%20Technology/%E2%9C%85-create-teleporters-remastered%20v2.0.2b.md) | `2.0.2b (filename); metadata 2.0.2` | `2.0.2b` | REVALIDADO: sem nova release 1.21.1 demonstrada |
 | 03 | Sophisticated Backpacks Create Integration | [Abrir `.md`](./Addons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks-create-integration%20v0.2.0.md) | `0.2.0` | `0.2.3.194` | PENDENTE: Backpacks ≥3.26.10 + Create ≥6.0.7 no source, linked storage/QA |
-| 04 | Sophisticated Core | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.43.md) | `1.5.1` | `1.5.11.2394` | PENDENTE: Core 1.5.11 candidato satisfaz piso 1.5.9 de Backpacks/Storage; ABI/QA |
+| 04 | Sophisticated Core | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md) | `1.5.1` | `1.5.11.2394` | PENDENTE: Core 1.5.11 candidato satisfaz piso 1.5.9 de Backpacks/Storage; ABI/QA |
 | 05 | VS / Sable Hose Connectors | [Abrir `.md`](./Addons%20%2B%20Create%20%2B%20Industrial%20Craft%20%2B%20Storage%20%2B%20Technology/%E2%9C%85-vs-sable-hose-connectors%20v0.1.8.md) | `0.1.8` | `0.2.2` | PENDENTE: novas interações sem wrench, config e transferência atômica |
 | 06 | Placebo | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-placebo%20v9.9.2.md) | `9.9.2` | `9.9.4` | PENDENTE: consumer linkage com Apotheosis/Apothic |
 | 07 | Ace's Spell Utils | [Abrir `.md`](./Addons%20%2B%20API%20and%20Library/%E2%9C%85-aces-spell-utils%20v1.2.7.2-1.21.1.md) | `1.2.7.2-1.21.1` | `1.2.7.2-1.21.1` | REVALIDADO: sem nova release 1.21.1 demonstrada |
@@ -1648,7 +1659,7 @@ A rechecagem dos **dois projetos oficiais distintos** mantidos por LuminaCherry 
 
 **Interação transmod importante:** o [`MixinFluidStack` do Reclaimed](https://github.com/mlus-asuka/Thirst-Was-Reclaimed/blob/3a4326893b726010bbd7580c557de3d8447fc8a9/src/main/java/cn/mlus/thirst/foundation/mixin/MixinFluidStack.java) compara água ignorando exclusivamente `ThirstComponent.PURITY` (com proteção anti-recursão `ThreadLocal`); isso permite ao `TankUpgradeWrapper.fill` aceitar água com purezas diferentes apesar de sua comparação inicial de componentes. O Reclaimed então tenta misturar usando a **pureza mínima/mais suja** no `EXECUTE`. A mudança de comparador é **global em `FluidStack`**, exigindo regressão em providers de fluidos do pack (tanques Sophisticated, Create, tubulações, recipientes), incluindo `SIMULATE` não mutável.
 
-**Limite de QA upstream:** [dois GameTests publicados em source](https://github.com/mlus-asuka/Thirst-Was-Reclaimed/blob/3a4326893b726010bbd7580c557de3d8447fc8a9/tests/sophisticated/java/cn/mlus/thirst/compat/sophisticated/SophisticatedPurityGameTests.java) verificam bottle, pureza 0–3, fill/drain, mix e serialização; [README](https://github.com/mlus-asuka/Thirst-Was-Reclaimed/blob/3a4326893b726010bbd7580c557de3d8447fc8a9/tests/sophisticated/README.md) declara ambiente NeoForge `21.1.215`, Core `1.3.89` e Backpacks `3.25.14` — **não** o histórico Core `1.5.1` nem o candidato Core `1.5.11`/Backpacks `3.26.12`. O dossiê [Core #518](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.43.md) contém matriz dos alvos, e o [Reclaimed #543](./Food/%E2%9C%85-thirst-was-reclaimed%20v3.0.5.md) detalha a semântica da mistura.
+**Limite de QA upstream:** [dois GameTests publicados em source](https://github.com/mlus-asuka/Thirst-Was-Reclaimed/blob/3a4326893b726010bbd7580c557de3d8447fc8a9/tests/sophisticated/java/cn/mlus/thirst/compat/sophisticated/SophisticatedPurityGameTests.java) verificam bottle, pureza 0–3, fill/drain, mix e serialização; [README](https://github.com/mlus-asuka/Thirst-Was-Reclaimed/blob/3a4326893b726010bbd7580c557de3d8447fc8a9/tests/sophisticated/README.md) declara ambiente NeoForge `21.1.215`, Core `1.3.89` e Backpacks `3.25.14` — **não** o histórico Core `1.5.1` nem o candidato Core `1.5.11`/Backpacks `3.26.12`. O dossiê [Core #518](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md) contém matriz dos alvos, e o [Reclaimed #543](./Food/%E2%9C%85-thirst-was-reclaimed%20v3.0.5.md) detalha a semântica da mistura.
 
 **Decisão final desta rechecagem: COMPARAÇÃO ESTRUTURAL SOURCE POSITIVA; MIGRAÇÃO FÍSICA PENDENTE.** Não foi baixado/inspecionado nenhum dos JARs de distribuição nem executado boot, Mixins, GameTests ou teste de mundo. Gate seguinte: confirmar os targets exatos no bytecode das versões distribuídas, cada `require=1`, nenhuma duplicação de consumo no `sophisticatedthirst`, serialização de purity e compatibilidade com Create/Thirst Was Fixed sob dedicated server. Sem essas provas, **não promover Core, Backpacks nem Reclaimed**.
 
@@ -1740,12 +1751,12 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 04 | Ars 'n Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.3.md) | `3.3.4` | 3.3.7 | **PENDENTE** |
 | 05 | Photon | [Abrir `.md`](./API%20and%20Library%20%2B%20Magic%20%2B%20Technology%20%2B%20Utility%20%26%20QoL/%E2%9C%85-photon%20v2.2.6.a.md) | `2.2.6.a` | 2.2.8 | **PENDENTE** |
 | 06 | Forgified Fabric API | [Abrir `.md`](./Technology/%E2%9C%85-forgified-fabric-api%20v0.116.15%2B2.3.5%2B1.21.1.md) | `0.116.15+2.3.5+1.21.1` | 0.116.15+2.3.6+1.21.1 | **PENDENTE** |
-| 07 | BCLib: New Dawn | [Abrir `.md`](./API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.29.md) | `21.0.26` | 21.0.28 | **COORDENADO NEW DAWN** |
+| 07 | BCLib: New Dawn | [Abrir `.md`](./API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.31.md) | `21.0.26` | 21.0.28 | **COORDENADO NEW DAWN** |
 | 08 | InsaneLib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-insanelib%20v2.4.33.0.md) | `2.4.33.0` | 2.4.33.1 | **PENDENTE** |
 | 09 | Create: Teleporters | [Abrir `.md`](./Create%20%2B%20Energy%2C%20Fluid%2C%20and%20Item%20Transport%20%2B%20Technology/%E2%9C%85-create-teleporters-remastered%20v2.0.2b.md) | `2.0.2b` | 3.0.1b | **PENDENTE** |
 | 10 | Petrolpark Library | [Abrir `.md`](./Addons%20%2B%20API%20and%20Library%20%2B%20Create/%E2%9C%85-petrolparks-library%20v1.5.13.md) | `1.5.11` | 1.5.11 Release estável; 1.5.12 Beta (19/10) | **1.5.11 Release mantida; 1.5.12 Beta bloqueada para promoção** |
 | 11 | Punchy! - First person animations | [Abrir `.md`](./API%20and%20Library%20%2B%20Cosmetic%20%2B%20Map%20and%20Information/%E2%9C%85-punchy%20v2.7e.md) | `2.7e` | 3.2b (12/11) | **AUDITORIA DOCUMENTAL CONCLUÍDA EM 17/11**: releases NeoForge 1.21.1 até 3.2b, incluindo 3.1b/3.2/3.2a arquivadas, verificadas com changelogs por file ID; runtime 2.7e e QA da bridge Epic Fight pendentes |
-| 12 | Sophisticated Core | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.43.md) | `1.5.1` | 1.5.17.2426 Release (21/10) | **PESQUISA DOCUMENTAL CONCLUÍDA EM 23/10; 1.5.15 E 1.5.16 VINCULADAS A COMMITS COM mod_version; QA/INSTALAÇÃO PENDENTES** |
+| 12 | Sophisticated Core | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md) | `1.5.1` | 1.5.17.2426 Release (21/10) | **PESQUISA DOCUMENTAL CONCLUÍDA EM 23/10; 1.5.15 E 1.5.16 VINCULADAS A COMMITS COM mod_version; QA/INSTALAÇÃO PENDENTES** |
 | 13 | Alex's Caves Continued | [Abrir `.md`](./World%20Gen/%E2%9C%85-alexs-caves-continued%20v1.0.10.md) | `1.0.10` | 1.0.10 | **REVALIDADO** |
 | 14 | Puzzles Lib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-puzzles-lib%20v21.1.60.md) | `21.1.60` | 21.1.65 | **PENDENTE** |
 | 15 | CBC: Advanced technologies crash fix | [Abrir `.md`](./Addons%20%2B%20Create%20%2B%20Technology/%E2%9C%85-cbcat-fix%20v1.0.1.md) | `1.0.1` | 1.1.4 (15/10) | **AUDITORIA DOCUMENTAL 1.0.1→1.1.4 COMPLETA; CATEGORIA CORRIGIDA; QA FÍSICO SEPARADO** |

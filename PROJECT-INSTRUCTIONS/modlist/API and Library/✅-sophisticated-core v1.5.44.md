@@ -1,3 +1,27 @@
+# Sophisticated Core — 1.5.44
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Sophisticated Core
+- **Arquivo JAR instalado (declarado):** `sophisticatedcore-1.21.1-1.5.44.2506.jar`
+- **Versão instalada declarada:** `1.5.44` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #518 (preservada).
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** `1.5.43` → `1.5.44`.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção do JAR local.
+- **Estado da pesquisa:** sequência publicada e deltas verificáveis identificados; limites binários e de QA registrados; não equivale a homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** Sophisticated Storage 1.6.22 exige Core >=1.5.35 conforme auditoria anterior; satisfeito numericamente. Testar Storage, Backpacks, JEI, upgrades, fluids e Thirst Was Reclaimed; sem ABI/runtime.
+- **Fonte:** https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9893448
+- **Procedência:** declaração do usuário, publicações oficiais e histórico Git; sem novo hash ou metadata física.
+
+## Auditoria incremental e reconciliação
+
+**1.5.44.2506 — 29/11/2026, Release, NeoForge 1.21.1:** [CF 9893448](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9893448). Corrige exclusões de visualizadores de receitas relacionadas a controles de armazenamento; testar visibilidade de categorias/itens e integração JEI, sem inferir mudança de regras de transferência ou autoridade de inventário. Catálogo filtrado mostra .43 como predecessor, sem publicação intermediária encontrada. Versão base 1.5.44; build distribuído .2506. Não confundir com builds 26.x. Mantém-se o requisito documentado Storage >= Core 1.5.35, numericamente satisfeito; ranges e ABI reais a verificar. As lacunas históricas .40/.41 continuam registradas.
+
+## Histórico documental preservado
+
+> Todo o material abaixo é histórico. Campos atuais, versões, status de instalação, recomendações de bloqueio, nomes de JAR e SHA antigos não prevalecem sobre as propriedades vigentes acima. Nenhum teste de Minecraft foi executado nesta sincronização.
+
 # Sophisticated Core — 1.5.43
 
 ## Propriedades vigentes — 27/11/2026
