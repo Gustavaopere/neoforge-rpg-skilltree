@@ -1,5 +1,7 @@
 # Fundamental Principles - Iron's Spells Addon
 
+> **Pendência de atualização declarada — 01/12/2026:** alvo provável `1.1.8`, de 29/11/2026, NeoForge 1.21.1, conforme [catálogo secundário](https://modpacks.ch/mods/minecraft/1347399/fundamental-principles-iron-s-spells-addon) (display `fundamental_principles_v_1.1.8.jar`, basename indicado `ypfundamentals-1.1.8.jar`). A [listagem oficial recuperável](https://www.curseforge.com/minecraft/mc-mods/fundamental-principles/files/all) ainda exibe 1.1.7.1; ficha individual e changelog de 1.1.8 não recuperados. A versão 1.1.7.1 abaixo permanece a última certificada, não uma negação da atualização declarada. O catálogo secundário distingue três dependências diretas (Ace's Spell Utils, GeckoLib, Iron's Spells 'n Spellbooks) e quatro transitivas (playerAnimator, Iron's Lib, Curios API via Iron's; bendy-lib via playerAnimator, sem arquivo correspondente encontrado). As versões correspondentes indicadas pelo catálogo não estabelecem mínimos do manifesto. Não atribuir deltas do source posterior à 1.1.7.1 à nova distribuição sem comprovação. Nenhum bloqueio por dependências desatualizadas.
+
 > **Autoridade física atual — 28/09/2026.** Ordem física **#575**: JAR `ypfundamentals-1.1.7.1.jar`, mod id `ypfundamentals`, runtime `1.1.7.1`, SHA-1 `a2855c253202a8fcc2925fcf5b1bf86d64fbe4da`.
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1
 
