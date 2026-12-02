@@ -1,3 +1,33 @@
+# Excalibur | Ice and Fire: Community Edition | Tabla's Dragon Retextures — v7.1 (Halloween)
+
+## Propriedades vigentes — 01/12/2026
+
+- **Nome oficial:** Excalibur | Ice and Fire: Community Edition | Tabla's Dragon Retextures — CurseForge project 1553651, LaTablaG.
+- **Arquivo ZIP instalado (declaração do usuário / publicação oficial):** `Halloween-CE-1.21.1 v7.1.zip`.
+- **Versão instalada declarada:** `v7.1` (Halloween), Release de Minecraft 1.21.1, 30/10/2026; file ID 9378376.
+- **Nº no catálogo auditado:** #23; não equivale a posição física nem ordem de prioridade.
+- **Pasta / categorias:** Medieval + Mod Support; 32x é classificação técnica de resolução, excluída pelo contrato do índice.
+- **Atualização/Status:** v6 → v7.1 conforme a regra do usuário de escolher a publicação mais recente para o alvo quando não informa uma versão exata. O catálogo oficial identifica a v7.1 como Latest Release/Main File para 1.21.1.
+- **Estado no pack:** instalação declarada; ZIP local, ativação, load order e hash não inspecionados.
+- **Estado da pesquisa:** v6 → v7 auditada em 21/11 e revalidada; v7.1 identificada no catálogo oficial, mas sua ficha individual e changelog não recuperados. Revisão v7.1 parcial; o marcador de auditoria preexistente preserva a procedência histórica, não certifica integralmente os assets da nova edição.
+- **Dependências/compatibilidade:** destinado a Ice and Fire: Community Edition; não confundir com o projeto de retextura do mod original (1430061). Excalibur e True Dovah podem disputar assets; validar também EMF/ETF e shaders. Relações do projeto não comprovam requisitos exatos do ZIP v7.1.
+- **Fonte:** [catálogo oficial CE](https://www.curseforge.com/minecraft/texture-packs/excalibur-ice-and-fire-community-edition-tablas/files/all); [v7, file 9042500](https://www.curseforge.com/minecraft/texture-packs/excalibur-ice-and-fire-community-edition-tablas/files/9042500); [v7.1, file 9378376](https://www.curseforge.com/minecraft/texture-packs/excalibur-ice-and-fire-community-edition-tablas/files/9378376) (link oficial do catálogo; ficha individual indisponível nesta consulta).
+- **Procedência:** declaração de atualização do usuário e catálogo oficial, sem novo inventário físico.
+
+## Auditoria incremental das publicações CE 1.21.1
+
+| Versão | Publicação | Artefato | Evidência e alteração |
+|---|---|---|---|
+| v6 | 01/09/2026 | `1.21.1_G's_Dragons_Retextured_I&F-CE.v6.zip` | Versão anterior, evidência histórica abaixo. |
+| v7 | 03/10/2026 | `Gs ReDraco_CE_1.21.1_v7.zip` | File 9042500; correções nas texturas de boca e dentes, renovação do Fire gilded (incluindo macho) e emissivos Syric, chifres Ice safira/prata, escamas Ice, ovo gilded e ícone. Radar anunciado em pacote separado. |
+| v7.1 Halloween | 30/10/2026 | `Halloween-CE-1.21.1 v7.1.zip` | File 9378376; catálogo marca Release e Main File para 1.21.1 (3,6 MB). Ficha e changelog indisponíveis. |
+
+Não foram identificadas outras publicações CE 1.21.1 no intervalo no catálogo consultado. A denominação Halloween exige ressalva: não há evidência suficiente para dizer se este ZIP é um substituto completo da v7 regular, uma variante temática ou overlay; não se atribuem automaticamente todos os assets ou deltas da v7 à edição Halloween. A seleção documental da v7.1 segue a regra explícita de publicação mais recente, não uma inspeção local. A auditoria granular da v7.1 permanece aberta. Não inventar pack_format, paths, composição de assets ou requisitos; verificar pack.mcmeta e regressão visual quando houver acesso ao ZIP. A matriz de QA antiga permanece histórica e não foi executada.
+
+## Histórico documental preservado
+
+> As afirmações abaixo sobre versão instalada, latest release, posição e testes pertencem a snapshots anteriores. Prevalecem as propriedades vigentes acima; a certificação antiga não se estende automaticamente à revisão v7.1.
+
 # Excalibur | Ice and Fire: Community Edition | Tabla's Dragon Retextures
 
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1
