@@ -1,3 +1,8 @@
+## Sincronização documental — 01/12/2026 (item 40)
+
+- #575 Fundamental Principles: `1.1.7.1` → [`1.1.8`](https://www.curseforge.com/minecraft/mc-mods/fundamental-principles/files/9884928). Ficha individual, basename e changelog oficiais recuperados; pendência de identificação encerrada. [Dossier](Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Mobs/%E2%9C%85-fundamental-principles-irons-spells-addon%20v1.1.8.md). ASU e GeckoLib atualizadas pelo autor sem mínimos informados; ASU #003 ainda em 1.2.7.2, aguarda sincronização própria. Sem QA/metadata binária. As notas de bloqueio abaixo são históricas e foram superadas pela recuperação da ficha.
+- Itens 9 e 18 permanecem em conciliação de dossier e posição, conforme registro anterior.
+
 ## Sincronização documental — 01/12/2026 (itens 9, 18, 33, 40, 43–48)
 
 Cinco versões sincronizadas, uma pendência resolvida e uma revalidação sem bump. Instalação declarada; posições históricas preservadas. Metadata binária e runtime não inspecionados.
@@ -1460,7 +1465,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 572 | WorldWeaver: New Dawn | `worldweaver-21.0.34.jar` | `21.0.34` Release (instalação declarada; metadata não relida; basename corroborado por fonte secundária; delta .34 parcial) | `API and Library + Biomes + Utility & QoL + World Gen` | 01/12/2026 - 16:58 |
 | 573 | WunderLib: New Dawn | `wunderlib-21.0.10.jar` | `21.0.10` | `API and Library + Utility & QoL` | 23/10/2026 - 15:15 |
 | 574 | YetAnotherConfigLib | `yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar` | `3.8.2+1.21.1-neoforge` | `API and Library` | 28/09/2026 - 08:36 |
-| 575 | Fundamental Principles - Iron's Spells Addon | `ypfundamentals-1.1.7.1.jar` | `1.1.7.1` | `Addons + Adventure and RPG + Magic + Mobs` | 30/09/2026 - 10:20 |
+| 575 | Fundamental Principles - Iron's Spells Addon | `ypfundamentals-1.1.8.jar` | `1.1.8` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Magic + Mobs` | 01/12/2026 - 22:27 |
 | 576 | YUNG's API (NeoForge) [1.20.4-1.21.1 ONLY] | `YungsApi-1.21.1-NeoForge-5.1.8.jar` | `1.21.1-NeoForge-5.1.8` | `API and Library + World Gen` | 28/09/2026 - 08:36 |
 | 577 | YUNG's Better Caves (Forge/NeoForge) | `YungsBetterCaves-1.21.1-NeoForge-3.1.6.jar` | `1.21.1-NeoForge-3.1.6` | `Adventure and RPG + Biomes + Structures + World Gen` | 28/09/2026 - 08:36 |
 | 578 | YUNG's Better Desert Temples (NeoForge) [1.20.4 - 1.21.1 ONLY] | `YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar` | `1.21.1-NeoForge-4.1.5` | `Adventure and RPG + Structures + World Gen` | 28/09/2026 - 08:36 |

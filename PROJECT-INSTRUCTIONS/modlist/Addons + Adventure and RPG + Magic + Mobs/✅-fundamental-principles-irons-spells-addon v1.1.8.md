@@ -1,3 +1,52 @@
+# Fundamental Principles - Iron's Spells Addon — 1.1.8
+
+## Propriedades vigentes — 01/12/2026
+
+- **Mod:** Fundamental Principles - Iron's Spells Addon, YpsilonM, CurseForge 1347399.
+- **Arquivo JAR instalado (declaração do usuário):** `ypfundamentals-1.1.8.jar`; a ficha oficial usa display `fundamental_principles_v_1.1.8.jar`, distinto do filename real.
+- **Versão instalada declarada:** `1.1.8` — Release de 29/11/2026, Minecraft 1.21.1 / NeoForge, file 9884928, client & server (classificação do projeto).
+- **Ordem física histórica:** #575 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Adventure and RPG + Magic + Mobs (reconfirmadas na ficha oficial).
+- **Atualização/Status:** 1.1.7.1 → 1.1.8; ficha oficial e changelog recuperados em 01/12/2026. Pendência anterior de identificação encerrada.
+- **Estado no pack:** instalação declarada pelo usuário; arquivo local, SHA e metadata interna não relidos.
+- **Estado da pesquisa:** delta publicado da 1.1.8 auditado; source pin e registry 15/15 históricos de 1.1.7.1 não são prova da ABI nem do catálogo da 1.1.8. Sem homologação de runtime.
+- **Dependências:** Iron's Spells 'n Spellbooks, GeckoLib, Ace's Spell Utils (ASU). A release informa atualização de ASU e GeckoLib, sem declarar mínimos numéricos. O índice registra #003 ASU 1.2.7.2-1.21.1, #301 GeckoLib 4.9.6 e #342 Iron's 1.21.1-3.16.4. Catálogo secundário aponta ASU 1.2.7.5-1.21.1 como distribuição correspondente, não piso confirmado; ASU aguarda sincronização documental em lote próprio. GeckoLib 4.9.5 e Iron's 3.16.4 são referências correspondentes no mesmo catálogo, não mínimos de manifesto. Não tratar dependência transitiva como top-level presumido.
+- **Compatibilidade/Riscos:** novos sistemas Efficiency, Incantations, Invasions e alterações em Reinforcement, Saeptum, economia de mana/XP/fatigue e Runear ampliam a fronteira de ownership do provider. Não duplicar settlement de progressão, mitigação ou recompensa, nem presumir novos hooks. Testes pendentes.
+- **Fonte:** [ficha oficial 9884928 e changelog](https://www.curseforge.com/minecraft/mc-mods/fundamental-principles/files/9884928); [projeto oficial](https://www.curseforge.com/minecraft/mc-mods/fundamental-principles); [catálogo secundário](https://modpacks.ch/mods/minecraft/1347399/fundamental-principles-iron-s-spells-addon).
+- **Procedência:** declaração do usuário e publicação oficial; sem inspeção local do novo JAR.
+
+## Auditoria incremental — 1.1.7.1 → 1.1.8
+
+O catálogo secundário atualizado enumera as duas releases consecutivamente; a ficha atual do projeto e a publicação individual confirmam 1.1.8. A listagem oficial antiga estava defasada. Não foi identificada publicação intermediária posterior a 1.1.7.1 e anterior a 1.1.8 nas fontes recuperadas; o filtro oficial de alphas mais recente não pôde ser recuperado. Não confundir com o backport Forge 1.20.1.
+
+### Sistemas e conteúdo da 1.1.8
+
+| Domínio | Delta publicado pelo autor |
+|---|---|
+| Star alignment | Chance em mobs reduzida de 5% para 2%; reduz cooldowns das spells à metade, com novo efeito visual de impacto e som alterado. |
+| Mana Reinforcement | Não pode ser ativado durante casting; partículas por escola; desgaste de armadura passa a 25% do original por padrão (configurável); poder mágico da escola entra na defesa. Corrigida redução de spell power. Configuração de cliente permite ocultar camada adicional; servidor controla limiar de mana para quebra da barreira, escalas de mana/poder e custos por dano mitigado integralmente ou não. Partículas personalizadas por escola no formato `schoolname=minecraft:particle`, com tipo SimpleParticleType. |
+| Incantations (opcional) | Gestos manuais recuperam um nível de fadiga por nível de incantation ou fortalecem a próxima spell; casting e incantation são mutuamente exclusivos; interrupção por dano configurável. Configura duração, bônus de spell power e redução de regeneração de mana, velocidade e salto durante a ação. |
+| Efficiency (opcional) | Stat evolutivo que modifica custo de mana; perda periódica de pontos pode ser ativada/configurada. A progressão requer consumo crescente de mana por nível; consumo por reinforcement também participa. |
+| Dominan spells | Concedem XP adicional às Principles correspondentes, ajustável. |
+| Invasions | Sellia's Mage com variantes tanque, curador e combatente, podendo surgir com reinforcement. Sellia's Ruins em snowy plains; entrar com permafrost shard inicia invasão. Ondas dependem da dificuldade; todos os invasores devem morrer para vitória, enquanto a morte de qualquer jogador encerra o evento. Cada jogador recebe loot bag em caso de vitória. Escopo exato de participantes e IDs não publicados. |
+| Runear | Receita de Aegis removida; encantamento passa a ser negociável. Runear's rock em stony peaks garante spawn de Runear; Hirsute Necklace é acessório Curios de resistência a spells. |
+| Saeptum | Recast desativa a barreira; novo efeito visual cromático, tooltip de refinement, fórmulas de refinement e dano sure-hit modificadas, partículas e variantes de textura do bloco de barreira. Não inferir valores das fórmulas ou solução de bugs históricos sem source exato. |
+| Interface e visual | Novas abas para Dominan e Efficiency na tela de Principles; textura de Ancient Scroll Case alterada. |
+| Dependências | ASU e GeckoLib atualizadas na linha 1.1.8; mínimos e metadata binária não fornecidos pelo changelog. |
+
+### Contrato operacional atualizado
+
+- **Authority:** a classificação de spells, XP das Principles, exhaustion, Efficiency, Incantations, Reinforcement e Dominan são sistemas do Fundamental Principles. RPG Skill Tree / Black Arcana não devem contabilizar consumo de mana, mitigação, XP ou bônus uma segunda vez; evento visual não é confirmação causal.
+- **Invasions:** a estrutura, gatilho por shard, ondas e loot bag pertencem ao provider. Não conceder loot adicional por morte individual de mob nem duplicar recompensa coletiva em recast/relog/restart. Não assumir que todos os jogadores do servidor participam sem inspeção da implementação.
+- **Runear:** não documentar receita removida como vigente; reconciliar JEI, trades e gates de Aegis, loot e acessórios. Não introduzir IDs ou fórmula de resistência especulativos.
+- **Saeptum:** lifecycle precisa ser revalidado com desligamento por recast, alteração de refinement e sure-hit; verificar world restoration, chunk tickets, concorrência e cleanup. Riscos source-level históricos de Lapsus, Laceration, Burning Spirit e Pyrokinesis continuam hipóteses de regressão, não bugs demonstrados na 1.1.8.
+- **QA pendente:** boot cliente/dedicado com dependências coordenadas; progressão e decay de Efficiency; fadiga e buff de Incantations com interrupção/casting; defesa/armadura e consumo de mana em Reinforcement; Star alignment/cooldown; Dominan XP; invasões em múltiplas dificuldades e participantes (vitória, morte, logout, restart, recompensa idempotente); spawn/trades Runear e Curios; recast e restauração Saeptum; configuração e reload; registro de spells e consumers. Nenhum teste in-game executado.
+- **Limites:** não foi obtido source pin correspondente ao binário 1.1.8, manifesto, SHA ou comparação de JAR. Não transportar mudanças do commit beta de agosto como se fossem prova de implementation atual. Changelog oficial suficiente para sincronização documental do release; integração de código permanece fail-closed até evidência apropriada.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo descreve snapshots e auditorias da versão 1.1.7.1 e a pendência anterior à recuperação da ficha 9884928. As propriedades vigentes acima substituem afirmações antigas de versão atual, estado físico e bloqueio de publicação; datas, pin e evidências históricas são preservados.
+
 # Fundamental Principles - Iron's Spells Addon
 
 > **Pendência de atualização declarada — 01/12/2026:** alvo provável `1.1.8`, de 29/11/2026, NeoForge 1.21.1, conforme [catálogo secundário](https://modpacks.ch/mods/minecraft/1347399/fundamental-principles-iron-s-spells-addon) (display `fundamental_principles_v_1.1.8.jar`, basename indicado `ypfundamentals-1.1.8.jar`). A [listagem oficial recuperável](https://www.curseforge.com/minecraft/mc-mods/fundamental-principles/files/all) ainda exibe 1.1.7.1; ficha individual e changelog de 1.1.8 não recuperados. A versão 1.1.7.1 abaixo permanece a última certificada, não uma negação da atualização declarada. O catálogo secundário distingue três dependências diretas (Ace's Spell Utils, GeckoLib, Iron's Spells 'n Spellbooks) e quatro transitivas (playerAnimator, Iron's Lib, Curios API via Iron's; bendy-lib via playerAnimator, sem arquivo correspondente encontrado). As versões correspondentes indicadas pelo catálogo não estabelecem mínimos do manifesto. Não atribuir deltas do source posterior à 1.1.7.1 à nova distribuição sem comprovação. Nenhum bloqueio por dependências desatualizadas.
