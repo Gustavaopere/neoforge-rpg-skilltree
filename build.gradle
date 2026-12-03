@@ -178,6 +178,7 @@ configurations {
 
 def battleMageProviderRuntimeEnabled = (findProperty('battleMageProviderRuntime') ?: 'false').toString().toBoolean()
 def battleMageEpicRuntimeEnabled = (findProperty('battleMageEpicRuntime') ?: 'false').toString().toBoolean()
+def ironsProviderRuntimeEnabled = (findProperty('ironsProviderRuntime') ?: 'false').toString().toBoolean()
 
 dependencies {
     implementation "net.neoforged:neoforge:${neo_version}"
@@ -225,7 +226,12 @@ dependencies {
         localRuntime "com.ldtteam:domum-ornamentum:1.0.223-snapshot"
         localRuntime "com.ldtteam:multipiston:1.2.51-1.21.1-snapshot"
         localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    }
 
+    // Iron's runtime alone (no MineColonies): lets CI prove each audited Iron's release against its
+    // real JAR via -Pirons_spells_version/-Pirons_spells_file_id without coupling it to the Battle
+    // Mage MineColonies certification. The Battle Mage lanes load the same bundle.
+    if (ironsProviderRuntimeEnabled || battleMageProviderRuntimeEnabled || battleMageEpicRuntimeEnabled) {
         localRuntime("curse.maven:irons-spells-n-spellbooks-855414:${irons_spells_file_id}") {
             transitive = false
         }

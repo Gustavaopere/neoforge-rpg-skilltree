@@ -11,14 +11,25 @@ import org.junit.jupiter.api.Test;
 
 final class IronsInvestmentAttributePolicyJUnitTest {
     @Test
-    void onlyExactAuditedReleaseIsEligible() {
+    void onlyExactAuditedReleasesAreEligible() {
         assertTrue(IronsInvestmentAttributePolicy.supportsVersion("1.21.1-3.16.3"));
+        assertTrue(IronsInvestmentAttributePolicy.supportsVersion("1.21.1-3.16.4"));
+        assertEquals("1.21.1-3.16.4", IronsInvestmentAttributePolicy.SUPPORTED_VERSION);
+        assertEquals(
+            java.util.List.of("1.21.1-3.16.3", "1.21.1-3.16.4"),
+            IronsInvestmentAttributePolicy.supportedVersions()
+        );
         assertFalse(IronsInvestmentAttributePolicy.supportsVersion("1.21.1-3.16.2"));
+        assertFalse(IronsInvestmentAttributePolicy.supportsVersion("1.21.1-3.16.5"));
+        assertFalse(IronsInvestmentAttributePolicy.supportsVersion("3.16.4"));
         assertFalse(IronsInvestmentAttributePolicy.supportsVersion("1.20.1-3.16.3"));
+        assertFalse(IronsInvestmentAttributePolicy.supportsVersion("1.20.1-3.16.4"));
         assertFalse(IronsInvestmentAttributePolicy.supportsVersion("1.21.1-3.17.0"));
         assertFalse(IronsInvestmentAttributePolicy.supportsVersion(null));
         assertFalse(IronsInvestmentAttributePolicy.supportsVersion(""));
         assertFalse(IronsInvestmentAttributePolicy.operational(false, "1.21.1-3.16.3"));
+        assertFalse(IronsInvestmentAttributePolicy.operational(false, "1.21.1-3.16.4"));
+        assertTrue(IronsInvestmentAttributePolicy.operational(true, "1.21.1-3.16.4"));
         assertFalse(IronsInvestmentAttributePolicy.operational(true, "unknown"));
     }
 

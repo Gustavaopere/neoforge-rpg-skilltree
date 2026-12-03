@@ -379,10 +379,9 @@ public final class RpgSkillTreeMod {
                     LOGGER,
                     Category.COMPAT,
                     "irons_sustain_contract_unsupported",
-                    "Iron's sustain adapter disabled: expected release {}, source {}, exact runtime {}, found {}",
-                    IronsSustainVersionContract.SUPPORTED_RELEASE,
+                    "Iron's sustain adapter disabled: expected one of releases {}, source {}, found {}",
+                    IronsSustainVersionContract.SUPPORTED_RELEASES,
                     IronsSustainVersionContract.DAMAGE_SOURCE_CLASS,
-                    IronsSustainVersionContract.SUPPORTED_VERSION,
                     ironsSpellbooksVersion
                 );
             }

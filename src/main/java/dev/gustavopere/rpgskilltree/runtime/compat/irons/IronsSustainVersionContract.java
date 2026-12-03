@@ -1,11 +1,20 @@
 package dev.gustavopere.rpgskilltree.runtime.compat.irons;
 
 import java.lang.reflect.Method;
+import java.util.List;
 
-/** Exact audited provider contract for A0083 direct-magic sustain on Iron's 1.21.1-3.16.3. */
+/**
+ * Exact audited provider contract for A0083 direct-magic sustain on Iron's 1.21.1-3.16.3 and
+ * 1.21.1-3.16.4. SpellDamageSource (damage/ package) is byte-for-byte identical in the public
+ * source of both releases (3.16.3 bump 532c98dfa5b219f3927aca9b23d9042c00e767bb, 3.16.4
+ * 3d6165c75f374e2924016201699f4aa1f573baea); the reflective seam is additionally proven against the
+ * real provider JAR of each release by .github/workflows/irons-provider-contract.yml.
+ */
 public final class IronsSustainVersionContract {
-    public static final String SUPPORTED_RELEASE = "1.21.1-3.16.3";
+    /** Newest audited release; the one declared installed in the pack modlist. */
+    public static final String SUPPORTED_RELEASE = "1.21.1-3.16.4";
     public static final String SUPPORTED_VERSION = SUPPORTED_RELEASE;
+    public static final List<String> SUPPORTED_RELEASES = List.of("1.21.1-3.16.3", SUPPORTED_RELEASE);
     public static final String DAMAGE_SOURCE_CLASS = "io.redspace.ironsspellbooks.damage.SpellDamageSource";
 
     private static final RuntimeContract CONTRACT = inspectRuntimeContract();
@@ -13,9 +22,9 @@ public final class IronsSustainVersionContract {
 
     private IronsSustainVersionContract() {}
 
-    /** Exact-match only: provider version drift disables A0083 rather than widening the contract. */
+    /** Exact allow-list only: provider version drift disables A0083 rather than widening the contract. */
     public static boolean supportsVersion(String version) {
-        return SUPPORTED_RELEASE.equals(version);
+        return version != null && SUPPORTED_RELEASES.contains(version);
     }
 
     /**
