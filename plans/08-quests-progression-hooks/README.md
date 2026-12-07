@@ -1,6 +1,6 @@
 # 08 — Quest, Narrative & Progression Hooks
 
-Permitir quests, NPCs e progressão narrativa consultarem/concederem progresso por APIs estáveis sem transformar FTB Quests, Easy NPC, MineColonies, KubeJS ou qualquer outro mod externo em dependência rígida do RPG Core.
+Permitir quests, NPCs e progressão narrativa consultarem/concederem progresso por APIs estáveis sem transformar FTB Quests, Easy NPC, MineColonies ou qualquer outro mod externo em dependência rígida do RPG Core.
 
 O Stage 08 agora possui duas camadas:
 
@@ -14,7 +14,7 @@ Ver [`DEPENDENCIAS-NARRATIVA.md`](DEPENDENCIAS-NARRATIVA.md).
 - Easy NPC Bundle — NPCs/diálogos/interação;
 - FTB Quests — diário/UI;
 - MineColonies — sociedade física/colônia;
-- KubeJS — authoring/protótipos/glue.
+- Autoria nativa — Java e definições de dados validadas; sem runtime de scripting externo.
 
 Eles são requeridos para o perfil completo da campanha quando a feature correspondente for usada, porém o jar base continua tratando integrações por adapters opcionais.
 
@@ -43,7 +43,7 @@ Eles são requeridos para o perfil completo da campanha quando a feature corresp
 16. `16-easy-npc-adapter.md` — NPC/diálogo;
 17. `17-ftb-quests-journal-adapter.md` — journal/UI;
 18. `18-minecolonies-society-adapter.md` — colônia/cidadãos;
-19. `19-kubejs-authoring-adapter.md` — scripting/authoring;
+19. `19-kubejs-authoring-adapter.md` — fronteira de autoria nativa (substitui proposta legada de scripting);
 20. `20-provider-integration-matrix.md` — integração narrativa do modpack;
 21. `21-campaign-eras-epilogues.md` — Crônicas da Concordância Quebrada, eras e finais;
 22. `22-data-schemas-localization-content-pack.md` — conteúdo data-driven/PT-BR;
@@ -57,7 +57,7 @@ Eles são requeridos para o perfil completo da campanha quando a feature corresp
 - FTB Quests é diário/UI, não authority.
 - Easy NPC é personagem/diálogo, não storage de história.
 - MineColonies continua authority da colônia física; Narrative Core não duplica sua simulação.
-- KubeJS é authoring/protótipo; não banco de dados canônico.
+- Autoria nativa usa APIs públicas e definições de dados; não cria um segundo ledger nem runtime de scripting.
 - Uma causa, uma mutation/ledger entry canônica.
 - NPC/boss encontrado ou morto antecipadamente não deve quebrar a campanha.
 - `SIM`, `NÃO`, `ANTES` e `DEPOIS` são rotas de primeira classe.

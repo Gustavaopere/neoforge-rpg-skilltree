@@ -29,14 +29,15 @@ Supporting exact artifacts currently used by those gates:
 
 - Ponder 1.0.82+mc1.21.1 for Create 6.0.10.
 - Petrolpark's Library 1.5.0, immutable Modrinth version `3A7Utwm4`, and JEI 19.39.0.371 for Destroy 0.4.1.
-- Rhino 2101.2.8-build.91, KubeJS NeoForge 2101.7.2-build.374 and Better Advanced Tooltips 2101.1.0-build.5 for the optional RNS projection fixture.
 - MineColonies acceptance dependencies: Structurize 1.0.832-1.21.1-snapshot, MultiPiston 1.2.51-1.21.1-snapshot, BlockUI 1.0.199-1.21.1-snapshot and Domum Ornamentum 1.0.223-1.21.1-snapshot.
 
 Version gates are intentionally exact. A newer upstream release is not automatically considered compatible; it requires its own provider audit and acceptance evidence.
 
-### Optional KubeJS companion contract
+### Native RNS projection contract (migration candidate)
 
-The current 573-entry target modpack does not require KubeJS as a top-level dependency for Volcanoes. Create RNS remains free to own and generate its native deposits when KubeJS is absent. The Volcanoes → RNS custom projection bridge activates only when the exact supported optional companion stack is present: Create RNS 1.3.1-1.21.1-6 + KubeJS 2101.7.2-build.374 + Rhino 2101.2.8-build.91 + Better Advanced Tooltips 2101.1.0-build.5. Absence or version mismatch fails closed and does not transfer native RNS worldgen authority to Volcanoes.
+The optional Volcanoes → Create RNS 1.3.1-1.21.1-6 projection is designed to use the live server structure registry and RNS DepositSpecLookup. Cu/Fe/Au must be registered and scannable in the Overworld; a missing or mismatched host fails closed. RNS and its active datapacks remain authoritative for native deposits, their frequency and optional metal families. Volcanoes contributes custom prospecting locations for its own geological bodies only; it does not generate RNS deposits or rewrite RNS worldgen.
+
+KubeJS, Rhino and Lychee are retired as integration dependencies. The old startup script is intentionally non-executable and must not be deployed. Better Advanced Tooltips is no longer downloaded solely for that retired companion fixture. Upstream native defaults can differ from the old explicit script selection (e.g. optional metals and lapis); do not silently re-enable them. Existing world data is not rewritten. Exact-host and combined-stack GameTests plus save/reload evidence on the candidate SHA remain mandatory before declaring compatibility certified.
 
 ## World-generation matrix
 
@@ -79,7 +80,7 @@ No regex, fake mod, stub or silently different Destroy/Petrolpark version satisf
 - Create Aeronautics 1.3.2;
 - Destroy 0.4.1 + Petrolpark 1.5.0 (`3A7Utwm4`) + JEI 19.39.0.371;
 - Cold Sweat 2.4.2;
-- Create RNS 1.3.1-1.21.1-6 + KubeJS NeoForge 2101.7.2-build.374 + Rhino 2101.2.8-build.91 + Better Advanced Tooltips 2101.1.0-build.5;
+- Create RNS 1.3.1-1.21.1-6 without the three retired scripting mods;
 - MineColonies 1.1.1375-1.21.1-snapshot and its pinned support dependencies.
 
 RNS native deposit worldgen remains enabled in this combined gate. The workflow does not reuse the isolated RNS test's datapack-suppression fixture.
@@ -115,7 +116,7 @@ The release gate must retain dedicated-server GameTests for:
 - real Destroy 0.4.1 host activation;
 - optional-adapter absence without core startup failure;
 - exact Create and Sable host activation when those verified hosts are present;
-- exact optional RNS projection activation only with its supported KubeJS/Rhino/BAT companion stack.
+- exact optional RNS native projection activation with KubeJS, Rhino and Lychee absent, preserving the host's ownership and collision rules.
 
 ## Release evidence policy
 

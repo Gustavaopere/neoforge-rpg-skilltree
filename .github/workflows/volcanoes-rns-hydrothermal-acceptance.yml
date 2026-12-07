@@ -36,14 +36,13 @@ jobs:
         with:
           gradle-version: '8.14'
 
-      - name: Install exact RNS ownership runtime
+      - name: Install exact RNS native runtime (no script mods)
         shell: bash
         run: |
           set -euo pipefail
           RUN="$PWD/runs/gameTestServer"
           MODS="$RUN/mods"
-          KUBEJS="$RUN/kubejs/startup_scripts"
-          mkdir -p "$MODS" "$KUBEJS"
+          mkdir -p "$MODS"
           rm -rf "$RUN/world"
           rm -f "$MODS"/*.jar
           printf 'eula=true\n' > "$RUN/eula.txt"
@@ -59,28 +58,14 @@ jobs:
             'https://maven.createmod.net/net/createmod/ponder/ponder-neoforge/1.0.82+mc1.21.1/ponder-neoforge-1.0.82+mc1.21.1.jar' \
             --output "$MODS/ponder-neoforge-1.0.82+mc1.21.1.jar"
           curl --fail --location --retry 3 --proto '=https' --proto-redir '=https' \
-            'https://maven.latvian.dev/releases/dev/latvian/mods/rhino/2101.2.8-build.91/rhino-2101.2.8-build.91.jar' \
-            --output "$MODS/rhino-2101.2.8-build.91.jar"
-          curl --fail --location --retry 3 --proto '=https' --proto-redir '=https' \
-            'https://maven.latvian.dev/releases/dev/latvian/mods/kubejs-neoforge/2101.7.2-build.374/kubejs-neoforge-2101.7.2-build.374.jar' \
-            --output "$MODS/kubejs-neoforge-2101.7.2-build.374.jar"
-          curl --fail --location --retry 3 --proto '=https' --proto-redir '=https' \
-            'https://www.cursemaven.com/curse/maven/better-advanced-tooltips-1637623/8576077/better-advanced-tooltips-1637623-8576077.jar' \
-            --output "$MODS/better-advanced-tooltips-2101.1.0-build.5.jar"
-          curl --fail --location --retry 3 --proto '=https' --proto-redir '=https' \
             'https://www.cursemaven.com/curse/maven/create-rns-1370563/8729955/create-rns-1370563-8729955.jar' \
             --output "$MODS/create_rns-1.3.1-1.21.1-6.jar"
-
-          cp integration-templates/kubejs/startup_scripts/volcanoes_rns_worldgen.js \
-            "$KUBEJS/volcanoes_rns_worldgen.js"
 
           for jar in "$MODS"/*.jar; do
             jar tf "$jar" >/dev/null
           done
           unzip -p "$MODS/create_rns-1.3.1-1.21.1-6.jar" META-INF/neoforge.mods.toml \
             | grep -E 'version[[:space:]]*=[[:space:]]*"1\.3\.1-1\.21\.1-6"'
-          unzip -p "$MODS/kubejs-neoforge-2101.7.2-build.374.jar" META-INF/neoforge.mods.toml \
-            | grep -E 'version[[:space:]]*=[[:space:]]*"2101\.7\.2-build\.374"'
 
       - name: Run exact-host RNS hydrothermal GameTests
         run: gradle --no-daemon runGameTestServer

@@ -9,6 +9,7 @@ import dev.gustavopere.volcanoes.compat.rns.RnsCompat;
 import dev.gustavopere.volcanoes.compat.sable.SablePressureCompat;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
@@ -36,7 +37,10 @@ public final class FullPackCompatibilityGameTests {
         assertExact(helper, "jei", "19.39.0.371");
         assertExact(helper, ColdSweatCompat.MOD_ID, ColdSweatCompat.VERIFIED_ARTIFACT_VERSION);
         assertExact(helper, RnsCompat.MOD_ID, RnsCompat.SUPPORTED_VERSION);
-        assertExact(helper, RnsCompat.KUBEJS_MOD_ID, RnsCompat.SUPPORTED_KUBEJS_VERSION);
+        for (String removedMod : new String[]{"kubejs", "rhino", "lychee"}) {
+            helper.assertTrue(!ModList.get().isLoaded(removedMod),
+                    "full-pack acceptance must run without " + removedMod);
+        }
         assertExact(helper, MineColoniesCompat.MOD_ID, MineColoniesCompat.VERIFIED_ARTIFACT_VERSION);
         helper.succeed();
     }
