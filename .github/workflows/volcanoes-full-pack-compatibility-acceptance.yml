@@ -54,6 +54,12 @@ jobs:
             "$PWD/build/full-pack-acceptance/mods" \
             "$PWD/build/full-pack-acceptance/metadata"
 
+      - name: Audit full-pack fixture dependency closure
+        run: |
+          set -euo pipefail
+          python3 scripts/audit_script_mod_dependencies.py "$PWD/build/full-pack-acceptance/mods" --source-root "$PWD" \
+            | tee "$PWD/build/full-pack-acceptance/dependency-audit.json"
+
       - name: Prepare full-pack GameTest runtime
         shell: bash
         run: |

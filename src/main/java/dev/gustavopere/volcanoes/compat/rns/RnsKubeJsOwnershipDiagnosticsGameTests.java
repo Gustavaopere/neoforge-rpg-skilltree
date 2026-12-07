@@ -17,6 +17,8 @@ public final class RnsKubeJsOwnershipDiagnosticsGameTests {
     @GameTest(template = "eruption_runtime_empty", timeoutTicks = 80)
     public static void exactHostExposesNativeProjectionWithoutScriptMods(GameTestHelper helper) {
         if (!ModList.get().isLoaded(RnsCompat.MOD_ID)) {
+            helper.assertTrue(!Boolean.parseBoolean(System.getenv("VOLCANOES_RNS_ACCEPTANCE")),
+                    "exact-host acceptance must actually load RNS");
             helper.succeed();
             return;
         }
