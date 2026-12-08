@@ -1,4 +1,28 @@
-# Create: Fantasizing Again
+# Create: Fantasizing Again — 1.2.1-hotfix
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create: Fantasizing Again
+- **Arquivo JAR instalado (declarado):** `create_fantasizing-1.21.1-1.2.1-hotfix.jar`
+- **Versão instalada declarada:** `1.2.1-hotfix` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #143.
+- **Categoria CurseForge / pasta:** Addons + Create + Utility & QoL (estrutura existente preservada).
+- **Atualização/Status:** 1.2.0-b3 → 1.2.1-hotfix.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-fantasizing-again/files/9959939).
+- **Procedência:** declaração do usuário e evidência publicada; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+[1.2.1, 01/11/2026](https://www.curseforge.com/minecraft/mc-mods/create-fantasizing-again/files/9394143): revisão anterior já cobre animações JEI dos túneis de Refined Radiance/Shadow Steel, Ponder de Alternative Chromatic Compound e Fluid Barrel, advancements, receitas alteradas sem lista exata, consumo correto de blocos com estados especiais (double slab, candles) pelo Block Placer, Sturdy Girder como base de trilho e remoção da integração Encased. 1.2.1-hotfix, 02/12: corrige disparo indevido de advancement de Sturdy Track e conflito com Create: More Girder. Ambos Release NeoForge 1.21.1. Create #116 6.0.10 histórico; testar consumo, proteção de claims, inventário/fluidos, recipes e trilhos, sem supor compatibilidade de toda a stack.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — Create: Fantasizing Again
 
 > **Autoridade física atual — 23/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#143**: JAR `create_fantasizing-1.21.1-1.2.0-b3.jar`, mod id `create_fantasizing`, runtime `1.2.0-b3`, SHA-1 `aac8f1460d2b5d21019c8b944b26dc0c184952c0`.
 

@@ -1,4 +1,28 @@
-# Waystones
+# Waystones — 21.1.48
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Waystones
+- **Arquivo JAR instalado (declarado):** `waystones-neoforge-1.21.1-21.1.48.jar`
+- **Versão instalada declarada:** `21.1.48` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #564.
+- **Categoria CurseForge / pasta:** Adventure and RPG + Magic + Player Transport + Server Utility (estrutura existente preservada).
+- **Atualização/Status:** 21.1.45 → 21.1.48.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/waystones/files/all?page=1&pageSize=20&version=1.21.1).
+- **Procedência:** declaração do usuário e evidência publicada; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+[21.1.46, 25/09](https://www.curseforge.com/minecraft/mc-mods/waystones/files/8969751): comandos administrativos `/waystones cooldown <targets> add <identifier> <seconds>` e `set`; corrige bound scrolls invalidados para jogador sem ativação, mensagem de requisito de warp e custo XP indevido. [21.1.47, 15/11](https://www.curseforge.com/minecraft/mc-mods/waystones/files/9626089): protocolo de rede novo (atualizar cliente/servidor), corrige reset de ownership ao desativar, modelos individuais e definições `waystone_runes` para cores em resource packs, máximo de 64 grupos custom, remove opção `fixVanillaTeleportBug` que interferia no movimento, mantém workaround no teleporte iniciado pelo mod. 21.1.48, 04/12, [nota oficial NeoForge](https://modrinth.com/mod/waystones/version/21.1.48%2Bneoforge-1.21.1): corrige carregamento de chunks supostamente assíncrono no teleporte e remove recipe de deepslate shard sem uso. CF catálogo confirma nome e canal, ficha individual .48 não recuperada. Balm #36 aguardando lote, mínimo novo não demonstrado; testar network, custos, scrolls, ownership, grupos, JourneyMap e Waystones:Sable.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — Waystones
 
 > **Autoridade física atual — 27/09/2026.** Ordem física **#564**: JAR `waystones-neoforge-1.21.1-21.1.45.jar`, mod id `waystones`, runtime `21.1.45`, SHA-1 `6ec1a176a102212db4f6391886db52ed103c830f`.
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1

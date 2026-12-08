@@ -1,4 +1,28 @@
-# KilaGraph — 21.1.0.17
+# KilaGraph — 21.1.0.18
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** KilaGraph
+- **Arquivo JAR instalado (declarado):** Não verificado (catálogo CF .18)
+- **Versão instalada declarada:** `21.1.0.18` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #357.
+- **Categoria CurseForge / pasta:** API and Library + Utility & QoL (estrutura existente preservada).
+- **Atualização/Status:** 21.1.0.17 → 21.1.0.18; sincronização parcial, filename pendente.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kilagraph/files/all).
+- **Procedência:** declaração do usuário e evidência publicada; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+06/12/2026: catálogo oficial confirma .18 Beta NeoForge 1.21.1, posterior à .17 de 26/11. Ficha individual e nome exato do arquivo não recuperados; não inventar basename. [Source versionado .18](https://github.com/Low-Drag-MC/KilaGraph/blob/2a4f37496a0bbb0eba39b14d3fd199062a5f80bf/CHANGELOG.md) confirma hooks para ocultar linhas de configurações fixadas pelo host, posição clip default configurável, declaração de Sampler1/Sampler2 e direções de luz no Mix Light, limpeza de slot exec quando saída null. [gradle.properties](https://github.com/Low-Drag-MC/KilaGraph/blob/2a4f37496a0bbb0eba39b14d3fd199062a5f80bf/gradle.properties) declara NeoForge >=21.1.217 e LDLib2 >=2.2.33 (build 2.2.41); LDLib #370 2.2.49 e [Photon #442 2.2.12](https://www.curseforge.com/minecraft/mc-mods/photon/files/10077595) anuncia KilaGraph .18. Entrada top-level #357 existente preservada, distinta de JarJar; alinhamento numérico não prova resolução de classes. Testar graph execution, slots null, shader compile, render e integração Photon. Filename pendente.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — KilaGraph — 21.1.0.17
 
 ## Propriedades vigentes — 27/11/2026
 

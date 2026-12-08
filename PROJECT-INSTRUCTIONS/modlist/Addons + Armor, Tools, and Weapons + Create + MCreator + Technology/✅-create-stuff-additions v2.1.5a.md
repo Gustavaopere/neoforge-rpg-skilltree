@@ -1,4 +1,28 @@
-# Create Stuff 'N Additions
+# Create Stuff 'N Additions — 2.1.5a
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create Stuff 'N Additions
+- **Arquivo JAR instalado (declarado):** `create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar`
+- **Versão instalada declarada:** `2.1.5a` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #125.
+- **Categoria CurseForge / pasta:** Addons + Armor, Tools, and Weapons + Create + MCreator + Technology (estrutura existente preservada).
+- **Atualização/Status:** 2.1.4b → 2.1.5a.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions/files/9968955).
+- **Procedência:** declaração do usuário e evidência publicada; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+02/12/2026: única publicação posterior para NeoForge 1.21.1 no catálogo atual. Autor anuncia retirada de cerca de 95% do código MCreator e abertura do source, correção nativa de compatibilidade Create Aeronautics (Grapplin Whisk e altura de jetpacks), recarga de equipamentos pelo inventário, Curios Jetpack equipável no slot Back com Curios e livros encantados Impact/Digging na aba criativa. Outras correções não individualizadas. A variante 2.1.5b é Fabric 1.20.1, não alvo. A divergência metadata antiga 2.1.4. permanece histórica; nova metadata não medida. Risco de redundância com bridges #158/#497 e Create: Jetpack Curios, não remover automaticamente; testar Curios, Sable/Aeronautics, recarga/capacity, movimento e saves. Create requerido; mínimo exato não extraído.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — Create Stuff 'N Additions
 
 > **Autoridade física atual — 22/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#125**: JAR `create-stuff-additions1.21.1_v2.1.4b.jar`, mod id `create_sa`, runtime `2.1.4.`, SHA-1 `246915560f74b92e0186c22da26be8995380c443`. Filename físico `2.1.4b`; metadata/runtime top-level atual permanece **`2.1.4.`**, divergência preservada sem normalização artificial.
 

@@ -1,3 +1,12 @@
+## Sincronização documental — 07/12/2026 (itens 28–31)
+
+- #357 KilaGraph: 21.1.0.17 → [21.1.0.18](https://www.curseforge.com/minecraft/mc-mods/kilagraph/files/all). [Dossier](API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-kilagraph%20v21.1.0.18.md). Filename pendente.
+- #143 Create: Fantasizing Again: 1.2.0-b3 → [1.2.1-hotfix](https://www.curseforge.com/minecraft/mc-mods/create-fantasizing-again/files/9959939). [Dossier](Addons%20%2B%20Create%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-fantasizing-again%20v1.2.1-hotfix.md).
+- #125 Create Stuff 'N Additions: 2.1.4b → [2.1.5a](https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions/files/9968955). [Dossier](Addons%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Create%20%2B%20MCreator%20%2B%20Technology/%E2%9C%85-create-stuff-additions%20v2.1.5a.md).
+- #564 Waystones: 21.1.45 → [21.1.48](https://www.curseforge.com/minecraft/mc-mods/waystones/files/all?page=1&pageSize=20&version=1.21.1). [Dossier](Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Player%20Transport%20%2B%20Server%20Utility/%E2%9C%85-waystones%20v21.1.48.md).
+
+Instalação declarada; sem QA. Referências localizadas no índice atualizadas; busca global não certificada.
+
 ## Sincronização documental — 07/12/2026 (itens 23–27)
 
 - #407 Moonlight Lib: 1.21.1-3.9.0 → [1.21.1-3.9.3](https://www.curseforge.com/minecraft/mc-mods/selene/files/10089577). [Dossier](API%20and%20Library/%E2%9C%85-moonlight-lib%20v1.21.1-3.9.3.md).
@@ -210,7 +219,7 @@ Oito versões declaradas sincronizadas; posições históricas e categorias pres
 - #463 Pufferfish's Attributes [Fabric & Forge & NeoForge]: `0.8.3` → [`0.8.4`](https://modrinth.com/mod/attributes/version/lUoRvJpE) (nome de arquivo corroborado por evidência cruzada). [Dossier](Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-pufferfishs-attributes%20v0.8.4.md).
 - #252 Enhanced AI: `4.3.3.0` → [`4.3.4.0`](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai/files/9842952). [Dossier](Mobs/%E2%9C%85-enhanced-ai%20v4.3.6.0.md).
 - #426 Oh The Biomes We've Gone: `2.6.0` → [`2.6.4`](https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone/files/9839882). [Dossier](Biomes%20%2B%20Farming%20%2B%20Mobs%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-oh-the-biomes-weve-gone%20v2.6.4.md).
-- #357 KilaGraph: `21.1.0.14` → [`21.1.0.17`](https://www.curseforge.com/minecraft/mc-mods/kilagraph/files/all) (nome de arquivo corroborado por evidência cruzada). [Dossier](API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-kilagraph%20v21.1.0.17.md).
+- #357 KilaGraph: `21.1.0.14` → [`21.1.0.17`](https://www.curseforge.com/minecraft/mc-mods/kilagraph/files/all) (nome de arquivo corroborado por evidência cruzada). [Dossier](API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-kilagraph%20v21.1.0.18.md).
 - #328 Immersive Furniture: `0.3.3+1.21.1` → [`0.5.0`](https://www.curseforge.com/minecraft/mc-mods/immersive-furniture/files/9777712). [Dossier](Cosmetic%20%2B%20Storage/%E2%9C%85-immersive-furniture%20v0.5.0.md).
 - #202 Create: Schematic Checker: `2.27.45-6.0` → [`3.30.63-6.0`](https://www.curseforge.com/minecraft/mc-mods/create-schematicchecker/files/9765447). [Dossier](Addons%20%2B%20Bug%20Fixes%20%2B%20Create/%E2%9C%85-create-schematic-checker%20v3.30.63-6.0.md).
 - #179 Create: Cyber Goggles: mantido 8.8.3; a branch oficial ainda declara 8.8.6, mas a fonte não comprova distribuição; fontes secundárias indicam 8.8.4/.5 e não foi recuperada ficha oficial nova. Não rebaixar, nem atribuir nova versão sem publicação confirmada.
@@ -1074,7 +1083,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 122 | Create: Gunsmithing | `create-gunsmithing-1.21.1-1.4.9.jar` | `1.4.9` | `Addons + Create` | 23/09/2026 - 00:34 |
 | 123 | Create: Integrated Farming | `create-integrated-farming-1.4.4.jar` | `1.4.4` | `Addons + Automation + Create + Farming + Technology` | 22/11/2026 - 07:43 |
 | 124 | Create: New Age | `create-new-age-1.2.0+neoforge-mc1.21.1.jar` | `1.2.0+mc1.21.1` | `Addons + Create + Technology` | 23/09/2026 - 08:03 |
-| 125 | Create Stuff 'N Additions | `create-stuff-additions1.21.1_v2.1.4b.jar` | `2.1.4b (distribuição); metadata interna 2.1.4.` | `Addons + Armor, Tools, and Weapons + Create + MCreator + Technology` | 23/09/2026 - 08:03 |
+| 125 | Create Stuff 'N Additions | `create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar` | `2.1.5a` Release (instalação declarada; metadata não relida) | `Addons + Armor, Tools, and Weapons + Create + MCreator + Technology` | 07/12/2026 - 22:54 |
 | 126 | Create Utilities J | `Create-Utilities-J-1.21.1-0.3.4+1.21.1.jar` | `0.3.4+1.21.1` | `Automation + Create` | 23/09/2026 - 08:03 |
 | 127 | Create Aero Radars | `create_aero_radar-0.1.1-1.21.1.jar` | `0.1.1-1.21.1` | `Create + Technology` | 23/09/2026 - 08:03 |
 | 128 | Create Aeronautics: Automated Logistics | `create_aeronautics_automated_logistics-0.6.2.jar` | `0.6.2` | `Addons + Automation + Create` | 25/10/2026 - 00:41 |
@@ -1091,7 +1100,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 140 | Create: Curios Backtank | `create_curios_backtank-neoforge-1.21.1-1.0.1.jar` | `1.0.1` | `Addons + Armor, Tools, and Weapons + Automation + Create` | 23/10/2026 - 02:18 |
 | 141 | Create: Deep Dark | `create_deep_dark-3.0.2-neoforge-1.21.1.jar` | `3.0.2` | `Adventure and RPG + Armor, Tools, and Weapons + Biomes + Create + Ores and Resources` | 23/09/2026 - 08:35 |
 | 142 | Create: Factory | `create_factory-0.7b-1.21.1.jar` | `0.7b-1.21.1` | `Automation + Create + Food` | 23/09/2026 - 10:19 |
-| 143 | Create: Fantasizing Again | `create_fantasizing-1.21.1-1.2.0-b3.jar` | `1.2.0-b3` | `Addons + Create + Utility & QoL` | 18/11/2026 - 11:37 |
+| 143 | Create: Fantasizing Again | `create_fantasizing-1.21.1-1.2.1-hotfix.jar` | `1.2.1-hotfix` Release (instalação declarada; metadata não relida) | `Addons + Create + Utility & QoL` | 07/12/2026 - 22:54 |
 | 144 | Create : New Furnitures | `create_new_furnitures-2.0.2.jar` | `2.0.2` baseline documental; atualização declarada, candidato `2.0.5` aguardando confirmação CF | `Addons + Cosmetic + Create + Structures + Utility & QoL` | 07/12/2026 - 22:29 |
 | 145 | Create Jetpack | `create_jetpack-forge-5.2.1.jar` | `5.2.1` | `Addons + Armor, Tools, and Weapons + Technology` | 23/09/2026 - 10:19 |
 | 146 | Create: Curios Jetpack & Backtank | `create_jetpack_curios-1.2.0-neoforge-1.21.1.jar` | `1.2.0` | `Armor, Tools, and Weapons + Create + Player Transport + Technology + Utility & QoL` | 23/09/2026 - 10:19 |
@@ -1302,7 +1311,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 354 | Just Enough Breeding (JEBr) | `justenoughbreeding-neoforge-1.21.1-3.2.1.jar` | `3.2.1` | `Addons + Map and Information + Mobs + Utility & QoL` | 25/09/2026 - 02:10 |
 | 355 | Just Enough Professions (JEP) | `JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar` | `4.0.5` | `Addons + Map and Information + Utility & QoL` | 25/09/2026 - 02:10 |
 | 356 | Just Enough Resources (JER) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar` | `1.6.0.17` | `Addons + Biomes + Map and Information + Mobs + Ores and Resources` | 21/11/2026 - 12:52 |
-| 357 | KilaGraph | `kilagraph-neoforge-1.21.1-21.1.0.17.jar` (basename corroborado; ficha individual CF não recuperada) | `21.1.0.17` Release (instalação declarada; metadata não relida) | `API and Library + Utility & QoL` | 27/11/2026 - 15:28 |
+| 357 | KilaGraph | Não verificado (catálogo CF .18) | `21.1.0.18` Beta (instalação declarada; metadata não relida; filename pendente) | `API and Library + Utility & QoL` | 07/12/2026 - 22:54 |
 | 358 | Kiwi 🥝 (Neo/Forge) | `Kiwi-1.21.1-NeoForge-15.8.9.jar` | `15.8.9` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 21:39 |
 | 359 | Knight Lib | `knightlib-neoforge-1.21.1-2.0.5.jar` | `2.0.5` | `API and Library` | 22/11/2026 - 19:29 |
 | 360 | Konkrete | `konkrete_neoforge_1.9.9_MC_1.21.jar` | `1.9.9` | `API and Library` | 25/09/2026 - 02:11 |
@@ -1496,7 +1505,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 561 | Village Spawn Point | `villagespawnpoint-1.21.1-4.6.jar` | `4.6` | `Adventure and RPG + World Gen` | 21/11/2026 - 00:47 |
 | 562 | Vintage Improvenents - SSW Edition | `vintageimprovements-1.21.1-0.0.0.7.jar` | `1.21.1-0.0.0.7` | `Addons + Create` | 28/09/2026 - 02:10 |
 | 563 | VS / Sable Hose Connectors | `VS-Sable-HoseConnectors-0.1.8-1.21.1.jar` | `0.1.8` | `Addons + Create + Industrial Craft + Storage + Technology` | 28/09/2026 - 02:10 |
-| 564 | Waystones | `waystones-neoforge-1.21.1-21.1.45.jar` | `21.1.45` | `Adventure and RPG + Magic + Player Transport + Server Utility` | 18/11/2026 - 08:32 |
+| 564 | Waystones | `waystones-neoforge-1.21.1-21.1.48.jar` | `21.1.48` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Magic + Player Transport + Server Utility` | 07/12/2026 - 22:54 |
 | 565 | Waystones: Sable (Create Aeronautics Addon) | `waystonessable-1.0.7.jar` | `1.0.7` | `Addons + Create` | 17/11/2026 - 20:05 |
 | 566 | Wayward Attributes | `wayward_attributes-1.21.1-1.1.1.jar` | `1.1.1` | `API and Library + Cosmetic` | 28/09/2026 - 02:10 |
 | 567 | YDM's Weapon Master | `weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar` | `4.2.7` | `Cosmetic` | 28/09/2026 - 02:10 |
