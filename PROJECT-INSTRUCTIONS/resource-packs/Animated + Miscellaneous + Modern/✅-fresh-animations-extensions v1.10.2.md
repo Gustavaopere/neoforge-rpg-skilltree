@@ -1,4 +1,28 @@
-# Fresh Animations: Extensions
+# Fresh Animations: Extensions — 1.10.2
+
+## Propriedades vigentes — 08/12/2026
+
+- **Tipo:** Resource Pack / Addon (All Extensions).
+- **Arquivo ZIP instalado (declarado):** `FA-All_Extensions-v1.10.2.zip`.
+- **Versão declarada:** 1.10.2, Release, Minecraft 1.21.1 explicitamente suportado.
+- **Posição histórica:** #38 no índice de resource packs.
+- **Categoria/pasta:** Animated + Miscellaneous + Modern (organização temática preexistente; 16x é resolução, não tema).
+- **Atualização/Status:** 1.8.1 → 1.10.2.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** cadeia de publicações aplicáveis 1.10, 1.10.1 e 1.10.2 documentada; 1.9.x excluída pelo catálogo filtrado 1.21.1; sem comparação binária ou QA.
+- **Dependências / Compatibilidade/Riscos:** Fresh Animations base, EMF/ETF; formato FA 1.11 utilizado por modelos novos. Versão de base registrada 1.10.4 é histórica e deve ser reconciliada com as extensões; não bloqueia sincronização. Testar load order, assets de villagers/creepers/spiders e quivers, overlays Excalibur/Refreshed, emissives, `pack.mcmeta` e reload. Não atribuir assets de versões futuras a Minecraft 1.21.1.
+- **Fonte:** [CurseForge 10050975](https://www.curseforge.com/minecraft/texture-packs/fresh-animations-extensions/files/10050975).
+- **Procedência:** declaração do usuário e distribuição oficial; hash e pack.mcmeta do ZIP novo não inspecionados.
+
+## Auditoria incremental
+
+1.10 e 1.10.1 (31/10/2026): [CF 9381532](https://www.curseforge.com/minecraft/texture-packs/fresh-animations-extensions/files/9381532), [CF 9389506](https://www.curseforge.com/minecraft/texture-packs/fresh-animations-extensions/files/9389506). Auditoria detalhada anterior preservada abaixo: modelos/texturas de filhotes e adaptação ao formato FA 1.11, correção de aranhas em Spiders Edit 2.3.1. 1.10.2 (05/12/2026, CF 10050975): Details 2.4.1 corrige animações da cabeça de zombie villagers em 1.21.1 e anteriores, corrige baby zombie villager e ajusta modelo; Quivers 2.3.1 corrige animações de cabeça na mesma faixa. Bundle mantém Objects 2.1.3, Emissive 1.7, Creeper Edit 2.2 e Spiders Edit 2.3.1. Mudanças exclusivamente visuais, sem implicação de gameplay.
+
+## Histórico documental preservado
+
+> Os dados e estados abaixo são de snapshots anteriores e não substituem a declaração vigente. Nenhum QA de runtime ou inspeção do novo ZIP realizado.
+
+## Registro anterior — Fresh Animations: Extensions
 
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1
 - **Estado no pack na exportação:** Instalado — Dossiê completo
