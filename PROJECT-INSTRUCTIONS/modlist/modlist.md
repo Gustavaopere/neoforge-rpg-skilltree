@@ -1,6 +1,9 @@
+## Remoções declaradas — 07/12/2026
+
+Por solicitação do usuário, removidos do inventário vigente e da árvore de dossiers: #028 Animal Husbandry, #363 KubeJS, #388 Lychee e #482 Rhino. Lacunas ordinais intencionais; demais posições históricas preservadas. A categoria CurseForge KubeJS de mods independentes não constitui dependência obrigatória nem autorização para excluir esses mods. Referências históricas/integrativas remanescentes não indicam instalação vigente; não se alteram código, templates, configs ou inventários históricos. Compatibilidades e scripts dependentes devem ser reconciliados separadamente; não há teste de runtime. Busca global de links ainda não certificada.
+
 ## Sincronização documental — 07/12/2026 (itens 16–19)
 
-- #388 Lychee (Neo/Forge): 6.7.0+neoforge → [6.7.4+neoforge](https://www.curseforge.com/minecraft/mc-mods/lychee/files/10023061). [Dossier](Utility%20%26%20QoL/%E2%9C%85-lychee-tweaker%20v6.7.4%2Bneoforge.md).
 - #239 Easy NPC: Core: 7.20.0 → [7.22.2](https://www.curseforge.com/minecraft/mc-mods/easy-npc-core/files/all?page=1&pageSize=20&version=1.21.1). [Dossier](Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc%20v7.22.2.md).
 - #298 Create Aeronautics: Gadgets & Gizmos: 2.0.0-Pre-Release-5 → [2.2.0-HOTFIX](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/all). [Dossier](Addons%20%2B%20Create/%E2%9C%85-create-aeronautics-gadgets-and-gizmos%20v2.2.0-HOTFIX.md). Filename/delta do hotfix pendentes; manter na fila.
 - #572 WorldWeaver: New Dawn: 21.0.34 → [21.0.35](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge/files/all). [Dossier](API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-worldweaver-new-dawn%20v21.0.35.md).
@@ -367,7 +370,6 @@ A solicitação do usuário constitui a declaração de atualização das versõ
 | 34 | 310 | GTBC's SpellLib/API | `3.0.0-1.21.1` | Dossier e índice sincronizados |
 | 35 | 231 | Dynamic Trees - VanillaBackport | `1.8.0` | Dossier e índice sincronizados |
 | 36 | 349 | Just Enough Items (JEI) | `19.76.1.478` | Dossier e índice sincronizados |
-| 37 | 028 | Animal Husbandry | `0.7.0` | Dossier e índice sincronizados |
 | 38 | 533 | Subtle Effects | `1.15.3` | Dossier e índice sincronizados |
 | 39 | 290 | FTB Quests (NeoForge) | `2101.1.39` | Dossier e índice sincronizados |
 
@@ -562,11 +564,10 @@ A solicitação do usuário constitui a declaração de atualização das versõ
 | 296 | Fzzy Config | `0.7.7+1.21+neoforge` | [0.7.7+fix1](https://www.curseforge.com/minecraft/mc-mods/fzzy-config/files/9326327) | **Documentação concluída:** source commit [624ea21](https://github.com/fzzyhmstrs/fconfig/commit/624ea21da3) faz bump da versão e corrige blur depth test. Instalação física e QA pendentes. |
 
 
-## Auditoria incremental — 20/11/2026 (KubeJS)
+## Auditoria incremental — 20/11/2026 (registro removido por desinstalação declarada)
 
 | Nº físico | Projeto | Instalado (snapshot) | Upstream auditado | Resultado |
 |---:|---|---|---|---|
-| 363 | KubeJS | `2101.7.2-build.377` | [2101.7.2-build.381 Release](https://www.curseforge.com/minecraft/mc-mods/kubejs/files/9396059) / [build.382 dev](https://kubejs.com/downloads/dev-builds) | **Documentação concluída** para releases após .377; fonte 2101 com quatro commits individualizados, dev .382 destacada, sem promoção física; QA de scripts/addons pendente. |
 
 ## Auditoria incremental — 20/11/2026 (Cyber Goggles e IceAndFire CE)
 
@@ -772,11 +773,10 @@ A solicitação do usuário constitui a declaração de atualização das versõ
 | 449 | Polytone | `1.21-4.4.0` | [5.3.8](https://www.curseforge.com/minecraft/mc-mods/polytone/files/9519538) | PENDENTE: publicações posteriores a 5.2.0 ainda exigem auditoria individual; não promover. |
 | 564 | Waystones | `21.1.45` | [21.1.47](https://www.curseforge.com/minecraft/mc-mods/waystones/files/all?page=1&version=1.21.1) | Fechado documental: .46/.47 auditadas; rede, ownership, runas, grupos e opção de teleport removida. Delta .47 corroborado por source multiloader versionado; QA pendente. |
 
-## Auditoria incremental — 18/11/2026 (MineColonies Compatibility, Animal Husbandry, Subtle Effects, Somake Spells, FTB Quests e Create: Radars)
+## Auditoria incremental — 18/11/2026 (MineColonies Compatibility, Subtle Effects, Somake Spells, FTB Quests e Create: Radars)
 
 | Nº físico | Projeto | Instalado (snapshot) | Upstream identificado | Resultado |
 |---:|---|---|---|---|
-| 028 | Animal Husbandry | `0.4.1` | [0.6.0](https://www.curseforge.com/minecraft/mc-mods/animal-husbandry/files/9285066) | Fechado documental: 0.4.2, 0.5.0 e 0.6.0; ownership, farmhands e ledger; correção de evidência sobre gestação. |
 | 154 | Create: Radars | `0.4.9.4-1.21.1` | [5.1.1](https://www.curseforge.com/minecraft/mc-mods/create-radars/files/9632878) | Fechado documental: seis releases; mudanças estruturais, remoção de Pitch Gearbox e migração de links requerem staging e backup. |
 | 290 | FTB Quests (NeoForge) | `2101.1.36` | [2101.1.39](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/9650792) | Fechado documental: .37/.38/.39, interaction task, observação, imagens, recompensas e compatibilidade. |
 | 396 | Compatibility addon for MineColonies | `3.57` | [3.61 Beta](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/9454723) | Fechado documental: .58 a .61; correção teach cutting recipe e Polymorph+; stack-alvo atualizado. |
@@ -962,7 +962,6 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 025 | AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar` | `6.3.8` | `Miscellaneous` | 23/10/2026 - 15:22 |
 | 026 | Amendments | `amendments-1.21-2.3.5-neoforge.jar` | `1.21-2.3.5` Release (instalação declarada; metadata não relida) | `Cosmetic + Utility & QoL` | 07/12/2026 - 21:51 |
 | 027 | Amplified Nether | `Amplified_Nether_26.2_v1.2.16.jar` | `1.2.16` | `Biomes + Dimensions + World Gen` | 19/09/2026 - 12:06 |
-| 028 | Animal Husbandry | `AnimalHusbandry-neoforge-0.7.0.jar` | `0.7.0` | `Farming + Genetics + Mobs` | 22/11/2026 - 09:03 |
 | 029 | Create: Apokinetics | `apokinetics-1.0.6.jar` | `1.0.6` | `Addons + Automation + Create + Magic + Technology` | 17/11/2026 - 18:34 |
 | 030 | Apotheosis | `Apotheosis-1.21.1-8.8.0.jar` | `8.8.0` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs` | 19/09/2026 - 12:06 |
 | 031 | Apotheotic Creation | `apotheoticcreation-2.0.0.jar` | `2.0.0` | `Automation + Create + Storage + Utility & QoL` | 19/09/2026 - 12:06 |
@@ -1291,7 +1290,6 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 359 | Knight Lib | `knightlib-neoforge-1.21.1-2.0.5.jar` | `2.0.5` | `API and Library` | 22/11/2026 - 19:29 |
 | 360 | Konkrete | `konkrete_neoforge_1.9.9_MC_1.21.jar` | `1.9.9` | `API and Library` | 25/09/2026 - 02:11 |
 | 361 | Kotlin for Forge | `kotlinforforge-5.12.0-all.jar` | `5.12.0` | `API and Library` | 22/11/2026 - 00:44 |
-| 363 | KubeJS | `kubejs-neoforge-2101.7.2-build.377.jar` | `2101.7.2-build.377` | `API and Library + KubeJS + Map and Information + Server Utility + World Gen` | 20/11/2026 - 18:16 |
 | 368 | L_Ender's Cataclysm | `L_Ender's Cataclysm 1.21.1-3.33.jar` | `3.33` | `Adventure and RPG + Armor, Tools, and Weapons + Mobs + Structures` | 25/09/2026 - 10:34 |
 | 369 | LambDynamicLights | `lambdynamiclights-4.8.11+1.21.1.jar` | `4.8.11+1.21.1` | `Adventure and RPG + Cosmetic` | 25/09/2026 - 10:34 |
 | 370 | LDLib | `ldlib2-neoforge-1.21.1-2.2.48-all.jar` | `2.2.48` Release (instalação declarada; metadata não relida) | `API and Library + Utility & QoL` | 01/12/2026 - 16:58 |
@@ -1311,7 +1309,6 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 384 | Loot Integrations: Randomized Loot Compatibility | `lootintegrations_vanilla-1.7.jar` | `1.7 (distribuição); metadata interna 1` | `Addons + Structures` | 25/09/2026 - 12:00 |
 | 385 | Yung Structures Addon for Loot Integrations | `lootintegrations_yungs-1.6.jar` | `1.6 (distribuição); metadata interna 1` | `Addons + Adventure and RPG + Structures` | 25/09/2026 - 12:00 |
 | 387 | Lootr (Forge & NeoForge) | `lootr-neoforge-1.21.1-1.11.38.125.jar` | `1.21.1-1.11.38.125` | `Server Utility + Structures` | 29/11/2026 - 09:08 |
-| 388 | Lychee (Neo/Forge) | `Lychee-1.21.1-NeoForge-6.7.4.jar` | `6.7.4+neoforge` Release (instalação declarada; metadata não relida) | `Utility & QoL` | 07/12/2026 - 21:51 |
 | 389 | Malum | `malum-1.21.1-1.8.2.jar` | `1.8.2` | `Armor, Tools, and Weapons + Cosmetic + Magic + Ores and Resources + World Gen` | 25/09/2026 - 12:00 |
 | 390 | Max Health Fix | `maxhealthfix-neoforge-1.21.1-21.1.4.jar` | `21.1.4` | `Adventure and RPG + Armor, Tools, and Weapons + Bug Fixes + Server Utility + Utility & QoL` | 25/09/2026 - 12:00 |
 | 391 | MineColonies: Jade crops addon | `mcjadecrops-1.1.1300.jar` | `1.1.1300` | `Addons + Farming + Utility & QoL` | 25/09/2026 - 12:00 |
@@ -1401,7 +1398,6 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 479 | Reliquified L_Ender 's Cataclysm | `reliquified_lenders_cataclysm-1.21.1-0.1.1.jar` | `0.1.1` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 27/09/2026 - 17:03 |
 | 480 | Resourceful Config | `resourcefulconfig-neoforge-1.21-3.0.11.jar` | `3.0.11` | `API and Library` | 27/09/2026 - 17:03 |
 | 481 | Resourceful Lib | `resourcefullib-neoforge-1.21-3.0.12.jar` | `3.0.12` | `API and Library` | 27/09/2026 - 17:03 |
-| 482 | Rhino | `rhino-2101.2.8-build.91.jar` | `2101.2.8-build.91` | `API and Library` | 29/11/2026 - 09:08 |
 | 483 | Ritchie's Projectile Library | `ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar` | `2.1.2` | `API and Library` | 27/09/2026 - 17:33 |
 | 484 | Create: Rubberworks | `rubberworks-neoforge-1.21.1-1.1.4.jar` | `1.1.4` | `Addons + Create` | 27/09/2026 - 17:33 |
 | 485 | Sable Dynamic Lights (Create: Dynamic Lights fork) | `sable-dynamic-lights-1.21.1-2.0.1.jar` | `2.0.1` | `Cosmetic + Create` | 27/09/2026 - 17:33 |
@@ -1876,7 +1872,6 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 20 | Alshanex's Familiars | [Abrir `.md`](./Addons%20%2B%20Magic%20%2B%20Mobs/%E2%9C%85-alshanexs-familiars%20v1.21.1_v5.1.md) | `1.21.1_v4.0.3` | 5.0 (Release NeoForge 1.21.1, 21/10) | **AUDITORIA DOCUMENTAL; BACKUP E FAMILIARSLIB EXIGIDOS** |
 | 21 | Create:Tracks+ | [Abrir `.md`](./Create/%E2%9C%85-create-tracks-plus%20v1.0.6b6.md) | `1.0.6b6` | Anunciado beta6; JAR publicado `tracks_plus-1.0.6b7.jar` (15/10) | **BLOQUEADO: ausência de changelog/diff b6→b7** |
 | 22 | Relics | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Ores%20and%20Resources/%E2%9C%85-relics%20v0.12.13.md) | `0.12.8` | 0.12.9 Beta (18/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; Beta não promovida** |
-| 23 | Lychee [Neo/Forge] | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-lychee-tweaker%20v6.7.4%2Bneoforge.md) | `6.7.0+neoforge` | 6.7.1 Beta (17/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; Beta não promovida** |
 | 24 | EMF Compat: Core | [Abrir `.md`](./API%20and%20Library%20%2B%20Cosmetic/%E2%9C%85-emf-compat-core%20v2.0.0.md) | `2.0.0` | 2.3.2 (NeoForge 1.21.1, 16/10) | **BLOQUEADO: delta individual 2.3.1 não isolado** |
 | 25 | Supplementaries | [Abrir `.md`](./Cosmetic%20%2B%20Miscellaneous%20%2B%20Redstone%20%2B%20Storage/%E2%9C%85-supplementaries%20v1.21.1-4.1.4.md) | `1.21.1-3.9.9` | 4.0.2 (16/10) | **AUDITORIA DOCUMENTAL CONCLUÍDA; QA físico pendente** |
 | 26 | AzureLib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-azurelib%20v3.2.10.md) | `3.1.11` | 3.2.8 (09/11) | **RESOLVIDO DOCUMENTALMENTE 17/11**: changelogs exatos 3.1.19–3.2.8 auditados; alpha segregada; instalado 3.1.11, runtime pendente |
@@ -1945,7 +1940,7 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 - **New Dawn:** BCLib 21.0.28, WorldWeaver 21.0.29, BetterNether 21.0.28, BetterEnd 21.0.38 e WunderLib 21.0.11 exigem backup e QA coordenado de registries/worldgen em mundos existentes e chunks novos.
 - **ParCool / Thirst:** ParCool 4.0.1.6 e ThirstWasFixed 2.2.1 exigem revalidação conjunta de stamina API/attributes, configs, Epic Fight/Curios e dedicated server.
 - **JEI / Polymorph+:** usar JEI 19.64.0.455 como candidato estável; 19.69.0.457 permanece Beta. Polymorph+ 1.4.1 deve ser testado junto por alterações explícitas de compatibilidade JEI 19.52+.
-- **Pré-releases:** MineColonies snapshot, Relics/Lychee/Ecliptic/ALI/owo/Reliquified Iron/Cyclops/ACI betas, AzureLib alpha, Gadgets & Gizmos 2.0 pre-release e Create Deep Seas alpha não são baseline de produção.
+- **Pré-releases:** MineColonies snapshot, Relics/Ecliptic/ALI/owo/Reliquified Iron/Cyclops/ACI betas, AzureLib alpha, Gadgets & Gizmos 2.0 pre-release e Create Deep Seas alpha não são baseline de produção.
 - **Bloqueios de identidade:** #50 Automated Logistics não foi editado porque o dossier não possui `✅-`; #57 Epic Fight Curios 3.0 não tem arquivo 1.21.1 exato comprovado pela fonte consultada; #65 Skin Layers registra físico 1.11.2, enquanto a última publicação NeoForge 1.21.1 explicitamente comprovada é 1.10.1. Nenhum desses casos autoriza inferência ou rename.
 
 
@@ -1993,7 +1988,6 @@ Ordem abaixo é a do pedido, não a posição física. Este lote documenta somen
 |---:|---|---|---|---|
 | 21 | Create:Tracks+ | 1.0.6b6 | Arquivo 9185485: exibe beta6 mas chama JAR 1.0.6b7 (Beta, 15/10) | **BLOQUEADO** — sem changelog ou diff do JAR |
 | 22 | Relics | 0.12.8 | 0.12.9 Beta, 18/10 | Histórico documental fechado; candidatar Beta só com QA |
-| 23 | Lychee [Neo/Forge] | 6.7.0 | 6.7.1 Beta, 17/10 | Histórico documental fechado; EMI remainders e ClientSideStrategy |
 | 24 | EMF Compat: Core | 2.0.0 | 2.3.0, 2.3.1, 2.3.2 | **BLOQUEADO** — não foi isolado changelog/diff da 2.3.1 |
 | 25 | Supplementaries | 3.9.9 | 4.0.0, 4.0.1, 4.0.2 | Histórico revisado por file NeoForge; risco pulley dupe, novos blocks e config |
 | 26 | AzureLib | 3.1.11 | 3.1.12–3.2.8; alphas 3.1.20/3.1.23 segregadas | **RESOLVIDO DOCUMENTALMENTE 17/11**; versão instalada 3.1.11, upgrade não homologado |
