@@ -1,4 +1,29 @@
-# Sophisticated Backpacks — 3.26.22 (versão instalada declarada em 22/11/2026)
+# Sophisticated Backpacks — 3.26.25
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Sophisticated Backpacks
+- **Arquivo JAR instalado (declarado):** `sophisticatedbackpacks-1.21.1-3.26.25.2272.jar`
+- **Versão instalada declarada:** `3.26.25` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #516.
+- **Categoria CurseForge / pasta:** Armor, Tools, and Weapons + Storage.
+- **Atualização/Status:** 3.26.22 → 3.26.25.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** publicações intermediárias identificadas e notas oficiais revisadas; metadata local não relido.
+- **Dependências:** Sophisticated Core obrigatório; mínimo exato do novo JAR não extraído. Reconciliar Core, Storage, integrações Create/Ars/JEI/Thirst nos respectivos lotes. Comforts é integração, não dependência obrigatória demonstrada.
+- **Compatibilidade/Riscos:** regressões descritas na auditoria; conciliação interlotes pendente, sem homologação runtime.
+- **Fonte:** [CurseForge oficial](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/10109389).
+- **Procedência:** declaração do usuário e artefato publicado; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+3.26.23.2263 (22/11/2026, [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/9758733)): corrige sobreposição dos mobs capturados após upgrade de tier. 3.26.24.2269 (06/12/2026, [Modrinth do autor](https://modrinth.com/mod/sophisticated-backpacks/version/YyJOvCFG), catálogo CurseForge): adiciona Sleeping Upgrade, saco de dormir colocado pela aba, saco enrolado na mochila colocada ou atalho opcional. Dorme sem redefinir respawn; permanece colocado até recolher. Sneak + clique direito recolhe mochila e saco; mochila retorna ao slot original se livre e colocada junto ao saco pelo upgrade. Receita com lã: três cores iguais definem cor; mistura produz azul-ardósia padrão; recolorir com corantes ou Decoration Table. Integração Comforts permite converter saco preservando a cor. 3.26.25.2272 (07/12/2026): corrige transferência JEI da receita com lã de cores distintas. Testar captura/upgrade de tier, persistência, recolhimento, slot ocupado, respawn, tingimento, Comforts se presente, JEI e conservação de itens.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Sophisticated Backpacks — 3.26.22 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente, sincronização documental em 22/11/2026:** versão 3.26.3 → **3.26.22**. JAR de distribuição identificado: `sophisticatedbackpacks-1.21.1-3.26.22.2257.jar`. Instalação declarada pelo usuário; o JAR top-level local e seu metadata não foram relidos. [Publicação de referência](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/9692576).
 > **Delta auditado:** Releases 3.26.4–3.26.21 foram documentadas individualmente no dossier; 3.26.22.2257 corrige crashes ao abrir ou navegar replays do ReplayMod. O último componente .2257 é o build do JAR; versão base documental 3.26.22, sem leitura do metadata interno.

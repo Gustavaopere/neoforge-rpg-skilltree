@@ -1,4 +1,29 @@
-# Balm
+# Balm — 21.0.68
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Balm
+- **Arquivo JAR instalado (declarado):** `balm-neoforge-1.21.1-21.0.68.jar`
+- **Versão instalada declarada:** `21.0.68` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #064.
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** 21.0.65 → 21.0.68.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** publicações intermediárias identificadas e notas oficiais revisadas; metadata local não relido.
+- **Dependências:** KumaAPI 21.0.8 embarcado no JAR histórico; versão JarJar nova não confirmada. Não criar entrada top-level; reconciliar requisitos dos consumidores.
+- **Compatibilidade/Riscos:** regressões descritas na auditoria; conciliação interlotes pendente, sem homologação runtime.
+- **Fonte:** [CurseForge oficial](https://www.curseforge.com/minecraft/mc-mods/balm/files/all?gameVersionTypeId=6&page=1&pageSize=20&version=1.21.1).
+- **Procedência:** declaração do usuário e artefato publicado; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+21.0.66 (25/09/2026): corrige retenção indevida de memória em BlockEntityOnLoadCallback; 21.0.67 (02/11/2026): acrescenta lootTableId ao BalmLootModifier; ambas já auditadas abaixo. 21.0.68 (04/12/2026): corrige a captura do snapshot anterior à drenagem em BalmFluidStorage#extract, conforme [changelog do autor](https://modrinth.com/mod/balm/version/b9HO7oBA). Testar extração parcial, rollback, commit, reload e loot modifiers. Sem nova mecânica jogável anunciada.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Balm
 
 > **Autoridade física atual — 22/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#64**: `balm-neoforge-1.21.1-21.0.65.jar`, mod id `balm`, runtime `21.0.65`, SHA-1 `69e0b3b69dd23c132e85b7e82310f45ae96b263d`.
 

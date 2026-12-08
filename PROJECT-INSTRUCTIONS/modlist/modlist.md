@@ -1,3 +1,10 @@
+## Sincronização documental — 07/12/2026 (itens 36–37)
+
+- #064 Balm: 21.0.65 → [21.0.68](https://www.curseforge.com/minecraft/mc-mods/balm/files/all?gameVersionTypeId=6&page=1&pageSize=20&version=1.21.1). [Dossier](API%20and%20Library/%E2%9C%85-balm%20v21.0.68.md).
+- #516 Sophisticated Backpacks: 3.26.22 → [3.26.25](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks/files/10109389). [Dossier](Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.25.md).
+
+Instalação declarada, sem metadata local nem QA. Categorias preservadas; cadeia publicada revisada. Links do índice reconciliados, busca global não certificada.
+
 ## Sincronização documental — 07/12/2026 (itens 32–35)
 
 - #052 Ars Zero: 2.0.2 → [2.1.0](https://www.curseforge.com/minecraft/mc-mods/ars-zero/files/9981253). [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Technology/%E2%9C%85-ars-zero%20v2.1.0.md).
@@ -1032,7 +1039,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 061 | AzureLib | `azurelib-neo-1.21.1-3.2.10.jar` | `3.2.10` Release (instalação declarada; metadata não relida) | `API and Library` | 01/12/2026 - 16:58 |
 | 062 | Create: Backpack Pixel | `backpack_pixel-1.2.0-neoforge-1.21.1.jar` | `1.2.0` | `Addons + Armor, Tools, and Weapons + Create + Storage + Technology` | 19/09/2026 - 18:06 |
 | 063 | Backported Spells: Iron's Spells x Vanilla Backport | `backportedspellbooks-0.1.2.jar` | `0.1.2 (distribuição/filename); metadata runtime 0.1.0` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 19/09/2026 - 18:23 |
-| 064 | Balm | `balm-neoforge-1.21.1-21.0.65.jar` | `21.0.65` | `API and Library` | 18/11/2026 - 09:30 |
+| 064 | Balm | `balm-neoforge-1.21.1-21.0.68.jar` | `21.0.68` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 23:43 |
 | 065 | Battle Arts - API | `battle_arts_api-21.17.7-mc1.21.1-neoforge.jar` | `21.17.7` | `Addons + API and Library` | 19/09/2026 - 21:35 |
 | 066 | BCLib: New Dawn | `bclib-21.0.32.jar` | `21.0.32` Release (instalação declarada; metadata não relida) | `API and Library + Biomes + Utility & QoL + World Gen` | 07/12/2026 - 21:39 |
 | 067 | Create: Bells & Whistles | `bellsandwhistles-0.4.7-1.21.1.jar` | `0.4.7-1.21.1` | `Cosmetic + Create + Player Transport + Technology + Utility & QoL` | 19/09/2026 - 21:35 |
@@ -1466,7 +1473,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 513 | Somake Spells - Iron's Spells Addon | `somakespells-1.0.9-1.21.1.jar` | `1.0.9` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 18/11/2026 - 08:55 |
 | 514 | Thirst Upgrade for Sophisticated Backpacks (Thirst Was Taken) | `sophisticated-thirst-upgrade.jar` | `0.1.8` | `Miscellaneous` | 27/09/2026 - 21:19 |
 | 515 | Sophisticated JEI Index | `sophisticated_jei_index-1.2.4+1.21.1.jar` | `1.2.4` Release (instalação declarada; metadata não relida) | `Addons + Applied Energistics 2 + Refined Storage + Storage` | 01/12/2026 - 16:36 |
-| 516 | Sophisticated Backpacks | `sophisticatedbackpacks-1.21.1-3.26.22.2257.jar` | `3.26.22` (JAR build .2257; metadata não relido) | `Armor, Tools, and Weapons + Storage` | 22/11/2026 - 15:25 |
+| 516 | Sophisticated Backpacks | `sophisticatedbackpacks-1.21.1-3.26.25.2272.jar` | `3.26.25` Release (instalação declarada; metadata não relida) | `Armor, Tools, and Weapons + Storage` | 07/12/2026 - 23:43 |
 | 517 | Sophisticated Backpacks Create Integration | `sophisticatedbackpackscreateintegration-1.21.1-0.2.0.168.jar` | `0.2.0` | `Addons + Storage` | 27/09/2026 - 21:19 |
 | 518 | Sophisticated Core | `sophisticatedcore-1.21.1-1.5.46.2518.jar` | `1.5.46` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 21:51 |
 | 519 | Sophisticated Storage | `sophisticatedstorage-1.21.1-1.6.24.2256.jar` | `1.6.24` Release (instalação declarada; metadata não relida) | `Storage` | 01/12/2026 - 20:08 |
@@ -1627,7 +1634,7 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 | 21 | Subtle Effects | [Abrir `.md`](./Cosmetic%20%2B%20Miscellaneous/%E2%9C%85-subtle-effects%20v1.15.3.md) | `1.14.3` | `1.15.1` | PENDENTE: partículas e correções de servidor específicas de 1.21.1 |
 | 22 | Collective | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-collective%20v8.88.md) | `8.39` | `8.47` | PENDENTE: changes específicas do target não isoladas; Serilum consumers |
 | 23 | Aeronautics Player Tilt | [Abrir `.md`](./Addons%20%2B%20Cosmetic%20%2B%20Create/%E2%9C%85-aeronautics-player-tilt%20v0.3.3.md) | `0.2.0` | `0.2.0` | REVALIDADO: sem nova release 1.21.1 demonstrada |
-| 24 | Sophisticated Backpacks | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.22.md) | `3.26.3` | `3.26.12.2208` | PENDENTE: Core ≥1.5.9, Mob Catcher upgrade/linked groups, anti-dupe |
+| 24 | Sophisticated Backpacks | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.25.md) | `3.26.3` | `3.26.12.2208` | PENDENTE: Core ≥1.5.9, Mob Catcher upgrade/linked groups, anti-dupe |
 | 25 | Easy NPC: Config UI | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.20.0.md) | `7.12.1` | `7.15.0` | 7.15.0 BLOQUEADO: EME 2.4.0 instalada historicamente não satisfaz `[2.5.0,3.0.0)`; 7.14.0 CANDIDATO CONDICIONAL: EME opcional `[2.4.0,3.0.0)`, dependências/UI e testes pendentes |
 | 26 | Crystal Chronicles — Iron's Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Dimensions%20%2B%20Magic/%E2%9C%85-crystal-chronicles%20v0.1.3-alpha.md) | `0.1.3-alpha` | `0.1.4-alpha` | PENDENTE: versão alpha, magia e worldgen |
 | 27 | BlockUI | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-blockui%20v1.0.212-1.21.1-snapshot.md) | `1.0.212-1.21.1-snapshot` | `1.0.212-1.21.1-snapshot` | REVALIDADO: possível republicação; conferir file ID/SHA, sem bump |
@@ -1788,7 +1795,7 @@ A rechecagem dos **dois projetos oficiais distintos** mantidos por LuminaCherry 
 
 **Próximo gate:** confirmar um loader atualizado apenas com novo dump físico ou comprovação equivalente; obter manifesto do `9071404` e comparar o mínimo resolvido; avaliar source/JAR exato do `sophisticatedthirst` e SUA; cenários de backpack em movimento/colocado, radius 3, filtros, purity, save/restart, dois jogadores, recursos adicionais e plano de migração/reversão. **Nenhum mod foi adicionado/removido, nenhum runtime foi executado e nenhuma atualização física foi certificada nesta pesquisa.**
 
-**Dossiês cruzados:** [#514 Thirst Upgrade](./Miscellaneous/%E2%9C%85-sophisticated-thirst-upgrade%20v0.1.8.md), [#543 Reclaimed](./Food/%E2%9C%85-thirst-was-reclaimed%20v3.0.5.md), [#516 Backpacks](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.22.md).
+**Dossiês cruzados:** [#514 Thirst Upgrade](./Miscellaneous/%E2%9C%85-sophisticated-thirst-upgrade%20v0.1.8.md), [#543 Reclaimed](./Food/%E2%9C%85-thirst-was-reclaimed%20v3.0.5.md), [#516 Backpacks](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.25.md).
 
 
 ## Contrato source de tanques — Reclaimed 3.0.6 × Sophisticated Core 1.5.11 (13/10/2026)
@@ -1938,7 +1945,7 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 52 | Collective | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-collective%20v8.88.md) | `8.39` | 8.65 (22/10) | **AUDITORIA DOCUMENTAL 8.39→8.65 COMPLETA (8.48/8.55 NÃO PUBLICADAS 1.21.1); QA FÍSICO SEPARADO** |
 | 53 | Create: Stats & Power | [Abrir `.md`](./Addons%20%2B%20Create/%E2%9C%85-create-stats-power%20v1.13.1.md) | `1.13.1` | 1.15.0 | **AUDITORIA DOCUMENTAL 1.13.1→1.14.5→1.15.0 CONCLUÍDA; QA FÍSICO SEPARADO** |
 | 54 | Aeronautics Player Tilt | [Abrir `.md`](./Addons%20%2B%20Cosmetic%20%2B%20Create/%E2%9C%85-aeronautics-player-tilt%20v0.3.3.md) | `0.2.0` | 0.2.3 (11/10) | **DELTAS DOCUMENTADOS 0.2.1→0.2.3; QA FÍSICO SEPARADO** |
-| 55 | Sophisticated Backpacks | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.22.md) | `3.26.3` | 3.26.14.2222 | **RELEASES 3.26.4–3.26.14 DOCUMENTADAS POR SOURCE; PROMOÇÃO FÍSICA COORDENADA PENDENTE** |
+| 55 | Sophisticated Backpacks | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.25.md) | `3.26.3` | 3.26.14.2222 | **RELEASES 3.26.4–3.26.14 DOCUMENTADAS POR SOURCE; PROMOÇÃO FÍSICA COORDENADA PENDENTE** |
 | 56 | Climbable Ropes for Create Aeronautics | [Abrir `.md`](./Addons%20%2B%20Create/%E2%9C%85-climbable-ropes-for-create-aeronautics%20v2.2.3.md) | `2.1.3` | 2.2.0 (19/10, Modrinth oficial/source) | **2.1.4 E 2.2.0 REVISADAS; ANIMAÇÃO IK PROCEDURAL; QA FÍSICO SEPARADO** |
 | 57 | Epic Fight: Curios Compat 4.0 | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes%20%2B%20Cosmetic/%E2%9C%85-epic-fight-curios-compat%20v1.4.md) | `1.4` | 4.0 Release NeoForge 1.21.1 (23/10; file ID 9296370) | **PESQUISA DOCUMENTAL 2.2 → 3.0 → 3.1 → 4.0 CONCLUÍDA EM 24/10; JAR 2.2/METADATA 1.4 INSTALADOS, MANIFEST E QA PENDENTES** |
 | 58 | Easy NPC: Config UI | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.20.0.md) | `7.12.1` | 7.17.0 | **RELEASES 7.13–7.17 DOCUMENTADAS; PROTOCOLO CLIENT/SERVER COORDENADO; QA FÍSICO SEPARADO** |
