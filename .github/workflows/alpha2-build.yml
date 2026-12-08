@@ -63,7 +63,7 @@ jobs:
         run: |
           set -euo pipefail
           status=0
-          git grep -IinE 'animal[ _.-]*husbandry' -- src scripts integration-templates .github build.gradle gradle.properties settings.gradle || status=$?
+          git grep -IinE 'animal[ _.-]*husbandry' -- src scripts integration-templates .github plans historia build.gradle gradle.properties settings.gradle || status=$?
           if [[ "$status" -eq 0 ]]; then
             echo "Retired livestock provider reference found in active source/build/CI paths" >&2
             exit 1

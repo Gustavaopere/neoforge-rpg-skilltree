@@ -14,6 +14,10 @@
 - **Autoridade física usada:** `modlist(1).txt` de 22/09/2026 — autoridade física atual
 - **Data da exportação:** 2026-09-09
 
+## Reconciliação da hipótese MineColonies — 07/12/2026
+
+A discussão de 25/08/2026 avaliou compatibilidade dos criadores nativos (Cowhand, Shepherd, Swineherd, Chickenherd) com o antigo provider 0.4.0, sobretudo feeding/breeding/butchering e care/genetics. Foi hipótese de teste, não integração certificada. Retirada do provider cancela a hipótese; preservar MineColonies como authority dos jobs nativos. A auditoria complementar do commit main 20fb7919519b21b271b33aaade3ba8efdda2f8b8 examinou os planos Economy V1, Society Adapter, provider matrix, narrativa, dossiês MineColonies/Compatibility/Tweaks/CreateColonies e os pontos de entrada/runtime economy, Battle Mage e proteção Volcanoes. Não encontrou contrato explícito dependente deste provider. O addon Compatibility documenta extra drops dos Animal Herders, sem requisito identificado de Animal Husbandry. Na PR #247 (50a18e8e781af5cd54d15ac744033fcd1d736f38), examinaram-se planos de jobs, requests, economia, stylepacks e cobertura; nenhum vínculo encontrado nesses arquivos. A busca remota de código é incompleta; não declarar auditoria de todas as branches ou arquivos concluída. CI verifica também planos ativos e narrativa. Teste físico dos criadores e dependências reversas permanece pendente.
+
 ## Propriedades do banco
 
 - **Mod:** AnimalHusbandry
