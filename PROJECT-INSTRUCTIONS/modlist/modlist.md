@@ -1,3 +1,10 @@
+## Sincronização documental — 07/12/2026 (itens 38–39)
+
+- #266 Euphoria Patches: 1.11.2-r5.10-neoforge → [1.11.6-r5.10.1-neoforge](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/10119825). [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Miscellaneous%20%2B%20Utility%20%26%20QoL/%E2%9C%85-euphoria-patcher%20v1.11.6-r5.10.1-neoforge.md). Versão-alvo e JAR oficiais identificados; lacuna de changelog 1.11.4, auditoria incremental parcial. Selo preexistente preservado como certificação histórica, não certificação integral do delta.
+- #241 Easy NPC: Config UI: 7.20.0 → [7.22.2](https://modrinth.com/mod/easy-npc-config-ui/version/2dV9SxLU). [Dossier](Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.22.2.md). Release oficial do autor no Modrinth confirma módulo NeoForge 1.21.1; nome exato corroborado pelo [manifesto de modpack no CurseForge](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953). Página individual CurseForge do JAR não recuperada; auditoria de releases disponíveis conforme changelog resumido, sem certificação integral do delta.
+
+Instalação declarada, sem metadata local nem QA. Lacunas explícitas; links do índice reconciliados, busca global não certificada.
+
 ## Sincronização documental — 07/12/2026 (itens 36–37)
 
 - #064 Balm: 21.0.65 → [21.0.68](https://www.curseforge.com/minecraft/mc-mods/balm/files/all?gameVersionTypeId=6&page=1&pageSize=20&version=1.21.1). [Dossier](API%20and%20Library/%E2%9C%85-balm%20v21.0.68.md).
@@ -1213,7 +1220,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 238 | Easy Model Entities | `easy_model_entities-neoforge-1.21.1-2.4.0.jar` | `2.4.0 do JAR; metadata runtime sem versão` | `Adventure and RPG + API and Library + Automation + Mobs + Utility & QoL` | 22/10/2026 - 22:49 |
 | 239 | Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.22.2.jar` | `7.22.2` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library` | 07/12/2026 - 21:51 |
 | 240 | Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.22.2.jar` | `7.22.2` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library` | 07/12/2026 - 21:39 |
-| 241 | Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.20.0.jar` | `7.20.0` | `Utility & QoL` | 22/11/2026 - 15:25 |
+| 241 | Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar` | `7.22.2` Release (instalação declarada; auditoria incremental parcial) | `Utility & QoL` | 07/12/2026 - 23:43 |
 | 242 | Ecliptic Seasons: MultiMod Patch | `Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.1.jar` | `0.32.1` | `Addons + Utility & QoL` | 24/09/2026 - 14:02 |
 | 243 | Ecliptic Seasons | `EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar` | `0.15.6.0.1` Release (instalação declarada) | `Adventure and RPG + Cosmetic + Farming + Utility & QoL` | 27/11/2026 - 15:17 |
 | 244 | Ecliptic Seasons : Bundles | `EclipticSeasons-Bundles-0.18.0.2.jar` | `0.18.0.2` | `Addons + Utility & QoL` | 24/09/2026 - 14:02 |
@@ -1238,7 +1245,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 263 | Epic Fight - Mod Compat | `epicfightcompat-1.1.0-mc1.21.1-neoforge.jar` | `1.1.0` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Mobs` | 24/09/2026 - 16:58 |
 | 264 | Epic Fight - Pehkui FIX | `epicfightpehkuiincompatibilityfix-1.0.2.jar` | `1.0.2` | `Addons + Bug Fixes` | 24/09/2026 - 16:58 |
 | 265 | Ender's Spells and Stuff: Requiem | `ess_requiem-0.1.7.jar` | `0.1.7` | `Addons` | 24/09/2026 - 16:58 |
-| 266 | Euphoria Patches | `EuphoriaPatcher-1.11.2-r5.10-neoforge.jar` | `1.11.2-r5.10-neoforge` | `Addons + Cosmetic + Miscellaneous + Utility & QoL` | 22/11/2026 - 15:25 |
+| 266 | Euphoria Patches | `EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar` | `1.11.6-r5.10.1-neoforge` Release (instalação declarada; auditoria incremental parcial) | `Addons + Cosmetic + Miscellaneous + Utility & QoL` | 07/12/2026 - 23:43 |
 | 267 | ExpandAbility | `expandability-12.0.0.jar` | `12.0.0` | `API and Library` | 24/09/2026 - 16:58 |
 | 268 | Expanded Delight | `expandeddelight-0.1.4.jar` | `0.1.4` | `Addons + Farming + Food + Ores and Resources` | 24/09/2026 - 16:58 |
 | 269 | Explorer's Compass | `ExplorersCompass-1.21.1-3.4.0-neoforge.jar` | `1.21.1-3.4.0-neoforge` | `Adventure and RPG + Armor, Tools, and Weapons + Map and Information + Structures` | 24/09/2026 - 16:58 |
@@ -1635,7 +1642,7 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 | 22 | Collective | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-collective%20v8.88.md) | `8.39` | `8.47` | PENDENTE: changes específicas do target não isoladas; Serilum consumers |
 | 23 | Aeronautics Player Tilt | [Abrir `.md`](./Addons%20%2B%20Cosmetic%20%2B%20Create/%E2%9C%85-aeronautics-player-tilt%20v0.3.3.md) | `0.2.0` | `0.2.0` | REVALIDADO: sem nova release 1.21.1 demonstrada |
 | 24 | Sophisticated Backpacks | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.25.md) | `3.26.3` | `3.26.12.2208` | PENDENTE: Core ≥1.5.9, Mob Catcher upgrade/linked groups, anti-dupe |
-| 25 | Easy NPC: Config UI | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.20.0.md) | `7.12.1` | `7.15.0` | 7.15.0 BLOQUEADO: EME 2.4.0 instalada historicamente não satisfaz `[2.5.0,3.0.0)`; 7.14.0 CANDIDATO CONDICIONAL: EME opcional `[2.4.0,3.0.0)`, dependências/UI e testes pendentes |
+| 25 | Easy NPC: Config UI | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.22.2.md) | `7.12.1` | `7.15.0` | 7.15.0 BLOQUEADO: EME 2.4.0 instalada historicamente não satisfaz `[2.5.0,3.0.0)`; 7.14.0 CANDIDATO CONDICIONAL: EME opcional `[2.4.0,3.0.0)`, dependências/UI e testes pendentes |
 | 26 | Crystal Chronicles — Iron's Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Dimensions%20%2B%20Magic/%E2%9C%85-crystal-chronicles%20v0.1.3-alpha.md) | `0.1.3-alpha` | `0.1.4-alpha` | PENDENTE: versão alpha, magia e worldgen |
 | 27 | BlockUI | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-blockui%20v1.0.212-1.21.1-snapshot.md) | `1.0.212-1.21.1-snapshot` | `1.0.212-1.21.1-snapshot` | REVALIDADO: possível republicação; conferir file ID/SHA, sem bump |
 | 28 | Sophisticated Storage Create Integration | [Abrir `.md`](./Addons%20%2B%20Storage/%E2%9C%85-sophisticated-storage-create-integration%20v0.1.25.md) | `0.1.21` | `0.1.23.246` | PENDENTE: Storage ≥1.6.3 + Create ≥6.0.7 no source, linked groups/QA |
@@ -1948,7 +1955,7 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 55 | Sophisticated Backpacks | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks%20v3.26.25.md) | `3.26.3` | 3.26.14.2222 | **RELEASES 3.26.4–3.26.14 DOCUMENTADAS POR SOURCE; PROMOÇÃO FÍSICA COORDENADA PENDENTE** |
 | 56 | Climbable Ropes for Create Aeronautics | [Abrir `.md`](./Addons%20%2B%20Create/%E2%9C%85-climbable-ropes-for-create-aeronautics%20v2.2.3.md) | `2.1.3` | 2.2.0 (19/10, Modrinth oficial/source) | **2.1.4 E 2.2.0 REVISADAS; ANIMAÇÃO IK PROCEDURAL; QA FÍSICO SEPARADO** |
 | 57 | Epic Fight: Curios Compat 4.0 | [Abrir `.md`](./Addons%20%2B%20Bug%20Fixes%20%2B%20Cosmetic/%E2%9C%85-epic-fight-curios-compat%20v1.4.md) | `1.4` | 4.0 Release NeoForge 1.21.1 (23/10; file ID 9296370) | **PESQUISA DOCUMENTAL 2.2 → 3.0 → 3.1 → 4.0 CONCLUÍDA EM 24/10; JAR 2.2/METADATA 1.4 INSTALADOS, MANIFEST E QA PENDENTES** |
-| 58 | Easy NPC: Config UI | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.20.0.md) | `7.12.1` | 7.17.0 | **RELEASES 7.13–7.17 DOCUMENTADAS; PROTOCOLO CLIENT/SERVER COORDENADO; QA FÍSICO SEPARADO** |
+| 58 | Easy NPC: Config UI | [Abrir `.md`](./Utility%20%26%20QoL/%E2%9C%85-easy-npc-config-ui%20v7.22.2.md) | `7.12.1` | 7.17.0 | **RELEASES 7.13–7.17 DOCUMENTADAS; PROTOCOLO CLIENT/SERVER COORDENADO; QA FÍSICO SEPARADO** |
 | 59 | Goety - The Dark Arts | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Mobs%20%2B%20Structures/%E2%9C%85-goety%20v3.2.3.md) | `3.1.4` | 3.2.1 | **AUDITORIA DOCUMENTAL FECHADA EM 24/10**: NeoForge 1.21.1 3.1.4→3.1.5→3.1.5.1→3.2.0→3.2.1; JARs oficiais 3.2.0/3.2.1 obtidos, SHA-512 conferidos, diff central ZIP +792/−11/2.001 modificados. Conteúdo novo Enchanter/Rogueguard/Flame Construct/End Mineral demonstrado por classes/assets; manifesto da 3.2.1 confirma Implementation-Version 3.2.1. Source `main` ainda 3.2.0, funcionalidades/ABI/QA separados. **JAR físico permanece 3.1.4** |
 | 60 | BetterNether: New Dawn | [Abrir `.md`](./Biomes%20%2B%20Cosmetic%20%2B%20Mobs%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-betternether-new-dawn%20v21.0.30.md) | `21.0.26` | 21.0.29 (19/10) | **21.0.27→21.0.29 REVISADAS COM DIFF SOURCE; QA NEW DAWN SEPARADO** |
 | 61 | Streams Reflowing | [Abrir `.md`](./Biomes%20%2B%20Cosmetic%20%2B%20World%20Gen/%E2%9C%85-streamsreflowing%20v2.17.5.md) | `2.13.5` | 2.15.2 | **RELEASES 2.13.8/2.14.1/2.14.4/2.15.0/2.15.2 REVISADAS; CONFIG .toml→.properties E ENVIO OPCIONAL DA SEED DOCUMENTADOS; QA FÍSICO SEPARADO** |

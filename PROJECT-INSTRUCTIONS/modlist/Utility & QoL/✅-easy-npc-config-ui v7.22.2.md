@@ -1,4 +1,28 @@
-# Easy NPC: Config UI — 7.20.0 (versão instalada declarada em 22/11/2026)
+# Easy NPC: Config UI — 7.22.2
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Easy NPC: Config UI
+- **Arquivo JAR instalado (declarado):** `easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar`
+- **Versão instalada declarada:** `7.22.2` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #241.
+- **Categoria CurseForge / pasta:** Utility & QoL (estrutura preexistente mantida).
+- **Atualização/Status:** 7.20.0 → 7.22.2.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Release oficial do autor no Modrinth confirma módulo NeoForge 1.21.1; nome exato corroborado pelo [manifesto de modpack no CurseForge](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953). Página individual CurseForge do JAR não recuperada; auditoria de releases disponíveis conforme changelog resumido, sem certificação integral do delta.
+- **Dependências / Compatibilidade/Riscos:** Core/Bundle 7.22.2 já sincronizados no índice; verificar instalação sem duplicidade e versões cliente/servidor; backup de NPCs antes de atualizar. Não bloquear sincronização documental por dependência em outro lote.
+- **Fonte:** [Publicação](https://modrinth.com/mod/easy-npc-config-ui/version/2dV9SxLU).
+- **Procedência:** declaração do usuário e fontes publicadas; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+7.21.0: família corrige trades com dados de mods e custom model data, validação de skins/URLs, ações sem item na mão e layout do resumo de ataque; acrescenta seleção automática de ataque, integração Iron's Arms 'n Artifice, SET_SKIN, OPEN_INVENTORY_SCREEN e sincronização de skins do servidor. 7.22.2: correções de skins ausentes, persistência imediata de pose/escala/visibilidade, ações Reset Pose e Restart Animation; refatoração Config UI e loader compartilhado reduz tamanho do módulo em cerca de 12%. Família Core confirma navegação voadora, facções, targeting, limites por jogador e condições, adiciona comandos teleport/clear_target e efeitos registrados a projéteis. O changelog resumido salta de 7.21.0 para 7.22.2; não foram confirmados artefatos intermediários 7.22.0/.1 deste módulo; não atribuir todo delta Core ao JAR UI. [Changelog compartilhado oficial](https://www.curseforge.com/minecraft/mc-mods/easy-npc/files/10066349).
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Easy NPC: Config UI — 7.20.0 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente, sincronização documental em 22/11/2026:** versão 7.12.1 → **7.20.0**. JAR de distribuição identificado: `easy_npc_config_ui-neoforge-1.21.1-7.20.0.jar`. Instalação declarada pelo usuário; o JAR top-level local e seu metadata não foram relidos. [Publicação de referência](https://www.curseforge.com/minecraft/mc-mods/easy-npc-config-ui/files/all).
 > **Delta auditado:** Versões 7.13.0–7.20.0 revistas no dossier: 7.17.1 remove testes dos JARs, 7.18.0 amplia configuração de projéteis, boss bars e condições de visibilidade, 7.19.0 corrige skin/poses e 7.20.0 corrige crashes por IDs inválidos e comportamentos vanilla imprevistos. Notas da família Core não são automaticamente funcionalidades internas do JAR UI.

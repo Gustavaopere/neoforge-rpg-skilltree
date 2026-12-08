@@ -1,4 +1,28 @@
-# Euphoria Patches — 1.11.2-r5.10-neoforge (versão instalada declarada em 22/11/2026)
+# Euphoria Patches — 1.11.6-r5.10.1-neoforge
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Euphoria Patches
+- **Arquivo JAR instalado (declarado):** `EuphoriaPatcher-1.11.6-r5.10.1-neoforge.jar`
+- **Versão instalada declarada:** `1.11.6-r5.10.1-neoforge` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #266.
+- **Categoria CurseForge / pasta:** Addons + Cosmetic + Miscellaneous + Utility & QoL (estrutura preexistente mantida).
+- **Atualização/Status:** 1.11.2-r5.10-neoforge → 1.11.6-r5.10.1-neoforge.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Versão-alvo e JAR oficiais identificados; lacuna de changelog 1.11.4, auditoria incremental parcial. Selo preexistente preservado como certificação histórica, não certificação integral do delta.
+- **Dependências / Compatibilidade/Riscos:** Complementary r5.10.1 é base alvo; shader Reimagined aguarda sincronização documental, Iris/GPU e compilação GLSL pendentes de QA. Não bloquear sincronização documental por dependência em outro lote.
+- **Fonte:** [Publicação](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/10119825).
+- **Procedência:** declaração do usuário e fontes publicadas; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+1.11.3 (03/12/2026, [CF](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/10018947)): base Complementary r5.10.1, ajustes visuais de cavernas/void e dimensão pocket de Iron's Spellbooks, dessaturação por escuridão desativada em reflexos brilhantes, compilação ligeiramente mais rápida. 1.11.4 (05/12/2026): publicação confirmada no [catálogo oficial](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/all) e [histórico do autor](https://www.euphoriapatches.com/changelogs/); notas específicas não recuperadas, lacuna aberta. 1.11.5 (06/12/2026, [CF](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/10098620)): SSAO do Distant Horizons para modelos customizados, invalidação do cache de dimensões ao alterar settings, cloud shadows com LabPBR SSS. 1.11.6 (07/12/2026): suporte adicional a Minecraft 26.4; arquivo NeoForge continua listando 1.21.1, não atribuir alteração gráfica adicional.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Euphoria Patches — 1.11.2-r5.10-neoforge (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente, sincronização documental em 22/11/2026:** versão 1.10.5-r5.9.3-neoforge → **1.11.2-r5.10-neoforge**. JAR de distribuição identificado: `EuphoriaPatcher-1.11.2-r5.10-neoforge.jar`. Instalação declarada pelo usuário; o JAR top-level local e seu metadata não foram relidos. [Publicação de referência](https://www.curseforge.com/minecraft/mc-mods/euphoria-patches/files/9708040).
 > **Delta auditado:** 1.11.0 adota Complementary r5.10 e introduz suporte visual a dimensões, modded fog, LabPBR SSS e POM puddles; 1.11.1 corrige terreno invisível em Minecraft 26.1.x Linux, sem comprovação de impacto em 1.21.1; 1.11.2 acrescenta opções de reflexo e corrige animação de nuvens, gamerule advance time, Mesa e stutter em dias elevados.
