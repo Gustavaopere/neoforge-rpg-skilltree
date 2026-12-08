@@ -1,3 +1,12 @@
+## Sincronização documental — 07/12/2026 (itens 32–35)
+
+- #052 Ars Zero: 2.0.2 → [2.1.0](https://www.curseforge.com/minecraft/mc-mods/ars-zero/files/9981253). [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Technology/%E2%9C%85-ars-zero%20v2.1.0.md).
+- #396 Compatibility addon for MineColonies: 3.57 → [3.62](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/10082041). [Dossier](Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-compatibility%20v3.62.md).
+- #290 FTB Quests (NeoForge): 2101.1.39 → [2101.1.40](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/10118593). [Dossier](Adventure%20and%20RPG%20%2B%20API%20and%20Library%20%2B%20Map%20and%20Information%20%2B%20Server%20Utility/%E2%9C%85-ftb-quests%20v2101.1.40.md).
+- #044 Ars Elemental: 0.7.11.3 → [0.7.12.1](https://www.curseforge.com/minecraft/mc-mods/ars-elemental/files/10042550). [Dossier](Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Magic/%E2%9C%85-ars-elemental%20v0.7.12.1.md).
+
+Itens 3 (Fusion, sem selo) e 25 (New Furnitures, ficha CF 10044462 não recuperada e catálogo em cache anterior) continuam pendentes sem nova promoção. Instalação declarada; sem QA. Referências localizadas no índice atualizadas; busca global não certificada.
+
 ## Sincronização documental — 07/12/2026 (itens 28–31)
 
 - #357 KilaGraph: 21.1.0.17 → [21.1.0.18](https://www.curseforge.com/minecraft/mc-mods/kilagraph/files/all). [Dossier](API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-kilagraph%20v21.1.0.18.md). Filename pendente.
@@ -1003,7 +1012,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 041 | Ars Controle | `ars_controle-1.21.1-1.6.16.jar` | `1.21.1-1.6.16` | `Addons + Magic` | 19/09/2026 - 16:05 |
 | 042 | Ars Creo | `ars_creo-1.21.1-5.4.0.jar` | `5.4.0` | `Magic + Technology` | 19/09/2026 - 16:05 |
 | 043 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | `1.18.3` | `Addons + Armor, Tools, and Weapons + Magic` | 19/09/2026 - 16:06 |
-| 044 | Ars Elemental | `ars_elemental-1.21.1-0.7.11.3.jar` | `0.7.11.3` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 22/11/2026 - 15:25 |
+| 044 | Ars Elemental | `ars_elemental-1.21.1-0.7.12.1.jar` | `0.7.12.1` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 07/12/2026 - 22:54 |
 | 045 | Ars Hex Unity | `ars_hex-1.21.1-5.0.4b.jar` | `5.0.4b` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 17/11/2026 - 18:34 |
 | 046 | Ars 'n Spells | `ars_n_spells-3.4.5.jar` | `3.4.5` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Magic + Utility & QoL` | 07/12/2026 - 21:39 |
 | 047 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | `5.14.0` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Mobs` | 01/12/2026 - 16:00 |
@@ -1011,7 +1020,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 049 | Ars Sable | `ars_sable-1.21.1-1.3.0.jar` | `1.3.0` Release (instalação declarada; metadata não relida) | `Addons + API and Library + Magic + Utility & QoL` | 01/12/2026 - 16:36 |
 | 050 | Ars Technica | `ars_technica-1.21.1-2.7.6.jar` | `2.7.6` | `Armor, Tools, and Weapons + Magic + Technology + Utility & QoL` | 23/09/2026 - 00:58 |
 | 051 | Ars Nouveau: Two-Way Portals (with immersive portal support) | `ars_two_way_portals-2.0.0.jar` | `2.0.0` | `Addons` | 19/09/2026 - 17:10 |
-| 052 | Ars Zero | `ars_zero-1.21.1-2.0.2.jar` | `2.0.2` | `Addons + Cosmetic + Magic + Technology` | 19/09/2026 - 17:10 |
+| 052 | Ars Zero | `ars_zero-1.21.1-2.1.0.jar` | `2.1.0` Release (instalação declarada; metadata não relida) | `Addons + Cosmetic + Magic + Technology` | 07/12/2026 - 22:54 |
 | 053 | Ars Nouveau's Flavors & Delight | `arsdelight-2.2.2.jar` | `2.2.2` | `Addons + Farming + Food + Magic` | 19/09/2026 - 17:10 |
 | 054 | Sophisticated Backpacks: Ars Compat \| Sophisticated Backpacks Ars-Nouveau Compatibility | `arssophisticatedcompat-0.3.0.jar` | `0.3.0` | `Magic + Storage + Utility & QoL` | 19/09/2026 - 18:06 |
 | 055 | Artifacts | `artifacts-neoforge-13.2.5.jar` | `13.2.5` | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Structures` | 19/09/2026 - 18:06 |
@@ -1245,7 +1254,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 286 | Forgified Fabric API | `forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar` | `0.116.15+2.3.5+1.21.1` | `Technology` | 22/10/2026 - 19:46 |
 | 287 | Fragmentum 🧩 NeoForge | `fragmentum-5.6.0-1.21.1-neoforge.jar` | `5.6.0` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 22:29 |
 | 289 | FTB Library (NeoForge) | `ftb-library-neoforge-2101.1.40.jar` | `2101.1.40` | `API and Library` | 01/12/2026 - 15:48 |
-| 290 | FTB Quests (NeoForge) | `ftb-quests-neoforge-2101.1.39.jar` | `2101.1.39` | `Adventure and RPG + API and Library + Map and Information + Server Utility` | 22/11/2026 - 09:03 |
+| 290 | FTB Quests (NeoForge) | `ftb-quests-neoforge-2101.1.40.jar` | `2101.1.40` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library + Map and Information + Server Utility` | 07/12/2026 - 22:54 |
 | 291 | FTB Teams (NeoForge) | `ftb-teams-neoforge-2101.1.11.jar` | `2101.1.11` | `API and Library` | 01/12/2026 - 15:48 |
 | 292 | FTB Ultimine (NeoForge) | `ftb-ultimine-neoforge-2101.1.15.jar` | `2101.1.15` | `Armor, Tools, and Weapons + Server Utility` | 24/09/2026 - 19:05 |
 | 293 | FTB XMod Compat | `ftb-xmod-compat-neoforge-21.1.11.jar` | `21.1.11` | `API and Library` | 17/11/2026 - 17:33 |
@@ -1342,7 +1351,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 393 | Melody | `melody_neoforge_1.0.10_MC_1.21.jar` | `1.0.10` | `API and Library` | 25/09/2026 - 12:31 |
 | 394 | MezzConfig | `mezz_config-1.21.1-neoforge-0.5.9.jar` | `0.5.9` | `API and Library` | 17/11/2026 - 15:09 |
 | 395 | MineColonies | `minecolonies-1.1.1435-1.21.1-snapshot.jar` | `1.1.1435-1.21.1-snapshot` Beta (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures` | 07/12/2026 - 21:39 |
-| 396 | Compatibility addon for MineColonies | `MineColonies_Compatibility-1.21.1-3.57.jar` | `3.57` | `Addons + Utility & QoL` | 18/11/2026 - 08:55 |
+| 396 | Compatibility addon for MineColonies | `MineColonies_Compatibility-1.21.1-3.62.jar` | `3.62` Beta (instalação declarada; metadata não relida) | `Addons + Utility & QoL` | 07/12/2026 - 22:54 |
 | 397 | Tweaks addon for MineColonies | `MineColonies_Tweaks-1.21.1-3.36.jar` | `3.36` Beta (instalação declarada; metadata não relida) | `Addons + Utility & QoL` | 01/12/2026 - 16:36 |
 | 398 | Miner's Delight + | `minersdelight-1.21.1-1.4.5.jar` | `1.4.5` | `Cosmetic + Farming + Food` | 25/09/2026 - 12:31 |
 | 399 | Ragdoll mob corpses | `mob_ragdoll_corpse-1.1.5.jar` | `1.1.5` | `Addons + Mobs` | 25/09/2026 - 12:31 |
@@ -1925,7 +1934,7 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 48 | Polytone | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-polytone%20v1.21-4.4.0.md) | `1.21-4.4.0` | 5.2.0 NeoForge 1.21.1 (20/10) | **AUDITORIA DOCUMENTAL FECHADA; 5.1.3 changelog genérico** |
 | 49 | Just Enough Items (JEI) | [Abrir `.md`](./API%20and%20Library%20%2B%20Map%20and%20Information/%E2%9C%85-just-enough-items%20v19.76.1.484.md) | `19.56.0.440` | 19.64.0.455 Release (16/10); 19.69.0.457 Beta (20/10) | **AUDITORIA DE CHANGELOGS CONCLUÍDA 24/10: GITHUB COMPARE .454→.455 = 2 COMMITS (TESTE FORGE/CI); .456→.457 = 1 COMMIT (VERIFICAÇÃO BYTECODE). LIBERADO PARA RETIRAR #49 DO BLOCO DE NOTAS. UPGRADE FÍSICO BLOQUEADO POR MEZZCONFIG/JARJAR E QA.** |
 | 50 | Create Aeronautics: Automated Logistics | [Abrir `.md`](./Addons%20%2B%20Automation%20%2B%20Create/%E2%9C%85-create-aeronautics-automated-logistics%20v0.6.2.md) | `0.6.2` | **0.7.0 Release** (14/10/2026; NeoForge 1.21.1; CF 9184782) | **PESQUISA 0.6.2→0.7.0 DOCUMENTADA EM 25/10**: Display Links/Airship Station, novas integrações de Cargo Link (Connected Silos, Iron Vaults, Propulsion Platinum Tanks), docking/filas/restore, 2 s de estabilização de cargo, Xaero/Jade e animações. Diff oficial +70/−11/107 modificados; Sable físico 2.0.5 vs upstream testado 2.0.6, JourneyMap 6.0.8 vs 6.0.9, Create: Simulated pendente. **Instalado 0.6.2; QA físico pendente; dossier ✅ revisado documentalmente; instalado 0.6.2.** |
-| 51 | Compatibility addon for MineColonies | [Abrir `.md`](./Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-compatibility%20v3.57.md) | `3.57` | 3.60 Beta (19/10; 3.59 corrigiu teach recipes) | **AUDITORIA DOCUMENTAL 3.57→3.60 COMPLETA; QA FÍSICO SEPARADO** |
+| 51 | Compatibility addon for MineColonies | [Abrir `.md`](./Addons%20%2B%20Utility%20%26%20QoL/%E2%9C%85-minecolonies-compatibility%20v3.62.md) | `3.57` | 3.60 Beta (19/10; 3.59 corrigiu teach recipes) | **AUDITORIA DOCUMENTAL 3.57→3.60 COMPLETA; QA FÍSICO SEPARADO** |
 | 52 | Collective | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-collective%20v8.88.md) | `8.39` | 8.65 (22/10) | **AUDITORIA DOCUMENTAL 8.39→8.65 COMPLETA (8.48/8.55 NÃO PUBLICADAS 1.21.1); QA FÍSICO SEPARADO** |
 | 53 | Create: Stats & Power | [Abrir `.md`](./Addons%20%2B%20Create/%E2%9C%85-create-stats-power%20v1.13.1.md) | `1.13.1` | 1.15.0 | **AUDITORIA DOCUMENTAL 1.13.1→1.14.5→1.15.0 CONCLUÍDA; QA FÍSICO SEPARADO** |
 | 54 | Aeronautics Player Tilt | [Abrir `.md`](./Addons%20%2B%20Cosmetic%20%2B%20Create/%E2%9C%85-aeronautics-player-tilt%20v0.3.3.md) | `0.2.0` | 0.2.3 (11/10) | **DELTAS DOCUMENTADOS 0.2.1→0.2.3; QA FÍSICO SEPARADO** |

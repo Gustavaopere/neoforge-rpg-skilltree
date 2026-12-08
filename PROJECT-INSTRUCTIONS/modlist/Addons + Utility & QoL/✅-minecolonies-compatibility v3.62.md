@@ -1,4 +1,28 @@
-# Compatibility addon for MineColonies
+# Compatibility addon for MineColonies — 3.62
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Compatibility addon for MineColonies
+- **Arquivo JAR instalado (declarado):** `MineColonies_Compatibility-1.21.1-3.62.jar`
+- **Versão instalada declarada:** `3.62` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #396.
+- **Categoria CurseForge / pasta:** Addons + Utility & QoL (estrutura existente preservada).
+- **Atualização/Status:** 3.57 → 3.62.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; diferenças interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/10082041).
+- **Procedência:** declaração do usuário e fontes publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+Todas Beta NeoForge 1.21.1: [3.58, 08/10](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/9099509) corrige crash com Cultural Delights; [3.59, 19/10](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/9254871) corrige matching de módulos com addons; [3.60, 19/10](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/9255068) corrige crash com Let's Do Vinery. Estas três declaram MineColonies 1.1.1368, Structurize 1.0.832, Multi-Piston 1.2.51, BlockUI 1.0.199, Domum Ornamentum 1.0.223, Tweaks 3.33. [3.61, 05/11](https://www.curseforge.com/minecraft/mc-mods/minecolonies-compatibility/files/9454723): atualiza targets para MineColonies 1.1.1411, Structurize 1.0.837, Multi-Piston 1.2.58, BlockUI 1.0.212, Domum Ornamentum 1.0.237, Tweaks 3.33; corrige crash ao ensinar cutting board Farmer's Delight com Polymorph+ (#208). 3.62, 06/12: JEI Show Recipes/Show Uses ao passar sobre ícones de itens nas telas MineColonies; busca de blocos externos de trabalho fora da thread principal do servidor; atualiza MineColonies, Structurize, TaCZ e biblioteca Tweaks. Targets do autor: MineColonies 1.1.1426-1.21.1-snapshot, Structurize 1.0.840-1.21.1, Multi-Piston 1.2.58-1.21.1, BlockUI 1.0.212-1.21.1-snapshot, Domum Ornamentum 1.0.237-snapshot. Não equivalem a mínimos do metadata. MineColonies #395 já 1.1.1435 documental; restantes verificar em seus registros, não bloquear. Testar busca concorrente de work blocks, chunk unload, ensino de receitas, JEI, workers e compat stack.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — Compatibility addon for MineColonies
 
 ## Propriedades do registro
 

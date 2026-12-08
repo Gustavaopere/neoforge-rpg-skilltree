@@ -1,4 +1,28 @@
-# FTB Quests (NeoForge) — 2101.1.39 (atualizado conforme pedido de 22/11/2026)
+# FTB Quests (NeoForge) — 2101.1.40
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** FTB Quests (NeoForge)
+- **Arquivo JAR instalado (declarado):** `ftb-quests-neoforge-2101.1.40.jar`
+- **Versão instalada declarada:** `2101.1.40` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #290.
+- **Categoria CurseForge / pasta:** Adventure and RPG + API and Library + Map and Information + Server Utility (estrutura existente preservada).
+- **Atualização/Status:** 2101.1.39 → 2101.1.40.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; diferenças interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/10118593).
+- **Procedência:** declaração do usuário e fontes publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+07/12/2026, única publicação posterior identificada para NeoForge 1.21.1. Painéis laterais de dependências/dependentes com filtros de conclusão; tracker de quests fixadas móvel na tela, clique navega e opção de exibir tasks. Editor multiline com preview ao vivo na largura do painel real, inserção de links inline/bloco de item e fluido, filtros de recipe type/ID e abertura de recipes JEI quando FTB XMod Compat presente; botão de hover text backport 26.1. Confirmações usam ConfirmationModal da FTB Library; removida edição direta single-line no painel da quest, usar editor multiline. Corrige largura de reward selector em traduções, corte de texto itálico, comprimento e render redundante das linhas de dependência, posição Y ao navegar por links. FTB Library #49 e XMod Compat #52 aguardam lotes próprios; não inferir novos mínimos, nem afirmar que a versão antiga oferece ConfirmationModal. Regressar edição, links, permissões, progressão server-side, tracker, rewards e sincronização multiplayer.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — FTB Quests (NeoForge) — 2101.1.39 (atualizado conforme pedido de 22/11/2026)
 
 > **Estado atual declarado — 22/11/2026:** `2101.1.36` → **`2101.1.39`**, arquivo `ftb-quests-neoforge-2101.1.39.jar`, confirmado na [página da distribuição](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/9650792). Nenhuma execução do Minecraft foi realizada.
 

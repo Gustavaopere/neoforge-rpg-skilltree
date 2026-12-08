@@ -1,4 +1,28 @@
-# Ars Zero
+# Ars Zero — 2.1.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Ars Zero
+- **Arquivo JAR instalado (declarado):** `ars_zero-1.21.1-2.1.0.jar`
+- **Versão instalada declarada:** `2.1.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #052.
+- **Categoria CurseForge / pasta:** Addons + Cosmetic + Magic + Technology (estrutura existente preservada).
+- **Atualização/Status:** 2.0.2 → 2.1.0.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; diferenças interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ars-zero/files/9981253).
+- **Procedência:** declaração do usuário e fontes publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+03/12/2026, única distribuição posterior identificada NeoForge 1.21.1; 2.0.2HOTFIX da linha Forge 1.20.1 não pertence à sequência. Convergence reembolsa cada glyph e augments uma vez por resolução, turrets não recebem mais Source do que gastaram; Temporal Context usa targets Begin no primeiro Tick, conserva entre Ticks e encaminha os mais recentes a End; Sustain aplica Extend Time à duração de Convergence e descrição explica manutenção de carga do staff. Select/Anchor respeitam tag `c:relocation_not_supported` na seleção e remoção; beams renderizam até hit server-side com origem estável e checagem de visibilidade no trajeto; estilos de projéteis usam controles de cor do Ars Nouveau quando disponíveis, salvam na mão correta. Notas acessíveis parcialmente; não atribuir outros deltas sem evidência. Ars Nouveau requerido, mínimos novos não extraídos; Sauce/Sable Companion históricos embarcados não viram entradas top-level. Regressar Source/turrets, lifecycle de contexts, relocation, proteção de mundo e sincronização render.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — Ars Zero
 
 > **Autoridade física atual — 22/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#52**: `ars_zero-1.21.1-2.0.2.jar`, mod id `ars_zero`, runtime `2.0.2`, SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`.
 

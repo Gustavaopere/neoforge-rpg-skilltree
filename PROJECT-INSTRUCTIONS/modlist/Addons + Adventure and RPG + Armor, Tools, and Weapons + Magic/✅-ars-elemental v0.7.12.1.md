@@ -1,4 +1,28 @@
-# Ars Elemental — 0.7.11.3 (versão instalada declarada em 22/11/2026)
+# Ars Elemental — 0.7.12.1
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Ars Elemental
+- **Arquivo JAR instalado (declarado):** `ars_elemental-1.21.1-0.7.12.1.jar`
+- **Versão instalada declarada:** `0.7.12.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #044.
+- **Categoria CurseForge / pasta:** Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic (estrutura existente preservada).
+- **Atualização/Status:** 0.7.11.3 → 0.7.12.1.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
+- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; diferenças interlotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ars-elemental/files/10042550).
+- **Procedência:** declaração do usuário e fontes publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+04/12/2026: catálogo oficial identifica 0.7.12.0 e 0.7.12.1 Release NeoForge 1.21.1, notas cumulativas da .1 distinguem os deltas. 0.7.12 atualiza Sauce a 0.0.77, adiciona Wraith (nome provisório segundo autor), Soul Brazier e Disenchanting Altar; Carian Phalanx ainda não obtenível em survival. 0.7.12.1 hotfix para crash ao usar wraith charm novo no altar. Não inferir receitas, IDs, drops ou mecânicas não especificadas. Ars Nouveau requerido, mínimo novo não extraído; Sauce 0.0.77 anunciado não prova formato ou dependência top-level, manifesto JarJar não inspecionado. Testar Wraith lifecycle, altar e charm em dedicated server, persistência, progression gate Phalanx, efeitos/glyphs históricos e compat Ars Nouveau.
+
+## Histórico documental preservado
+
+> Os registros abaixo antecedem a presente atualização; versões e estados anteriores são históricos.
+
+## Registro anterior — Ars Elemental — 0.7.11.3 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente, sincronização documental em 22/11/2026:** versão 0.7.10.1 → **0.7.11.3**. JAR de distribuição identificado: `ars_elemental-1.21.1-0.7.11.3.jar`. Instalação declarada pelo usuário; o JAR top-level local e seu metadata não foram relidos. [Publicação de referência](https://www.curseforge.com/minecraft/mc-mods/ars-elemental/files/9716535).
 > **Delta auditado:** 0.7.10.3 corrige Prism API/Oxidize AoE; 0.7.10.4 atualiza SauceLib; 0.7.11.0 Beta acrescenta Carian Phalanx, Spell Horn, ajustes de Life Link e worldgen; 0.7.11.3 Beta corrige crash de servidor e traduções. 0.7.10.2, 0.7.11.1 e 0.7.11.2 não tiveram artefato público individual comprovado.
