@@ -1,3 +1,7 @@
+## Sincronização documental — 08/12/2026 (item 25)
+
+- #144 Create : New Furnitures: 2.0.2 → 2.0.5. [2.0.4](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10022011) e [2.0.5](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10044462) auditadas; catálogo com alphas não lista 2.0.3. Artefato e cinco categorias confirmados oficialmente. [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Create%20%2B%20Structures%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-furnitures%20v2.0.5.md). Sem inspeção do JAR local ou QA.
+
 ## Reconciliação documental — 08/12/2026 (item 28)
 
 - #357 KilaGraph: 21.1.0.18 Beta mantida; basename `kilagraph-neoforge-1.21.1-21.1.0.18.jar` confirmado no [job oficial de publicação](https://github.com/Low-Drag-MC/KilaGraph/actions/runs/47604460502/job/145941912035) com envio bem-sucedido a CurseForge/Modrinth, catálogo oficial confirma alvo. [Dossier](API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-kilagraph%20v21.1.0.18.md). Pendência de filename encerrada; sem inspeção local ou QA.
@@ -256,7 +260,7 @@ Sete bumps e uma revalidação. Posições físicas e categorias preservadas. In
 Oito versões declaradas sincronizadas; posições e categorias preservadas. Tabelas anteriores são snapshots, não substituem a tabela vigente. Instalação declarada, sem leitura física nova. Create : New Furnitures tem auditoria parcial da 2.0.2, com alerta crítico de migração; não equivale a nova certificação integral.
 
 - #026 Amendments: `1.21-2.3.0` → [`1.21-2.3.1`](https://www.curseforge.com/minecraft/mc-mods/amendments/files/9827599). [Dossier](Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.5.md).
-- #144 Create : New Furnitures: `1.1.2` → [`2.0.2`](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures) (sincronização da versão; auditoria parcial, alerta de migração de saves). [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Create%20%2B%20Structures%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-furnitures%20v2.0.2.md).
+- #144 Create : New Furnitures: `1.1.2` → [`2.0.2`](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures) (sincronização da versão; auditoria parcial, alerta de migração de saves). [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Create%20%2B%20Structures%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-furnitures%20v2.0.5.md).
 - #336 Integrated Villages: `1.3.3+1.21.1-neoforge` → [`1.4.0+1.21.1-neoforge`](https://www.curseforge.com/minecraft/mc-mods/integrated-villages/files/9804662). [Dossier](Adventure%20and%20RPG%20%2B%20Create%20%2B%20Magic%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-villages%20v1.4.0%2B1.21.1-neoforge.md).
 - #587 Zeta: `1.1-40` → [`1.1-41`](https://www.curseforge.com/minecraft/mc-mods/zeta/files/9804404). [Dossier](API%20and%20Library/%E2%9C%85-zeta%20v1.1-41.md).
 - #419 Not Enough Glyphs: `4.6.2` → [`4.6.4`](https://www.curseforge.com/minecraft/mc-mods/not-enough-glyphs/files/9812830). [Dossier](Addons%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-not-enough-glyphs%20v4.6.4.md).
@@ -1159,7 +1163,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 141 | Create: Deep Dark | `create_deep_dark-3.0.2-neoforge-1.21.1.jar` | `3.0.2` | `Adventure and RPG + Armor, Tools, and Weapons + Biomes + Create + Ores and Resources` | 23/09/2026 - 08:35 |
 | 142 | Create: Factory | `create_factory-0.7b-1.21.1.jar` | `0.7b-1.21.1` | `Automation + Create + Food` | 23/09/2026 - 10:19 |
 | 143 | Create: Fantasizing Again | `create_fantasizing-1.21.1-1.2.1-hotfix.jar` | `1.2.1-hotfix` Release (instalação declarada; metadata não relida) | `Addons + Create + Utility & QoL` | 07/12/2026 - 22:54 |
-| 144 | Create : New Furnitures | `create_new_furnitures-2.0.2.jar` | `2.0.2` baseline documental; atualização declarada, candidato `2.0.5` aguardando confirmação CF | `Addons + Cosmetic + Create + Structures + Utility & QoL` | 07/12/2026 - 22:29 |
+| 144 | Create : New Furnitures | `create_new_furnitures-2.0.5.jar` | `2.0.5` Release (instalação declarada; metadata não relida) | `Addons + Cosmetic + Create + Structures + Utility & QoL` | 08/12/2026 - 20:58 |
 | 145 | Create Jetpack | `create_jetpack-forge-5.2.1.jar` | `5.2.1` | `Addons + Armor, Tools, and Weapons + Technology` | 23/09/2026 - 10:19 |
 | 146 | Create: Curios Jetpack & Backtank | `create_jetpack_curios-1.2.0-neoforge-1.21.1.jar` | `1.2.0` | `Armor, Tools, and Weapons + Create + Player Transport + Technology + Utility & QoL` | 23/09/2026 - 10:19 |
 | 147 | Create Mechanical Spawner | `create_mechanical_spawner-1.21.1-1.3.2-6.0.10.jar` | `1.3.2-6.0.10 (distribuição); metadata interna 1.3.1-6.0.10` | `Automation + Create + KubeJS + Mobs + Skyblock` | 23/09/2026 - 10:19 |

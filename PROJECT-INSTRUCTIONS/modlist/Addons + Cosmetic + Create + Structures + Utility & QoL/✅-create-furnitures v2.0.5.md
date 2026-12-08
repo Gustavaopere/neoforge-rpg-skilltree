@@ -1,4 +1,50 @@
-# Create : New Furnitures — 2.0.2
+# Create : New Furnitures — 2.0.5
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** Create : New Furnitures (arginou57, CurseForge Project ID 1162995).
+- **Arquivo JAR instalado (declarado):** `create_new_furnitures-2.0.5.jar`.
+- **Versão instalada declarada:** `2.0.5` — Release, Minecraft 1.21.1 / NeoForge, 04/12/2026.
+- **Ordem física histórica:** #144 (preservada).
+- **Categoria CurseForge / pasta:** Addons + Cosmetic + Create + Structures + Utility & QoL; todas as cinco categorias revalidadas na ficha oficial, diretório mantido.
+- **Função:** Addon Create com kits de pontes para trilhos, postes, assentos e mesas modulares, lojas e registradoras, suportes estruturais de madeira e moinhos funcionais de geração cinética. A linha 1.x permanece histórica.
+- **Atualização/Status:** 2.0.2 → 2.0.4 → 2.0.5; instalação declarada pelo usuário.
+- **Estado no pack:** versão sincronizada documentalmente; sem inspeção do JAR local.
+- **Estado da pesquisa:** alvo, artefato, categorias e changelogs das duas publicações posteriores à 2.0.2 confirmados nas fichas oficiais. Nenhuma publicação 2.0.3 identificada na listagem incluindo alphas. Prefixo preexistente preservado; sem alegação de auditoria binária ou homologação de runtime.
+- **Dependências:** Create >=6.0.10 era o requisito documentado para a linha 2.0; Create 6.0.10 consta no índice #116. Mínimo específico da 2.0.5 não extraído de metadata. Steam 'n' Rails, Sodium, Iris e Flywheel aparecem no changelog como integrações ou superfícies de compatibilidade, não como novas dependências obrigatórias comprovadas. Ausência de sincronização de dependências não bloqueia o registro.
+- **Compatibilidade/Riscos:** migração da linha 1.x não converte blocos colocados, conforme alerta histórico do autor; backup e reconstrução quando aplicável. Pontes curvas colocadas com Steam 'n' Rails antes da correção 2.0.5 precisam ser recolocadas, pois seus dados não foram salvos. Validar persistência, sincronização multiplayer, stress capacity e possíveis impactos na economia cinética, renderização e colisões; nenhum QA local.
+- **Fonte:** [CurseForge 10044462](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10044462).
+- **Procedência:** declaração do usuário e fichas oficiais consultadas em 08/12/2026; hash e metadata do novo JAR não inspecionados.
+
+## Auditoria incremental das publicações
+
+**2.0.4 — 03/12/2026, Release, NeoForge 1.21.1.** [CF 10022011](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10022011), `create_new_furnitures-2.0.4.jar`.
+
+- Moinhos de vento de fazenda de instalação multibloco em 11 variantes de madeira descascada: torre reticulada, fundações de pedra, eixo rotacional vertical e cabeça móvel. Geram rotação Create pela saída única na face traseira da base/cauda; capacidade de stress aumenta com altura e não depende do clima. Nove rotores com caudas correspondentes. Wrench aumenta/diminui a torre até 24 blocos, alterna rotor e orienta saída; sneak+wrench na base recolhe o conjunto. Torre incorporada à malha de chunks; eixo e rotor usam Flywheel, com fallback. Não inventar SU/RPM exatos, IDs ou receitas.
+- Escoras de madeira conectam duas faces em qualquer ângulo, alcance de até 16 blocos; seleção em dois cliques e prévia de contorno Create. Wrench alterna três geometrias (quadrada, quadrada grossa, duas tábuas); 11 madeiras, múltiplas escoras por âncora.
+- Itens recebem descrições Create via Shift e cenas Ponder via W: moinhos, escoras, postes, assentos, mesas, lojas e kits de pontes.
+- Pontes passam da reconstrução por vértice a cada frame para malhas de chunks, reconstruídas em alterações; distância de render limitada pela visão do servidor, culling por seção. Correção específica de curvas/rampas em seções de ar no Sodium e tratamento como terreno com sombras no Iris. Melhorias anunciadas pelo autor, sem benchmark local.
+
+**2.0.5 — 04/12/2026, Release, NeoForge 1.21.1.** [CF 10044462](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10044462).
+
+- Corrige conflito de serialização de dados em curvas Create com Steam 'n' Rails: os dados de ponte eram omitidos no salvamento e na transmissão ao cliente. Pontes retas não afetadas. Pontes curvas anteriormente colocadas nessa condição não foram salvas e devem ser recolocadas após atualização. Não presumir recuperação automática.
+- Nenhuma mudança adicional de conteúdo ou receita anunciada nessa nota. Não inferir detalhes internos ou versão mínima de Steam 'n' Rails.
+
+O [catálogo oficial com alphas](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/all?page=1&pageSize=20&showAlphaFiles=show&sortBy=dateCreated&sortOrder=desc) confirma a sequência publicada 2.0.2, 2.0.4, 2.0.5; não foi identificada distribuição independente 2.0.3. A lacuna histórica do changelog 2.0.2 foi resolvida na revisão de 07/12 preservada abaixo: lojas configuráveis com Stock Keeper/price tag, Cash Register ao lado de Stock Ticker, postes, receitas e aba criativa. O registro anterior de indisponibilidade da ficha 2.0.5 está superado por esta consulta.
+
+## Matriz de verificação proposta (não executada)
+
+- Moinhos: montagem/desmontagem, rotação, altura, saída, contabilização de stress e recolhimento único; avaliar equilíbrio com geração cinética já disponível no pack.
+- Escoras: faces/alcance, múltiplas âncoras, desmontagem e persistência.
+- Pontes: retas, curvas, S e rampas; Steam 'n' Rails presente/ausente; recolocação de curvas perdidas, save/reload, servidor dedicado, sincronização e chunk unload.
+- Render: Sodium, Iris, Flywheel ligado/desligado; sombras e seções vazias, distância de render e rebuild.
+- Regressão de lojas, assentos, mesas, postes, receitas e Ponder; backup de mundo e compatibilidade de IDs históricos.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos. Os estados e versões anteriores, inclusive a indisponibilidade de fichas e as conclusões antigas, não substituem os campos vigentes acima.
+
+## Registro anterior — Create : New Furnitures — 2.0.2
 
 ## Reavaliação incremental — 07/12/2026 (alvo pendente de confirmação oficial)
 
