@@ -1,5 +1,10 @@
 # More Relics — versão 1.8.0 (atualização declarada em 22/11/2026)
 
+## Revalidação — 07/12/2026
+
+[Catálogo oficial](https://www.curseforge.com/minecraft/mc-mods/more-relics/files/all) mantém 1.8.0 Release de 21/11/2026 para NeoForge 1.21.1, `morerelics-1.8.0-1.21.1.jar` (CF 9735896). Intervalo incremental vazio. Relics #474 já consta 0.12.13; histórico informa que More Relics 1.8.0 regular foi anunciada para a linha não-Beta 0.10.7.8. Não afirmar compatibilidade com 0.12.13 por comparação numérica; ABI/metadata/QA pendentes, sem bloquear a revalidação. JAR e posição #408 mantidos.
+
+
 > **Estado vigente do índice — 22/11/2026:** atualização **declarada pelo usuário** para `1.8.0` (`morerelics-1.8.0-1.21.1.jar`). Evidência de versão/filename: [CurseForge, file 9735896](https://www.curseforge.com/minecraft/mc-mods/more-relics/files/9735896). Posição física original preservada. O JAR atual não foi inspecionado localmente.
 
 > **Dependências e segurança:** A 1.8.0 regular declara Relics não-Beta; o último snapshot do índice registra Relics 0.12.8 e sua atualização documental ocorrerá em outro lote. Registrar como diferença interlotes, sem afirmar compatibilidade de runtime. Novidades: Homesick (End Cities), Homeward por evolução, tentativa de equipar em Curios, Charred 45s/8 stacks, loot configurável, Axolotl Cream e Twin Fangs. Este registro não significa que a combinação inteira do pack tenha sido testada. **Seções antigas com 'instalado 1.x' referem-se à baseline histórica anterior ao pedido atual.**

@@ -1,4 +1,28 @@
-# Amendments — 1.21-2.3.2
+# Amendments — 1.21-2.3.5
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Amendments
+- **Arquivo JAR instalado (declarado):** `amendments-1.21-2.3.5-neoforge.jar`
+- **Versão instalada declarada:** `1.21-2.3.5` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #026.
+- **Categoria CurseForge / pasta:** Cosmetic + Utility & QoL.
+- **Atualização/Status:** 1.21-2.3.2 → 1.21-2.3.5.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/amendments/files/10047749).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+[2.3.3](https://www.curseforge.com/minecraft/mc-mods/amendments/files/9957131), 01/12: partícula de tocha segurada usa textura própria da partícula; opção para suprimir aviso experimental. [2.3.4](https://www.curseforge.com/minecraft/mc-mods/amendments/files/9967262), 02/12: compatibilidade de features da hotbar melhorada e novas configs, chaves não enumeradas. 2.3.5, 05/12: partícula de coloração com dye, correções menores não individualizadas. Três arquivos NeoForge 1.21.1. Moonlight #407 1.21.1-3.9.0 documental, aguarda item 23; novo mínimo desconhecido. Testar render, hotbar/resource packs, dye e Moonlight.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Amendments — 1.21-2.3.2
 
 ## Propriedades vigentes — 01/12/2026
 

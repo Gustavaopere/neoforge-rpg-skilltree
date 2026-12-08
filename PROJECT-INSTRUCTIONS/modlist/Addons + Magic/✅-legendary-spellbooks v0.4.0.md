@@ -1,4 +1,28 @@
-# Legendary Spellbooks
+# Legendary Spellbooks — 0.4.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Legendary Spellbooks
+- **Arquivo JAR instalado (declarado):** `legendary_spellbooks-neo-1.21.1-0.4.0.jar`
+- **Versão instalada declarada:** `0.4.0` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #372.
+- **Categoria CurseForge / pasta:** Addons + Magic.
+- **Atualização/Status:** 0.3.2 → 0.4.0.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/legendary-spellbooks/files/10053502).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+05/12/2026: única publicação posterior identificada para NeoForge 1.21.1; 0.4.1 e 0.3.2-hotfix Forge 1.20.1 não são alvos. Common config, loot nas estruturas Space Station e Cloudy Temple, tag de damage type `legendary_spellbooks:annihilation_magic`. Remove iframe de SentinelSaturation, muda tipo de dano Annihilation, chance de Stormbound Grimoire 50→100%, Spell Power em Oblivionmancer armor, tag `irons_spellbooks:insribed_rune` (grafia do autor, binário não confirmado) para Annihilation Rune; tooltip Annihilators Protocol reflete chance de esquiva. Ícones/texturas/traduções revistos. Corrige partículas de Riptide Trident/Burning Dash/Volt Strike e afins, esquiva do protocolo, ícones nulos Ambush Thorns/Annihilation Resonance. Dependências Iron's Spells e Legendary Monsters; mínimos novos desconhecidos. Testar loot, dano, invulnerabilidade, esquiva, stacking, spells, summons e multiplayer.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Legendary Spellbooks
 
 ## Propriedades do registro
 

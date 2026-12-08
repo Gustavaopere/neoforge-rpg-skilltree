@@ -1,4 +1,28 @@
-# Create: Metalwork — versão 3.0.0 (atualização declarada em 22/11/2026)
+# Create: Metalwork — 3.2.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create: Metalwork
+- **Arquivo JAR instalado (declarado):** `createmetalwork-neoforge-1.21.1-3.2.0.jar`
+- **Versão instalada declarada:** `3.2.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #195.
+- **Categoria CurseForge / pasta:** Automation + Create + Energy, Fluid, and Item Transport + Processing.
+- **Atualização/Status:** 3.0.0 → 3.2.0.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-metalwork/files/9978508).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+**3.1.0 — 20/11/2026**, [CF 9723701](https://www.curseforge.com/minecraft/mc-mods/create-metalwork/files/9723701): logs de entradas de config omitidas e condições default (`@always` registra incondicionalmente); fusão de minério triturado 90→180 mB, rendimento das ligas dobrado, Simple Ore Doubling ampliado, compactação aquecida direta para lingote ou moagem em dois pós, lavagem e subprodutos ampliados, ancient debris triturável. Escórias TFMG/Metallurgy/Simple Ore Doubling compartilham tags; amplia processamento químico, centrífuga, aço e fusão nos respectivos addons. Compatibilidades de fluidos/poeiras ampliadas; remove crushed_raw_tungsten próprio ao excluir entrada antiga da config. Corrige recipes ausentes BetterX/Mythic Metals, duplicação vat/ore hammer, redundância, calor, tags e casting de aeternium. **3.2.0 — 02/12/2026**: integra Create Propulsion, Enderscape, Eternal Starlight, Galosphere e Oreganized; derivados de netherite scrap passam a ancient scrap, migração automática anunciada de itens/config; revisa texturas e cadeias de recipes, corrige coexistência de lithium dust com Mekanism. Autor recomenda regenerar listas `fluid`/`item` em `createmetalwork-common.toml` para incorporar novidades: não realizar automaticamente, preservar overrides. Dependência Create e addons condicionais; ranges não inspecionados. Não implica instalação de Mekanism/TFMG. QA de balanço, loops, tags, automação e migração pendente.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Create: Metalwork — versão 3.0.0 (atualização declarada em 22/11/2026)
 
 > **Estado vigente do índice — 22/11/2026:** atualização **declarada pelo usuário** para `3.0.0` (`createmetalwork-neoforge-1.21.1-3.0.0.jar`). Evidência de versão/filename: [CurseForge, file 8995820](https://www.curseforge.com/minecraft/mc-mods/create-metalwork/files/8995820). Posição física original preservada. O JAR atual não foi inspecionado localmente.
 

@@ -1,4 +1,28 @@
-# Sophisticated Core — 1.5.44
+# Sophisticated Core — 1.5.46
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Sophisticated Core
+- **Arquivo JAR instalado (declarado):** `sophisticatedcore-1.21.1-1.5.46.2518.jar`
+- **Versão instalada declarada:** `1.5.46` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #518.
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** 1.5.44 → 1.5.46.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/all?page=1&version=1.21.1).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+Catálogo oficial filtrado confirma 1.5.45.2513 (06/12) e 1.5.46.2518 (07/12), NeoForge 1.21.1. [Linha upstream](https://github.com/P3pp3rF1y/SophisticatedCore/commits/1.21.x/): [89a2dd5](https://github.com/P3pp3rF1y/SophisticatedCore/commit/89a2dd5e915246ccf592e5cb37ce563f66caa3c7) acrescenta displays de recipes com alternância de ingredientes/resultados; [a462ea9](https://github.com/P3pp3rF1y/SophisticatedCore/commit/a462ea994b407b3d06dedc54b406d75b33410fc0) corrige entradas repetidas no tooltip JEI. Associação cronológica aos builds .45/.46 plausível, pin binário individual não demonstrado; ficha CF 10109396 inacessível. Versão base 1.5.46 e build 2518 no filename; metadata não relida. Backpacks, Storage e integrações aguardam seus lotes; testar viewers, armazenamento e multiplayer.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Sophisticated Core — 1.5.44
 
 ## Propriedades vigentes — 01/12/2026
 
