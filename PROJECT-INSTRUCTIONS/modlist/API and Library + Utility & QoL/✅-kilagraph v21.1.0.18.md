@@ -1,22 +1,22 @@
 # KilaGraph — 21.1.0.18
 
-## Propriedades vigentes — 07/12/2026
+## Propriedades vigentes — 08/12/2026
 
 - **Mod:** KilaGraph
-- **Arquivo JAR instalado (declarado):** Não verificado (catálogo CF .18)
+- **Arquivo JAR instalado (declarado):** `kilagraph-neoforge-1.21.1-21.1.0.18.jar` — confirmado no [log oficial de publicação](https://github.com/Low-Drag-MC/KilaGraph/actions/runs/47604460502/job/145941912035).
 - **Versão instalada declarada:** `21.1.0.18` — Beta, Minecraft 1.21.1 / NeoForge.
 - **Ordem física histórica:** #357.
 - **Categoria CurseForge / pasta:** API and Library + Utility & QoL (estrutura existente preservada).
-- **Atualização/Status:** 21.1.0.17 → 21.1.0.18; sincronização parcial, filename pendente.
+- **Atualização/Status:** 21.1.0.17 → 21.1.0.18; sincronização da versão e do basename concluída.
 - **Estado no pack:** instalação declarada pelo usuário; sem inspeção local.
-- **Estado da pesquisa:** evidências e lacunas abaixo; sem homologação runtime.
+- **Estado da pesquisa:** publicação, basename e changelog confirmados; ficha individual CF não recuperada, sem homologação runtime.
 - **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências interlotes não bloqueiam sincronização.
 - **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kilagraph/files/all).
 - **Procedência:** declaração do usuário e evidência publicada; metadata/hash local não relidos.
 
 ## Auditoria incremental e contrato vigente
 
-06/12/2026: catálogo oficial confirma .18 Beta NeoForge 1.21.1, posterior à .17 de 26/11. Ficha individual e nome exato do arquivo não recuperados; não inventar basename. [Source versionado .18](https://github.com/Low-Drag-MC/KilaGraph/blob/2a4f37496a0bbb0eba39b14d3fd199062a5f80bf/CHANGELOG.md) confirma hooks para ocultar linhas de configurações fixadas pelo host, posição clip default configurável, declaração de Sampler1/Sampler2 e direções de luz no Mix Light, limpeza de slot exec quando saída null. [gradle.properties](https://github.com/Low-Drag-MC/KilaGraph/blob/2a4f37496a0bbb0eba39b14d3fd199062a5f80bf/gradle.properties) declara NeoForge >=21.1.217 e LDLib2 >=2.2.33 (build 2.2.41); LDLib #370 2.2.49 e [Photon #442 2.2.12](https://www.curseforge.com/minecraft/mc-mods/photon/files/10077595) anuncia KilaGraph .18. Entrada top-level #357 existente preservada, distinta de JarJar; alinhamento numérico não prova resolução de classes. Testar graph execution, slots null, shader compile, render e integração Photon. Filename pendente.
+06/12/2026: catálogo oficial confirma .18 Beta NeoForge 1.21.1, posterior à .17 de 26/11. O [job oficial de publicação de 06/12/2026](https://github.com/Low-Drag-MC/KilaGraph/actions/runs/47604460502/job/145941912035), no commit 2a4f37496a0bbb0eba39b14d3fd199062a5f80bf, lista explicitamente `kilagraph-neoforge-1.21.1-21.1.0.18.jar` (2.429.932 bytes), separado do sources.jar (1.495.376 bytes). Às 03:49:09 UTC o log confirma envio bem-sucedido dos assets a CurseForge e Modrinth, beta 21.1.0.18. O workflow vincula os projetos 1579792 e zZO0N3W6 e alvo NeoForge 1.21.1. A ficha individual/ID CF continua inacessível, mas o nome do artefato efetivamente publicado foi verificado diretamente na fonte primária, não inferido por padrão. Não foi inspecionado o JAR local. [Source versionado .18](https://github.com/Low-Drag-MC/KilaGraph/blob/2a4f37496a0bbb0eba39b14d3fd199062a5f80bf/CHANGELOG.md) confirma hooks para ocultar linhas de configurações fixadas pelo host, posição clip default configurável, declaração de Sampler1/Sampler2 e direções de luz no Mix Light, limpeza de slot exec quando saída null. [gradle.properties](https://github.com/Low-Drag-MC/KilaGraph/blob/2a4f37496a0bbb0eba39b14d3fd199062a5f80bf/gradle.properties) declara NeoForge >=21.1.217 e LDLib2 >=2.2.33 (build 2.2.41); LDLib #370 2.2.49 e [Photon #442 2.2.12](https://www.curseforge.com/minecraft/mc-mods/photon/files/10077595) anuncia KilaGraph .18. Entrada top-level #357 existente preservada, distinta de JarJar; alinhamento numérico não prova resolução de classes. Testar graph execution, slots null, shader compile, render e integração Photon. Pendência de basename encerrada por log de publicação oficial; runtime e hash local não verificados.
 
 ## Histórico documental preservado
 

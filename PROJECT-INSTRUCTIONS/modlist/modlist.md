@@ -1,3 +1,7 @@
+## Reconciliação documental — 08/12/2026 (item 28)
+
+- #357 KilaGraph: 21.1.0.18 Beta mantida; basename `kilagraph-neoforge-1.21.1-21.1.0.18.jar` confirmado no [job oficial de publicação](https://github.com/Low-Drag-MC/KilaGraph/actions/runs/47604460502/job/145941912035) com envio bem-sucedido a CurseForge/Modrinth, catálogo oficial confirma alvo. [Dossier](API%20and%20Library%20%2B%20Utility%20%26%20QoL/%E2%9C%85-kilagraph%20v21.1.0.18.md). Pendência de filename encerrada; sem inspeção local ou QA.
+
 ## Sincronização documental — 08/12/2026 (itens 51–53, 55)
 
 - #344 IronSable (Create Aeronautics): 1.2.0 → [1.3.0](https://www.curseforge.com/minecraft/mc-mods/ironsable/files/10121167). [Dossier](Addons%20%2B%20Magic/%E2%9C%85-ironsable%20v1.3.0.md). Alvo e basename confirmados na ficha oficial indexada; abertura integral da ficha falhou. Auditoria incremental parcial, lacunas 1.2.2/1.3.0 explícitas.
@@ -1365,7 +1369,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 354 | Just Enough Breeding (JEBr) | `justenoughbreeding-neoforge-1.21.1-3.2.1.jar` | `3.2.1` | `Addons + Map and Information + Mobs + Utility & QoL` | 25/09/2026 - 02:10 |
 | 355 | Just Enough Professions (JEP) | `JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar` | `4.0.5` | `Addons + Map and Information + Utility & QoL` | 25/09/2026 - 02:10 |
 | 356 | Just Enough Resources (JER) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar` | `1.6.0.17` | `Addons + Biomes + Map and Information + Mobs + Ores and Resources` | 21/11/2026 - 12:52 |
-| 357 | KilaGraph | Não verificado (catálogo CF .18) | `21.1.0.18` Beta (instalação declarada; metadata não relida; filename pendente) | `API and Library + Utility & QoL` | 07/12/2026 - 22:54 |
+| 357 | KilaGraph | `kilagraph-neoforge-1.21.1-21.1.0.18.jar` | `21.1.0.18` Beta (instalação declarada; metadata não relida; basename confirmado no log oficial) | `API and Library + Utility & QoL` | 08/12/2026 - 19:10 |
 | 358 | Kiwi 🥝 (Neo/Forge) | `Kiwi-1.21.1-NeoForge-15.8.9.jar` | `15.8.9` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 21:39 |
 | 359 | Knight Lib | `knightlib-neoforge-1.21.1-2.1.1.jar` | `2.1.1` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 23:53 |
 | 360 | Konkrete | `konkrete_neoforge_1.9.9_MC_1.21.jar` | `1.9.9` | `API and Library` | 25/09/2026 - 02:11 |
