@@ -1,4 +1,28 @@
-# Moonlight Lib — 1.21.1-3.9.0
+# Moonlight Lib — 1.21.1-3.9.3
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Moonlight Lib
+- **Arquivo JAR instalado (declarado):** `moonlight-1.21.1-3.9.3-neoforge.jar`
+- **Versão instalada declarada:** `1.21.1-3.9.3` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #407.
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** 1.21.1-3.9.0 → 1.21.1-3.9.3.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** publicações e deltas verificáveis registrados; limites explícitos; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selene/files/10089577).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+[3.9.2, 02/12/2026](https://www.curseforge.com/minecraft/mc-mods/selene/files/9960768): hotfix para crash recente exclusivo de servidor, subsistema não especificado pelo autor. [3.9.3, 06/12/2026](https://www.curseforge.com/minecraft/mc-mods/selene/files/10089577): amplia API de client item extensions e ajusta detecção de tipos de madeira e folhas. Catálogo 1.21.1 mostra .0→.2→.3; .1 não identificada como publicação NeoForge independente. Amendments #026 1.21-2.3.5 agora acompanhado de Moonlight 3.9.3, mínimo exato não demonstrado. Testar reload, extensão client-side, detecção de madeiras/folhas de mods, Supplementaries/Every Compat e startup dedicated server.
+
+## Histórico documental preservado
+
+> Registros anteriores à atualização de 07/12/2026; prevalece o estado vigente acima.
+
+## Registro anterior — Moonlight Lib — 1.21.1-3.9.0
 
 ## Propriedades vigentes — 01/12/2026
 

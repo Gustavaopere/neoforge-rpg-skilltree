@@ -1,5 +1,10 @@
 # Create : New Furnitures — 2.0.2
 
+## Reavaliação incremental — 07/12/2026 (alvo pendente de confirmação oficial)
+
+O [arquivo oficial 2.0.2, CF 9819514](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/9819514) recuperado confirma adição de lojas (Wooden Crate, Cardboard Crate, Stepped Stall) configuráveis com Stock Keeper/price tag, Cash Register junto a Stock Ticker, postes em todas as madeiras, recipes e reposicionamento da aba criativa. Evidência nova fecha lacuna do patch anterior. A atualização solicitada pelo usuário implica publicação posterior: [manifestos secundários NeoForge 1.21.1](https://modpacks.ch/modpacks/895864/delta-s-just-give-me-features) registram `create_new_furnitures-2.0.5.jar`, CF 10044462; [guia de terceiros](https://create-france.com/en/wiki/create-new-furnitures-guide) documenta 2.0.4. A ficha [CF 10044462](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10044462) e a lista atualizada não foram acessíveis; sequência 2.0.3–2.0.5, canal e versão-alvo mais recente não confirmados em fonte oficial. Não declarar 2.0.2 como instalação atual verificada nem promover 2.0.5 sem confirmar o projeto/arquivo oficial. Baseline documental 2.0.2 preservada, alvo candidato 2.0.5; item permanece na fila. Risco de migração de saves 1.x→2.x permanece conforme alerta do autor. Não realizar testes ou alterar configs.
+
+
 ## Propriedades vigentes — 27/11/2026
 
 - **Mod:** Create : New Furnitures

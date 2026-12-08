@@ -1,4 +1,28 @@
-# Reliquified L_Ender's Cataclysm — New Relics Fix
+# Reliquified L_Ender 's Cataclysm new relics fix — 1.1.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Reliquified L_Ender 's Cataclysm new relics fix
+- **Arquivo JAR instalado (declarado):** `reliquified-lenders-cataclysm-new-relics-fix-1.1.0.jar`
+- **Versão instalada declarada:** `1.1.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #475.
+- **Categoria CurseForge / pasta:** Addons + Bug Fixes + Server Utility.
+- **Atualização/Status:** 1.0.2 → 1.1.0.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** publicações e deltas verificáveis registrados; limites explícitos; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliquified-l-ender-s-cataclysm-new-relics-fix/files/9954702).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+[1.0.3, 21/09/2026](https://www.curseforge.com/minecraft/mc-mods/reliquified-l-ender-s-cataclysm-new-relics-fix/files/8936348): reabilita Pursuit do Scouring Eye após uso inicial; Void Cloak passa a resgatar portador para última posição segura ou spawn do Overworld, visando corrigir queda interminável no void. [1.1.0, 01/12/2026](https://www.curseforge.com/minecraft/mc-mods/reliquified-l-ender-s-cataclysm-new-relics-fix/files/9954702): bridge da progressão de habilidades legadas e atributos de movimento para Relics 0.12.13; autor relata verificador de bytecode e startup do seu modpack aprovados, não se trata de QA deste repositório. Catálogo antigo exibe .3 como último; página .1.0 mais recente confirma nova release; outras intermediárias não localizadas. Relics #474 0.12.13 no índice e Reliquified L_Ender's Cataclysm #479 0.1.1, requisito alvo documentalmente alinhado. Testar progression/movement, Pursuit, Void Cloak, dimensão, persistência e server authority.
+
+## Histórico documental preservado
+
+> Registros anteriores à atualização de 07/12/2026; prevalece o estado vigente acima.
+
+## Registro anterior — Reliquified L_Ender's Cataclysm — New Relics Fix
 
 > **Autoridade física atual — 27/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física **#475**: JAR `reliquified-lenders-cataclysm-new-relics-fix-1.0.2.jar`, mod id `reliquified_lenders_cataclysm_new_relics_fix`, runtime `1.0.2`, SHA-1 `9d4710e665ec74af917bb9f5f819154ca9f74ca0`. Relics `0.12.8`, Curios `9.5.1+1.21.1`, OctoLib `0.6.2`, L_Ender's Cataclysm `3.33` e Reliquified L_Ender's Cataclysm `0.1.1` permanecem presentes.
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1

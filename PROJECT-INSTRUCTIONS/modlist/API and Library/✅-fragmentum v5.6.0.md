@@ -1,4 +1,28 @@
-# Fragmentum 🧩 NeoForge — 5.5.0
+# Fragmentum 🧩 NeoForge — 5.6.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Fragmentum 🧩 NeoForge
+- **Arquivo JAR instalado (declarado):** `fragmentum-5.6.0-1.21.1-neoforge.jar`
+- **Versão instalada declarada:** `5.6.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #287.
+- **Categoria CurseForge / pasta:** API and Library.
+- **Atualização/Status:** 5.5.0 → 5.6.0.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** publicações e deltas verificáveis registrados; limites explícitos; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fragmentum-neoforge/files/10076951).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+06/12/2026, release NeoForge 1.21.1. Changelog cumulativo distingue 5.6.0 da 5.5.0: nova Entity Attribute Modification API, corrige retenção do servidor na memória após shutdown; correção de registro AT indicada para Forge não deve ser atribuída automaticamente à build NeoForge. Mantida variante principal (não Lite) conforme JAR anterior, sem criar entradas para bibliotecas embarcadas. Loot Journal #379 6.2.2 demanda Fragmentum 5.0.0 segundo histórico; valor numérico atendido, ABI/faixa real não comprovadas. Testar modificadores de atributos, ciclo de servidor/GC, reload e consumers.
+
+## Histórico documental preservado
+
+> Registros anteriores à atualização de 07/12/2026; prevalece o estado vigente acima.
+
+## Registro anterior — Fragmentum 🧩 NeoForge — 5.5.0
 
 ## Propriedades vigentes — 01/12/2026
 

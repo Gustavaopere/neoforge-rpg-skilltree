@@ -1,4 +1,28 @@
-# Create:LazyTick — 2.7.34-6.0.10
+# Create:LazyTick — 2.7.36-6.0.10
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create:LazyTick
+- **Arquivo JAR instalado (declarado):** `CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar`
+- **Versão instalada declarada:** `2.7.36-6.0.10` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #191.
+- **Categoria CurseForge / pasta:** Addons + Bug Fixes + Create.
+- **Atualização/Status:** 2.7.34-6.0.10 → 2.7.36-6.0.10.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** publicações e deltas verificáveis registrados; limites explícitos; sem homologação de runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não bloqueiam sincronização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-lazytick/files/10085140).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+[2.7.35, 02/12/2026](https://www.curseforge.com/minecraft/mc-mods/create-lazytick/files/9965412): valida Lazy Tick Clock no servidor, reduz polling de chutes sobre baús, barris e Sophisticated Backpacks colocadas e vazias sem desacelerar transferências contínuas; suporte Fabric 1.19.2 e fix de cache Spout específicos Fabric não são mudança NeoForge comprovada. [2.7.36, 06/12/2026](https://www.curseforge.com/minecraft/mc-mods/create-lazytick/files/10085140): configura atrasos mínimos de dynamic funnels e saídas de saw bloqueadas, intervalo de retry de pull falho em chute (#51), corrige travamento de mechanical saw lenta quando a saída está bloqueada. Selecionados artefatos explicitamente NeoForge 1.21.1 e Create 6.0.10; não usar variantes Fabric/Forge 1.20.1. Create #116 6.0.10; Backpacks aguarda item 37. Chaves/defaults das configs não publicados na nota; não inventar. Testar throughput e idle polling, validação server-side e desbloqueio de saw/funnel/chute.
+
+## Histórico documental preservado
+
+> Registros anteriores à atualização de 07/12/2026; prevalece o estado vigente acima.
+
+## Registro anterior — Create:LazyTick — 2.7.34-6.0.10
 
 ## Propriedades vigentes — 01/12/2026
 
