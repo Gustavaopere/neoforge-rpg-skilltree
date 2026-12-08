@@ -1,3 +1,12 @@
+## Sincronização documental — 08/12/2026 (itens 51–53, 55)
+
+- #344 IronSable (Create Aeronautics): 1.2.0 → [1.3.0](https://www.curseforge.com/minecraft/mc-mods/ironsable/files/10121167). [Dossier](Addons%20%2B%20Magic/%E2%9C%85-ironsable%20v1.3.0.md). Alvo e basename confirmados na ficha oficial indexada; abertura integral da ficha falhou. Auditoria incremental parcial, lacunas 1.2.2/1.3.0 explícitas.
+- #293 FTB XMod Compat: 21.1.11 → [21.1.15](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/10118842). [Dossier](API%20and%20Library/%E2%9C%85-ftb-xmod-compat%20v21.1.15.md). Cadeia .12–.15 documentada em changelog oficial upstream; basename .15 corroborado por histórico secundário de CF; ficha NeoForge individual inacessível.
+- #369 LambDynamicLights: 4.8.11+1.21.1 → [4.8.12+1.21.1](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights/files/all?page=1&pageSize=20&version=1.21.1). [Dossier](Adventure%20and%20RPG%20%2B%20Cosmetic/%E2%9C%85-lambdynamiclights%20v4.8.12%2B1.21.1.md). Catálogo oficial e changelog upstream confirmam versão e delta; basename e file ID corroborados por fontes secundárias, sem inspeção local.
+- #347 Jade: 15.10.6+neoforge permanece a última publicação identificada da linha, [CF 8591319](https://www.curseforge.com/minecraft/mc-mods/jade/files/8591319); dossier revalidado sem renomeação.
+
+Instalação declarada; sem leitura local nem QA. Categorias preexistentes preservadas. Pendências: Fusion sem selo; New Furnitures 2.0.5 sem publicação primária recuperável; KilaGraph .18 sem filename exato. IronSable versão sincronizada com lacunas de changelog. Busca global de links não certificada.
+
 ## Sincronização documental — 08/12/2026 (itens 39, 46–50)
 
 - #241 Easy NPC: Config UI: 7.22.2 mantida; CF file ID 10066329 corroborado por manifesto secundário, ficha individual ainda inacessível; versão sincronizada, auditoria granular parcial.
@@ -1293,7 +1302,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 290 | FTB Quests (NeoForge) | `ftb-quests-neoforge-2101.1.40.jar` | `2101.1.40` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library + Map and Information + Server Utility` | 07/12/2026 - 22:54 |
 | 291 | FTB Teams (NeoForge) | `ftb-teams-neoforge-2101.1.11.jar` | `2101.1.11` | `API and Library` | 01/12/2026 - 15:48 |
 | 292 | FTB Ultimine (NeoForge) | `ftb-ultimine-neoforge-2101.1.15.jar` | `2101.1.15` | `Armor, Tools, and Weapons + Server Utility` | 24/09/2026 - 19:05 |
-| 293 | FTB XMod Compat | `ftb-xmod-compat-neoforge-21.1.11.jar` | `21.1.11` | `API and Library` | 17/11/2026 - 17:33 |
+| 293 | FTB XMod Compat | `ftb-xmod-compat-neoforge-21.1.15.jar` | `21.1.15` Release (instalação declarada; metadata não relida; basename corroborado por fonte secundária) | `API and Library` | 08/12/2026 - 18:33 |
 | 294 | Fusion (Connected Textures) | `fusion-1.3.15a-neoforge-mc1.21.1.jar` | `1.3.15+a` (metadata runtime); filename/release `1.3.15a` | `API and Library + Cosmetic` | 24/09/2026 - 19:05 |
 | 295 | Fancy World Animations | `fwa-1.21.1-neoforge-1.3.10.jar` | `1.3.10` Release (instalação declarada) | `Cosmetic` | 27/11/2026 - 15:17 |
 | 296 | Fzzy Config | `fzzy_config-0.7.7+1.21+neoforge.jar` | `0.7.7+1.21+neoforge` | `API and Library + Utility & QoL` | 20/11/2026 - 18:36 |
@@ -1343,10 +1352,10 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 340 | Iron's Gems 'n Jewelry | `irons_jewelry-1.21.1-2.0.2.jar` | `1.21.1-2.0.2` | `Adventure and RPG + Armor, Tools, and Weapons + Magic` | 24/09/2026 - 23:22 |
 | 341 | Iron's Lib | `irons_lib-1.21.1-2.4.0.jar` | `1.21.1-2.4.0` | `API and Library + Cosmetic` | 22/11/2026 - 07:43 |
 | 342 | Iron's Spells 'n Spellbooks | `irons_spellbooks-1.21.1-3.16.4.jar` | `1.21.1-3.16.4` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs + Structures` | 22/11/2026 - 07:42 |
-| 344 | IronSable | `ironsable-1.2.0.jar` | `1.2.0` | `Addons + Magic` | 18/11/2026 - 08:32 |
+| 344 | IronSable (Create Aeronautics) | `ironsable-1.3.0.jar` | `1.3.0` Release (instalação declarada; metadata não relida; changelogs .2.2/1.3.0 pendentes) | `Addons + Magic` | 08/12/2026 - 18:33 |
 | 345 | IronSable X Wind's Spellbooks | `ironsable-wind-1.0.0.jar` | `1.0.0` | `Magic` | 25/09/2026 - 01:24 |
 | 346 | Magic From The East | `iss_magicfromtheeast-1.1.5.jar` | `1.1.5` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic + World Gen` | 25/09/2026 - 01:24 |
-| 347 | Jade 🔍 | `Jade-1.21.1-NeoForge-15.10.6.jar` | `15.10.6+neoforge` | `Map and Information + Utility & QoL` | 25/09/2026 - 01:24 |
+| 347 | Jade 🔍 | `Jade-1.21.1-NeoForge-15.10.6.jar` | `15.10.6+neoforge` | `Map and Information + Utility & QoL` | 08/12/2026 - 18:33 |
 | 348 | Just Enough Effect Descriptions (JEED) | `jeed-1.21-2.3.2.jar` | `1.21-2.3.2` | `Addons + Map and Information` | 17/11/2026 - 18:54 |
 | 349 | Just Enough Items (JEI) | `jei-1.21.1-neoforge-19.76.1.484.jar` | `19.76.1.484` Beta (instalação declarada; metadata não relida) | `API and Library + Map and Information` | 01/12/2026 - 17:27 |
 | 350 | JinxedLib | `jinxedlib-neoforge-1.21.1-1.0.4.jar` | `1.0.4` | `API and Library + Server Utility + Utility & QoL` | 25/09/2026 - 01:25 |
@@ -1362,7 +1371,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 360 | Konkrete | `konkrete_neoforge_1.9.9_MC_1.21.jar` | `1.9.9` | `API and Library` | 25/09/2026 - 02:11 |
 | 361 | Kotlin for Forge | `kotlinforforge-5.12.0-all.jar` | `5.12.0` | `API and Library` | 22/11/2026 - 00:44 |
 | 368 | L_Ender's Cataclysm | `L_Ender's Cataclysm 1.21.1-3.33.jar` | `3.33` | `Adventure and RPG + Armor, Tools, and Weapons + Mobs + Structures` | 25/09/2026 - 10:34 |
-| 369 | LambDynamicLights | `lambdynamiclights-4.8.11+1.21.1.jar` | `4.8.11+1.21.1` | `Adventure and RPG + Cosmetic` | 25/09/2026 - 10:34 |
+| 369 | LambDynamicLights | `lambdynamiclights-4.8.12-1.21.1.jar` | `4.8.12+1.21.1` Release (instalação declarada; metadata não relida; basename corroborado por fonte secundária) | `Adventure and RPG + Cosmetic` | 08/12/2026 - 18:33 |
 | 370 | LDLib | `ldlib2-neoforge-1.21.1-2.2.49-all.jar` | `2.2.49` Release (instalação declarada; metadata não relida) | `API and Library + Utility & QoL` | 07/12/2026 - 22:29 |
 | 371 | Legendary Monsters | `legendary_monsters-2.2.2 MC 1.21.1.jar` | `2.2.2 (distribuição); metadata interna 1.21.1` | `Armor, Tools, and Weapons + Mobs + Structures` | 17/11/2026 - 18:47 |
 | 372 | Legendary Spellbooks | `legendary_spellbooks-neo-1.21.1-0.4.0.jar` | `0.4.0` Beta (instalação declarada; metadata não relida) | `Addons + Magic` | 07/12/2026 - 21:51 |
@@ -1938,7 +1947,7 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | 15 | CBC: Advanced technologies crash fix | [Abrir `.md`](./Addons%20%2B%20Create%20%2B%20Technology/%E2%9C%85-cbcat-fix%20v1.0.1.md) | `1.0.1` | 1.1.4 (15/10) | **AUDITORIA DOCUMENTAL 1.0.1→1.1.4 COMPLETA; CATEGORIA CORRIGIDA; QA FÍSICO SEPARADO** |
 | 16 | Vanilla Backport | [Abrir `.md`](./Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Biomes%20%2B%20Mobs%20%2B%20Ores%20and%20Resources%20%2B%20World%20Gen/%E2%9C%85-vanillabackport%20v1.1.7.10.md) | `1.1.7.10` | 1.2 (Release NeoForge 1.21.1, 18/10) | **AUDITORIA DOCUMENTAL; MIGRAÇÃO MAJOR E BRIDGES EXIGEM QA** |
 | 17 | Platform | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-platform%20v1.3.3.md) | `1.3.3` | 1.4 | **PENDENTE** |
-| 18 | FTB XMod Compat | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-ftb-xmod-compat%20v21.1.11.md) | `21.1.11` | 21.1.14 (Release NeoForge 1.21.1, 27/10) | **DOCUMENTAÇÃO REVISADA; UPGRADE BLOQUEADO: FTB Library 2101.1.38+** |
+| 18 | FTB XMod Compat | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-ftb-xmod-compat%20v21.1.15.md) | `21.1.11` | 21.1.14 (Release NeoForge 1.21.1, 27/10) | **DOCUMENTAÇÃO REVISADA; UPGRADE BLOQUEADO: FTB Library 2101.1.38+** |
 | 19 | Amendments | [Abrir `.md`](./Cosmetic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-amendments%20v1.21-2.3.5.md) | `1.21-2.1.10` | 2.2.0 | **PENDENTE** |
 | 20 | Alshanex's Familiars | [Abrir `.md`](./Addons%20%2B%20Magic%20%2B%20Mobs/%E2%9C%85-alshanexs-familiars%20v1.21.1_v5.1.md) | `1.21.1_v4.0.3` | 5.0 (Release NeoForge 1.21.1, 21/10) | **AUDITORIA DOCUMENTAL; BACKUP E FAMILIARSLIB EXIGIDOS** |
 | 21 | Create:Tracks+ | [Abrir `.md`](./Create/%E2%9C%85-create-tracks-plus%20v1.0.6b6.md) | `1.0.6b6` | Anunciado beta6; JAR publicado `tracks_plus-1.0.6b7.jar` (15/10) | **BLOQUEADO: ausência de changelog/diff b6→b7** |

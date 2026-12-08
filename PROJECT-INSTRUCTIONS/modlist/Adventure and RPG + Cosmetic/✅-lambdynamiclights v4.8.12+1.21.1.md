@@ -1,4 +1,28 @@
-# LambDynamicLights
+# LambDynamicLights — 4.8.12+1.21.1
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** LambDynamicLights
+- **Arquivo JAR instalado (declarado):** `lambdynamiclights-4.8.12-1.21.1.jar`
+- **Versão instalada declarada:** `4.8.12+1.21.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #369.
+- **Categoria CurseForge / pasta:** Adventure and RPG + Cosmetic (estrutura preexistente preservada).
+- **Atualização/Status:** 4.8.11+1.21.1 → 4.8.12+1.21.1.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Catálogo oficial e changelog upstream confirmam versão e delta; basename e file ID corroborados por fontes secundárias, sem inspeção local.
+- **Dependências / Compatibilidade/Riscos:** Sodium/Iris e Sable Dynamic Lights: integração dependente do perfil; mínimos novos e JarJar não relidos. Testar toggle de iluminação, stale sources, reativação, troca de dimensão, contraptions e performance; sem QA.
+- **Fonte:** [Publicação oficial](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights/files/all?page=1&pageSize=20&version=1.21.1).
+- **Procedência:** declaração do usuário e fontes indicadas; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+4.8.12 (07/12/2026): catálogo oficial confirma publicação para 1.21.1, multiloader; [changelog oficial](https://github.com/LambdAurora/LambDynamicLights/blob/26.3/CHANGELOG.md) registra backport da [correção #398](https://github.com/LambdAurora/LambDynamicLights/issues/398) para limpar fontes de luz corretamente ao desativar iluminação dinâmica. Mantém aviso EOL da linha 1.21; não significa ausência absoluta de backports futuros. O arquivo distribuído usa hífen antes de 1.21.1 conforme [manifesto](https://modpacks.ch/modpacks/1793159/create-squared?version=1.21.1) e [histórico CF](https://files.xmdhs.com/curseforge/history?id=393442&ver=1.21.1), enquanto versão identificada é 4.8.12+1.21.1; metadata runtime novo não lido. CF 10123501 não abriu individualmente. Não confundir iluminação visual com luz lógica do servidor.
+
+## Histórico documental preservado
+
+> O material abaixo é histórico; prevalecem os campos vigentes acima. Selo preexistente não constitui certificação integral de lacunas novas. Nenhum QA da nova versão realizado.
+
+## Registro anterior — LambDynamicLights
 
 ## Propriedades do registro
 

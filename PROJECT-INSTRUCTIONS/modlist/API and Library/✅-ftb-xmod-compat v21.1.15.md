@@ -1,4 +1,28 @@
-# FTB XMod Compat
+# FTB XMod Compat — 21.1.15
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** FTB XMod Compat
+- **Arquivo JAR instalado (declarado):** `ftb-xmod-compat-neoforge-21.1.15.jar`
+- **Versão instalada declarada:** `21.1.15` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #293.
+- **Categoria CurseForge / pasta:** API and Library (estrutura preexistente preservada).
+- **Atualização/Status:** 21.1.11 → 21.1.15.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Cadeia .12–.15 documentada em changelog oficial upstream; basename .15 corroborado por histórico secundário de CF; ficha NeoForge individual inacessível.
+- **Dependências / Compatibilidade/Riscos:** FTB Library #289 2101.1.41 satisfaz o mínimo explícito >=2101.1.38 da .14; pendência documental anterior encerrada. Mínimo novo de FTB Quests para .15 não extraído; #290 2101.1.40 registrado. SG Economy API >=1.1.0 se integração utilizada; presença não confirmada. KubeJS removido do índice vigente, integração histórica não ativa por mera existência no código. Validar JEI, tarefas de fluidos, rewards, currency, cliente/servidor.
+- **Fonte:** [Publicação oficial](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/10118842).
+- **Procedência:** declaração do usuário e fontes indicadas; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+21.1.12 (18/09, [CF 8909889](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/8909889)): API tipada JEI para busca de recipes, bookmarks pela API estável, fundo e clicks de recipes de quests, tarefas de fluidos como ingredientes fluidos. Preservação de quantidade/componentes ao abrir fluid recipes anunciada para Fabric apenas. 21.1.13 (20/10, [CF 9267870](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/9267870)): SG Economy API >=1.1.0, incompatível com releases anteriores. 21.1.14 (27/10, [CF 9344504](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/files/9344504)): adaptação obrigatória à FTB Library >=2101.1.38 após quebra da API de moeda. 21.1.15 (07/12): [changelog oficial upstream 1.21.1](https://github.com/FTBTeam/FTB-XMod-Compat/blob/1.21.1/main/CHANGELOG.md) confirma adaptação às adições de RecipeModHelper em FTB Quests e implementação de métodos JEI de display de receitas de fluidos. Publicação NeoForge CF 10118842 corroborada por [espelho do registro](https://bbsmc.net/mod/ftb-xmod-compat/version/10118842) e [histórico de arquivos](https://files.xmdhs.com/curseforge/history?id=889915&ver=1.21.1); não confundir com Fabric 10118843. Ficha CF NeoForge não abriu integralmente.
+
+## Histórico documental preservado
+
+> O material abaixo é histórico; prevalecem os campos vigentes acima. Selo preexistente não constitui certificação integral de lacunas novas. Nenhum QA da nova versão realizado.
+
+## Registro anterior — FTB XMod Compat
 
 ## Propriedades do registro
 

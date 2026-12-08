@@ -72,3 +72,8 @@ Jogadores podem ter configurações visuais distintas. Informações sensíveis 
 - **CurseForge/changelog:** file 8591319; fluid encoding e Create Aeronautics fix na 15.10.6; render-state fix na 15.10.5.
 - **Limite:** conteúdo exibido por cada addon depende de suas APIs/configs; não foi inventada uma lista universal de componentes.
 - **Runtime:** nenhum teste acima foi executado nesta catalogação.
+
+
+## Revalidação de publicação — 08/12/2026
+
+O [catálogo filtrado Minecraft 1.21.1](https://www.curseforge.com/minecraft/mc-mods/jade/files/all?page=1&version=1.21.1) e [arquivo NeoForge 8591319](https://www.curseforge.com/minecraft/mc-mods/jade/files/8591319) continuam identificando 15.10.6 (`Jade-1.21.1-NeoForge-15.10.6.jar`) como a publicação mais recente localizada para este alvo. Metadata histórica 15.10.6+neoforge preservada; nenhuma versão posterior aplicável localizada. Sem mudança de versão, renomeação ou novo QA. A confirmação do usuário mantém o inventário sincronizado.

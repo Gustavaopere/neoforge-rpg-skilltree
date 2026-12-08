@@ -1,4 +1,28 @@
-# IronSable
+# IronSable (Create Aeronautics) — 1.3.0
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** IronSable (Create Aeronautics)
+- **Arquivo JAR instalado (declarado):** `ironsable-1.3.0.jar`
+- **Versão instalada declarada:** `1.3.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #344.
+- **Categoria CurseForge / pasta:** Addons + Magic (estrutura preexistente preservada).
+- **Atualização/Status:** 1.2.0 → 1.3.0.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Alvo e basename confirmados na ficha oficial indexada; abertura integral da ficha falhou. Auditoria incremental parcial, lacunas 1.2.2/1.3.0 explícitas.
+- **Dependências / Compatibilidade/Riscos:** Iron's Spells 'n Spellbooks e Sable; mínimos históricos abaixo não extrapolados à 1.3.0. Wind's Spellbooks e Aeronautics são integrações a reconciliar. QA de registry de spells, Puppet Chain/Kinetic Barrier, forças, ownership, assembly e multiplayer pendente.
+- **Fonte:** [Publicação oficial](https://www.curseforge.com/minecraft/mc-mods/ironsable/files/10121167).
+- **Procedência:** declaração do usuário e fontes indicadas; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+1.2.1 (09/10/2026, [CF 9112778](https://www.curseforge.com/minecraft/mc-mods/ironsable/files/9112778)): Puppet Chain e correção de crash Kinetic Barrier conforme auditoria anterior. 1.2.2 (15/11/2026): catálogo oficial filtrado confirma publicação NeoForge 1.21.1, mas changelog granular não recuperado. 1.3.0 (07/12/2026, CF 10121167): ficha oficial indexada confirma Release, NeoForge 1.21.1, basename e projeto 1625528; [manifesto oficial FTB](https://www.curseforge.com/minecraft/modpacks/ftb-skies-2-aero/files/10131696) confirma troca .2.2→1.3.0. Notas completas das duas últimas releases não recuperadas; não presumir novos feitiços, números, IDs, comportamento ou compatibilidade. A contagem anterior de sete feitiços é histórica, não inventário vigente.
+
+## Histórico documental preservado
+
+> O material abaixo é histórico; prevalecem os campos vigentes acima. Selo preexistente não constitui certificação integral de lacunas novas. Nenhum QA da nova versão realizado.
+
+## Registro anterior — IronSable
 
 ## Propriedades do registro
 
