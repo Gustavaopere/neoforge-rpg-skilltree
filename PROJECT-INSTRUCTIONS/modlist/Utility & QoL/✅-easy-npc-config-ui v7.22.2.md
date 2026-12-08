@@ -9,7 +9,7 @@
 - **Categoria CurseForge / pasta:** Utility & QoL (estrutura preexistente mantida).
 - **Atualização/Status:** 7.20.0 → 7.22.2.
 - **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
-- **Estado da pesquisa:** Release oficial do autor no Modrinth confirma módulo NeoForge 1.21.1; nome exato corroborado pelo [manifesto de modpack no CurseForge](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953). Página individual CurseForge do JAR não recuperada; auditoria de releases disponíveis conforme changelog resumido, sem certificação integral do delta.
+- **Estado da pesquisa:** Release oficial do autor no Modrinth confirma módulo NeoForge 1.21.1; nome exato corroborado pelo [manifesto de modpack no CurseForge](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953). File ID 10066329 corroborado por manifesto secundário do pack; ficha individual CurseForge inacessível. Versão sincronizada, changelog compartilhado com ressalva de granularidade por módulo.
 - **Dependências / Compatibilidade/Riscos:** Core/Bundle 7.22.2 já sincronizados no índice; verificar instalação sem duplicidade e versões cliente/servidor; backup de NPCs antes de atualizar. Não bloquear sincronização documental por dependência em outro lote.
 - **Fonte:** [Publicação](https://modrinth.com/mod/easy-npc-config-ui/version/2dV9SxLU).
 - **Procedência:** declaração do usuário e fontes publicadas; sem hash/metadata local novo.
@@ -255,3 +255,8 @@ A sequência **distribuída para NeoForge 1.21.1** desde a baseline é `7.13.0 �
 **Complemento à linha 7.17:** changelog cumulativo 7.19/7.20 explicita suporte a limites de atributos ampliados com AttributeFix ou equivalente em cliente e servidor (armadura limitada a 100), chance de condições sem avaliação dupla e fallback de diálogos condicionais. Não inferir disponibilidade de AttributeFix sem inventário.
 
 **Gates:** backup de NPCs/saves; atualização coordenada Core/Config UI/Bundle, conferindo ausência de duplicidade de módulos e ABI/EME/loader por manifesto real; testar visibilidade individual, condições/scoreboards, projéteis/explosões, combat AI, boss bars/dimensões, presets/consumo, skins, ombro, permissões, persistência e multiplayer. Não atribuir todo o changelog a classes internas do UI. Nenhum JAR foi substituído ou testado. Auditoria documental das publicações concluída até 7.20.0; preservar nome e pasta físicos.
+
+
+## Reconciliação de proveniência — 08/12/2026
+
+O [manifesto reproduzido de MineField Mods](https://modpacks.ch/modpacks/333978/minefield-mods) e [manifesto oficial CurseForge do pack](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953) corroboram o basename NeoForge 1.21.1, `easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar`, e o primeiro registra CF file ID 10066329 e SHA-1 declarado a22c4a73af57e75e29fef7118d59ac82f4dcb050 (não recalculado). A [ficha individual](https://www.curseforge.com/minecraft/mc-mods/easy-npc-config-ui/files/10066329) permanece inacessível. Versão e distribuição do autor já confirmadas no Modrinth; o changelog compartilhado 7.21.0/7.22.2 consta acima. Nenhum artefato 7.22.0/.1 para este módulo foi confirmado. A sincronização de versão está persistida; granularidade por módulo e ficha individual seguem ressalvas, não impedem controle documental da versão. Não inferir QA.

@@ -1,4 +1,28 @@
-# FTB Library (NeoForge) — 2101.1.40 (instalação declarada em 22/11/2026)
+# FTB Library (NeoForge) — 2101.1.41
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** FTB Library (NeoForge)
+- **Arquivo JAR instalado (declarado):** `ftb-library-neoforge-2101.1.41.jar`
+- **Versão instalada declarada:** `2101.1.41` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #289.
+- **Categoria CurseForge / pasta:** API and Library (estrutura preexistente preservada).
+- **Atualização/Status:** 2101.1.40 → 2101.1.41.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Artefato e changelog oficiais CF, catálogo identifica .41 como sucessora de .40 para NeoForge 1.21.1.
+- **Dependências / Compatibilidade/Riscos:** FTB XMod Compat >=21.1.13 era requisito da linha anterior; confirmar mínimo da nova build, sem veto à atualização. Reconciliar item 52 e consumidores FTB, sem homologação ABI/runtime. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [Publicação oficial](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/10116940).
+- **Procedência:** declaração do usuário e fontes de publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+2101.1.41 (07/12/2026): reforma do motor de layout GUI, com implementações horizontal, vertical, flow, grid e stack, hints de flex, margens e limites de tamanho, dimensionamento top-down/bottom-up; mantenedor declara retrocompatibilidade com FTB Quests/Chunks. Comando /ftblibrary test_layout_screen somente em ambiente dev. F3+B debug funciona com modal aberto e mostra posição relativa e cor de debug; ConfirmationModal e métodos BaseScreen novos, modais de entrada exigem Escape/Close em vez de clique externo. Corrige tint e sync de PartIcon nine-slice, highlights atrás de modal e substituição de seleção em TextBox quando texto digitado coincide com começo da seleção. Testar layouts legados/novos, redimensionamento, focus, modais, tooltips, networking PartIcon, FTB Quests/Chunks.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — FTB Library (NeoForge) — 2101.1.40 (instalação declarada em 22/11/2026)
 
 > **Versão vigente declarada pelo usuário:** 2101.1.36 → **2101.1.40**, arquivo oficial `ftb-library-neoforge-2101.1.40.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/9650381)). O novo JAR local e seu metadata/SHA não foram inspecionados nesta sessão.
 

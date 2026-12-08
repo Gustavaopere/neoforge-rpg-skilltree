@@ -1,4 +1,28 @@
-# Sophisticated Storage — 1.6.24
+# Sophisticated Storage — 1.6.27
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** Sophisticated Storage
+- **Arquivo JAR instalado (declarado):** `sophisticatedstorage-1.21.1-1.6.27.2261.jar`
+- **Versão instalada declarada:** `1.6.27` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #519.
+- **Categoria CurseForge / pasta:** Storage (estrutura preexistente preservada).
+- **Atualização/Status:** 1.6.24 → 1.6.27.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Artefato, catálogo e notas oficiais CF recuperados; salto de versões documentado conforme publicações encontradas.
+- **Dependências / Compatibilidade/Riscos:** Sophisticated Core obrigatório; .24 tinha mínimo 1.5.44, não extrapolar à .27. Backpacks #516 3.26.25 já registrado, Storage Create Integration #520 0.1.25 historicamente exige Storage >=1.6.23; não confundir satisfação numérica com ABI. Validar contraptions, multiplayer e persistência. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [Publicação oficial](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/10094567).
+- **Procedência:** declaração do usuário e fontes de publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+1.6.27.2261 (06/12/2026): Decoration Table aceita tingimento e prévias do Sleeping Upgrade (integração com Backpacks); corrige crash de renderização de tanques em atualizações incompletas de contraption e desconexão de tanques durante assembly. Catálogo [CF](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage/files/all) salta de 1.6.24.2256 para 1.6.27.2261; nenhuma distribuição independente 1.6.25/.26 para NeoForge 1.21.1 identificada. Não inventar changelogs dessas numerações. Testar Decoration Table, tanque móvel e estático, assembly/disassembly, conservação de fluidos e linked storage.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Sophisticated Storage — 1.6.24
 
 ## Propriedades vigentes — 01/12/2026
 

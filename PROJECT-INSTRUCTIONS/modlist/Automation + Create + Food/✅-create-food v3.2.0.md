@@ -1,4 +1,28 @@
-# Create: Food — 3.1.0 (instalação declarada em 22/11/2026)
+# Create: Food — 3.2.0
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** Create: Food
+- **Arquivo JAR instalado (declarado):** `createfood-neoforge-1.21.1-3.2.0.jar`
+- **Versão instalada declarada:** `3.2.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #188.
+- **Categoria CurseForge / pasta:** Automation + Create + Food (estrutura preexistente preservada).
+- **Atualização/Status:** 3.1.0 → 3.2.0.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Artefato, catálogo e changelog CF oficiais, lista detalhada de recipes da wiki do autor. Nenhuma publicação entre 3.1.0 e 3.2.0 localizada para o alvo.
+- **Dependências / Compatibilidade/Riscos:** Create e Farmer's Delight, integrações opcionais presentes conforme pack; mínimos novos não extraídos. KubeJS removido do inventário vigente: referências históricas à integração não indicam instalação. Backup e revisão das recipes/IDs da linha 3.x; sem QA. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [Publicação oficial](https://www.curseforge.com/minecraft/mc-mods/create-food/files/9978409).
+- **Procedência:** declaração do usuário e fontes de publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+3.2.0 (02/12/2026): atualização das cadeias culinárias. [Wiki oficial Recipe Changelog](https://github.com/AverageAnime/create-food-multiloader/wiki/Recipe-Changelog#320): compactar queijo gera 1000 mB de whey; misturar cream cheese/liquid cheese gera 250 mB de whey. Trigo moído gera wheat_bran; cana compactada gera bagasse; cane_syrup→molasses rende 18 sugar, molasses→blackstrap_molasses 8 sugar. Sucos geram fruit_pomace (inclui cider/melon de Farmer's Respite); geleia aceita substituição de uma fruta por pomace, compactação 1 fruta + pomace + 2 sugar → 1000 mB. Pressing/rolling pin transforma cocoa_beans em cacao_nibs e cacao_husk; rolling pin processa trigo, cana e frutas. Ricotta aceita em cheesecake_filling, 2 wheat_bran substituem hay bale em horse_feed. Alternativas por tags: whey em líquidos de massas e barras, whey_bucket em água de balde, wheat_bran em farinha de muffin/pumpernickel, whey_powder em milk_powder de barras, bagasse em pulp de papelão, pomace em vinagre, molasses em adoçante líquido, egg_yolk em egg wash; gorduras de fritura e variantes de leite ampliam compat com Fried Delights, Hearth & Harvest, Rustic Delight, Cultural Delights, Farmer's Delight e Delightful Creators. Correções: interações de display não convertem blocos alheios por padrão, tag opt-in createfood:display_interaction_blocks; condição de carregamento para receita de sal com Slice & Dice; bowls/bottles consumidos corretamente em hand crank/valve handle NeoForge; segundo eggshell de boiled_egg passa a chance 25%. Fix de compostagem indicado para Fabric, não atribuir ao NeoForge. Testar produção e conservação de fluidos/subprodutos, tags, receitas automáticas e compat.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Create: Food — 3.1.0 (instalação declarada em 22/11/2026)
 
 > **Versão vigente declarada pelo usuário:** 2.7.1 → **3.1.0**, arquivo oficial `createfood-neoforge-1.21.1-3.1.0.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-food/files/9723450)). O novo JAR local e seu metadata/SHA não foram inspecionados nesta sessão.
 

@@ -1,4 +1,28 @@
-# Distant Horizons
+# Distant Horizons: A Level of Detail mod — 3.4.0
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** Distant Horizons: A Level of Detail mod
+- **Arquivo JAR instalado (declarado):** `DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar`
+- **Versão instalada declarada:** `3.4.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #222.
+- **Categoria CurseForge / pasta:** Utility & QoL (estrutura preexistente preservada).
+- **Atualização/Status:** 3.2.0-b → 3.4.0.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Catálogo [CurseForge](https://www.curseforge.com/minecraft/mc-mods/distant-horizons/files/all?page=1&version=1.21.1) e Modrinth oficial confirmam alvo; basename corroborado por [registro de CF 10023969](https://modpacks.ch/mods/minecraft/508933/distant-horizons-a-level-of-detail-mod/versions/10023969); página individual CF inacessível. Auditoria histórica até 3.3.3 reaproveitada; publicação adicional 3.3.4 para este alvo não comprovada.
+- **Dependências / Compatibilidade/Riscos:** SSRD 2.1.1 anuncia correção de compatibilidade DH 3.4.0 ([publicação](https://modrinth.com/mod/ssrd/version/1yrCelAs)); não inferir mínimo de manifesto. Reconciliar Iris/Euphoria/SSRD, APIs e C2ME/Chunky se presentes; backup de config e banco LOD, validar shaders, modelos, migração e multiplayer. Novo metadata não lido. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [Publicação oficial](https://modrinth.com/mod/distanthorizons/version/NDESCE0g).
+- **Procedência:** declaração do usuário e fontes de publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+3.3.0–3.3.3: auditoria histórica preservada abaixo; 3.3.0 [Modrinth](https://modrinth.com/mod/distanthorizons/version/EtH8QtMq), 3.3.1 [Modrinth](https://modrinth.com/mod/distanthorizons/version/IcOcoekl), 3.3.2 [CF 8943824](https://www.curseforge.com/minecraft/mc-mods/distant-horizons/files/8943824), 3.3.3 [CF 9004764](https://www.curseforge.com/minecraft/mc-mods/distant-horizons/files/9004764). A sequência 3.3.4 para 1.21.1 não foi confirmada nesta consulta; não transferir versões de outros Minecraft. 3.4.0 (03/12/2026): API 7.3.0, render de modelos de blocos (exclui block entities), água inclinada, laterais de grama, localização em mais de 150 idiomas, preparação multi-backend Iris, aviso de migração SQL longa. Render Definitions editáveis em execução; melhora integração Chunky, mipmaps, cache de biomas, alocações/espera da fila, hashes de chunks e amostragem superior da coluna LOD. Corrige tarefas de worldgen interrompidas, deadlock potencial, C2ME zero threads, fog, desvinculação ao fechar nível, crashes de handshake/server e Sodium no dedicated server, tint de folhas/troncos, transparência, debug keys, ângulo de câmera, vazamento PositionalLockProvider, TAA, limites de geração, concorrência e biomas em chunks preexistentes de 1.21.1. Correções marcadas como possíveis pelo autor não são garantias. Restrição Iris >=1.12 é anunciada especificamente para MC 26.3, não extrapolar ao 1.21.1.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Distant Horizons
 
 > **Autoridade física atual — 24/09/2026.** `modlist(1).txt` contém **587 entradas top-level incluindo o modloader**; este item ocupa a ordem física **#222**: JAR `DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar`, mod id `distanthorizons`, runtime `3.2.0-b`, SHA-1 `df25e8cfe06917963778723a1d9a60610dd21bec`.
 

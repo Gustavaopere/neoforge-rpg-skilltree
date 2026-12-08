@@ -1,4 +1,28 @@
-# Modonomicon — 1.123.2
+# Modonomicon — 1.123.3
+
+## Propriedades vigentes — 08/12/2026
+
+- **Mod:** Modonomicon
+- **Arquivo JAR instalado (declarado):** `modonomicon-1.21.1-neoforge-1.123.3.jar`
+- **Versão instalada declarada:** `1.123.3` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #404.
+- **Categoria CurseForge / pasta:** Adventure and RPG + API and Library + Map and Information (estrutura preexistente preservada).
+- **Atualização/Status:** 1.123.2 → 1.123.3.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** JAR identificado no [catálogo oficial CurseForge](https://www.curseforge.com/minecraft/mc-mods/modonomicon/files/all?gameVersionTypeId=6&page=1) e publicação Modrinth do autor; ficha individual CF 10095804 não abriu, delta recuperado na release GitHub oficial.
+- **Dependências / Compatibilidade/Riscos:** Biblioteca consumida por livros/advancements de mods do pack; CommonMark embarcada historicamente, não extrapolar versão interna. Mínimos novos não extraídos; sem QA. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [Publicação oficial](https://modrinth.com/mod/modonomicon/version/xX1jwjiI).
+- **Procedência:** declaração do usuário e fontes de publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+1.123.3 (06/12/2026): [release oficial GitHub](https://github.com/klikli-dev/modonomicon/releases/tag/release/v1.21.1-1.123.3) aponta [commit 3995d35](https://github.com/klikli-dev/modonomicon/commit/3995d355c621f68098db1b015e06a9d9ca72c4ae), PR #443: previne dados de save de livros nulos ao descarregar overworld no cliente e ao acessar servidor. Impacto: persistência e acesso ao progresso dos livros; testar logout/relogin, troca de mundo e servidor, unlocks, bookmarks e reload. Não afirmar mudança de formato de save nem conteúdo jogável novo.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Modonomicon — 1.123.2
 
 ## Propriedades vigentes — 01/12/2026
 
