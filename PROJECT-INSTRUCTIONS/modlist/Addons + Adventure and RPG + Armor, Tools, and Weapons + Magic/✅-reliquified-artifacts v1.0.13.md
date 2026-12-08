@@ -1,4 +1,28 @@
-# Reliquified Artifacts — 1.0.12
+# Reliquified Artifacts — 1.0.13
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Reliquified Artifacts
+- **Arquivo JAR instalado (declarado):** `reliquified_artifacts-1.21.1-1.0.13.jar`
+- **Versão instalada declarada:** `1.0.13` — Beta, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #477.
+- **Categoria CurseForge / pasta:** Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic.
+- **Atualização/Status:** 1.0.12 → 1.0.13.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** versões e alterações verificáveis registradas; limites explícitos; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não impedem atualização documental.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts/files/9961632).
+- **Procedência:** declaração do usuário e evidências publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+2/12/2026, Beta NeoForge 1.21.1, única publicação posterior identificada. Adiciona configurações Ability Targeting para delimitar entidades afetadas por habilidades nocivas de relíquias. Panic Necklace agora calcula bônus de velocidade de ataque a partir de mobs que têm o jogador como alvo, não quaisquer mobs nas proximidades. Impacto em combate/seleção de alvos e progressão de relics. Dependências Relics e Artifacts conforme histórico; mínimo novo não demonstrado. Relics #474 0.12.13 no índice; verificar API, targeting de aliados/inimigos e cálculo server-side, sem supor compatibilidade por comparação de versões.
+
+## Histórico documental preservado
+
+> Registros anteriores à presente revalidação; prevalece o estado vigente acima.
+
+## Registro anterior — Reliquified Artifacts — 1.0.12
 
 ## Propriedades vigentes — 01/12/2026
 

@@ -1,4 +1,28 @@
-# LDLib — 2.2.48
+# LDLib — 2.2.49
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** LDLib
+- **Arquivo JAR instalado (declarado):** `ldlib2-neoforge-1.21.1-2.2.49-all.jar`
+- **Versão instalada declarada:** `2.2.49` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #370.
+- **Categoria CurseForge / pasta:** API and Library + Utility & QoL.
+- **Atualização/Status:** 2.2.48 → 2.2.49.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** versões e alterações verificáveis registradas; limites explícitos; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não impedem atualização documental.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ldlib/files/10063628).
+- **Procedência:** declaração do usuário e evidências publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+05/12/2026, Release NeoForge 1.21.1. [Catálogo CF](https://www.curseforge.com/minecraft/mc-mods/ldlib/files/all) confirma .48→.49 sem release intermediária; página individual indisponível, basename corroborado pelo [registro de distribuição](https://modpacks.ch/mods/minecraft/626676/ldlib/versions/10063628). [Changelog oficial Modrinth da build 1.21.1](https://modrinth.com/mod/ldlib/version/P6iLlWAD): copy/paste entre graph views via clipboard, descarta nós incompatíveis com aviso e reutiliza variáveis por ID ou nome/tipo; fonte custom em Settings > Appearance exceto code editors, StyleOrigin.USER acima do tema e abaixo de valores em código; largura ajustável/zoom no painel de descrição do item library; descrições de variáveis; callbacks TransformGizmo#setOnDragStart/End com cancelamento; amostragem de curvas/gradientes sem alocação por sample. Corrige Paste após deseleção, tema antigo após cancelar settings, drag fora do scene editor, coordenada X de ExplicitCubicBezierCurve2, offset de seed em PerlinNoise 3D no eixo incorreto, popup atrás de diálogo e traduções. Photon #442 2.2.12 declara LDLib2 2.2.49; pendência numérica documental satisfeita, KilaGraph ainda aguarda seu lote. Não inferir ABI/QA. Testar editores, graph clipboard, resource reload, render e integração Photon.
+
+## Histórico documental preservado
+
+> Registros anteriores à presente revalidação; prevalece o estado vigente acima.
+
+## Registro anterior — LDLib — 2.2.48
 
 ## Propriedades vigentes — 01/12/2026
 

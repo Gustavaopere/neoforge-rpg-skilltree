@@ -1,4 +1,28 @@
-# Minecolonies: Epicfied (Epic Colonies) — 21.1.41 (atualização declarada em 22/11/2026)
+# Minecolonies: Epicfied (Epic Colonies) — 21.2.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Minecolonies: Epicfied (Epic Colonies)
+- **Arquivo JAR instalado (declarado):** `EpicColonies-NeoForge-1.21.1-EFM-21.16.4-21.2.0.jar`
+- **Versão instalada declarada:** `21.2.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #262.
+- **Categoria CurseForge / pasta:** Addons + Adventure and RPG + Armor, Tools, and Weapons + Cosmetic.
+- **Atualização/Status:** 21.1.41 → 21.2.0.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** versões e alterações verificáveis registradas; limites explícitos; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não impedem atualização documental.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-epicfied-epic-colonies/files/9748182).
+- **Procedência:** declaração do usuário e evidências publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+22/11/2026, única publicação posterior identificada para NeoForge 1.21.1. Piscar dos cidadãos passa a intervalos aleatórios, slots de armadura cosmética e mão secundária, guarda/bloqueio de ataques, opções de distâncias mínima/máxima de ataque e duração mínima/máxima de guarda em ticks. Movesets Nightfall Yamato e HF-Blade do Epic Fight disponíveis a cidadãos. Remove todas as armas duplas próprias devido ao slot offhand; avaliar itens de saves existentes e não inferir migração automática. Correção de render de armadura Fantasy anunciada especificamente para 1.20.1 não atribuída à build 1.21.1. Sufixo EFM-21.16.4 do JAR não prova faixa de dependência. MineColonies #395 1.1.1435-1.21.1-snapshot e Epic Fight já documentados em linhas posteriores; sem afirmar ABI. Testar citizens/raiders, guard AI, slots cosméticos/offhand, alcance, persistência e multiplayer.
+
+## Histórico documental preservado
+
+> Registros anteriores à presente revalidação; prevalece o estado vigente acima.
+
+## Registro anterior — Minecolonies: Epicfied (Epic Colonies) — 21.1.41 (atualização declarada em 22/11/2026)
 
 > **Versão vigente declarada em 22/11/2026:** `21.1.41`; JAR `EpicColonies-NeoForge-1.21.1-EFM-21.16.4-21.1.41.jar`; anterior `21.0.8`. Fonte [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies-epicfied-epic-colonies/files/9708810). O pedido do usuário atualiza o inventário documental, mesmo que o índice histórico de outros mods ainda não tenha sido sincronizado.
 

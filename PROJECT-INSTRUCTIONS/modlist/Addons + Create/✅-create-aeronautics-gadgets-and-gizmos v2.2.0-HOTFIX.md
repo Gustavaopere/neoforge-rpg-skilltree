@@ -3,6 +3,30 @@
 ## Propriedades vigentes — 07/12/2026
 
 - **Mod:** Create Aeronautics: Gadgets & Gizmos
+- **Arquivo JAR instalado (declarado):** `gadgets-and-gizmos-bundled-2.2.0.jar`
+- **Versão instalada declarada:** `2.2.0-HOTFIX` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #298.
+- **Categoria CurseForge / pasta:** Addons + Create.
+- **Atualização/Status:** revalidação e fechamento da lacuna.
+- **Estado no pack:** instalação declarada pelo usuário, não inspeção física.
+- **Estado da pesquisa:** versões e alterações verificáveis registradas; limites explícitos; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências entre lotes não impedem atualização documental.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/10122807).
+- **Procedência:** declaração do usuário e evidências publicadas; metadata/hash local não relidos.
+
+## Auditoria incremental e contrato vigente
+
+Revalidação da mesma versão declarada. A ficha oficial indexada recuperada identifica o file 10122807 (07/12/2026, NeoForge 1.21.1, Release), com basename `gadgets-and-gizmos-bundled-2.2.0.jar`, sem sufixo HOTFIX no arquivo; não confundir com a publicação 10121478 regular. Changelog exclusivo: corrige tela preta em GPUs AMD e retira arquivos de tradução defeituosos. A lacuna de filename e notas exclusivas da revisão anterior está encerrada; o histórico preserva as publicações 2.1.3 e 2.2.0. Sem hash local ou metadata nova, sem comprovar que a correção funciona no pack. Testar render AMD, locale, contraptions e integrações Create/Aeronautics/Sable.
+
+## Histórico documental preservado
+
+> Registros anteriores à presente revalidação; prevalece o estado vigente acima.
+
+## Registro anterior — Create Aeronautics: Gadgets & Gizmos — 2.2.0-HOTFIX
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create Aeronautics: Gadgets & Gizmos
 - **Arquivo JAR instalado (declarado):** Não verificado (CF 10122807)
 - **Versão instalada declarada:** `2.2.0-HOTFIX` — Release, Minecraft 1.21.1 / NeoForge.
 - **Ordem física histórica:** #298.
