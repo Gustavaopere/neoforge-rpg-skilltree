@@ -1,4 +1,28 @@
-# Create Aeronautics: Gadgets & Gizmos — 2.0.0-Pre-Release-5
+# Create Aeronautics: Gadgets & Gizmos — 2.2.0-HOTFIX
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create Aeronautics: Gadgets & Gizmos
+- **Arquivo JAR instalado (declarado):** Não verificado (CF 10122807)
+- **Versão instalada declarada:** `2.2.0-HOTFIX` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #298.
+- **Categoria CurseForge / pasta:** Addons + Create.
+- **Atualização/Status:** 2.0.0-Pre-Release-5 → 2.2.0-HOTFIX; sincronização parcial, filename e delta do hotfix pendentes.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime nem certificação integral do hotfix.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/all).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+Catálogo CF 1537945 confirma [2.1.3, 02/12](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/9960565), [2.2.0, 07/12](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/10121478) e [2.2.0-HOTFIX, 07/12, file 10122807](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-gadgets-and-gizmos/files/10122807). Último aparece como Release NeoForge 1.21.1 e é alvo declarado; ficha individual indisponível, basename do hotfix e delta exclusivo NÃO confirmados. Não atribuir basename do 2.2.0 regular ao hotfix. Histórico anterior cobre publicações Modrinth da série 2.0.0–2.0.3, não tratadas como arquivos CF independentes. 2.1.3: toggle tooltip Smart Glasses/Pilot Hat, corrige invisibilidade Compute Module com ACC slab; overclock experimental 1.25x usando FE/t, refrigeração por fans/água/cobre/tanques/steam engine, shutdown térmico a 103°C; holograma ACC independente de display, Split String LF/CRLF, Get Data de lectern, redstone I/O, filtro Camera, tutorial Lua peripherals, encantamento Gravitational Attunement (botas em End Cities; gravidade local da sub-level); corrige packet loss Survival Physics Staff, Worker experimental e texturas provisórias. 2.2.0: Sable Contraption Controller passa a Basic Control Computer; Ship Control Module compatível com Let it Walk 1.0; remove mixins de terminal CC:Tweaked que causavam crashes; ACC integra Numismatics; revisa Andesite Cable. Changelog parcial, não inferir comportamento do hotfix. Create/Aeronautics/Sable e integrações: ranges exatos desconhecidos; migração de grafos Get/Set Data, automação, contraptions e QA pendentes. Certificação anterior não prova auditoria integral do hotfix; manter item na fila para recuperar filename e delta.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Create Aeronautics: Gadgets & Gizmos — 2.0.0-Pre-Release-5
 
 ## Propriedades vigentes — 01/12/2026
 

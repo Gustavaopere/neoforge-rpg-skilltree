@@ -1,4 +1,28 @@
-# Easy NPC: Core — 7.20.0 (instalação declarada 22/11/2026)
+# Easy NPC: Core — 7.22.2
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Easy NPC: Core
+- **Arquivo JAR instalado (declarado):** `easy_npc-neoforge-1.21.1-7.22.2.jar`
+- **Versão instalada declarada:** `7.22.2` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #239.
+- **Categoria CurseForge / pasta:** Adventure and RPG + API and Library.
+- **Atualização/Status:** 7.20.0 → 7.22.2.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/easy-npc-core/files/all?page=1&pageSize=20&version=1.21.1).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+Catálogo CF indexado confirma basename NeoForge 1.21.1; cópia aberta retorna cache 7.21.0, [modpack publicado no CF](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953) corrobora JAR Core 7.22.2. [Changelog compartilhado oficial da família 1.21.1](https://modrinth.com/mod/easy-npc-core/version/sjXFjTMw) também publicado para Fabric; artefato Fabric não é prova do JAR NeoForge. 7.21.0 (22/11): preserva dados de itens em trades/migração 1.20.1, corrige interação mão vazia sem Config UI, crash/validação de skins remotas, integração de armas, comando custom skin/SET_SKIN, transmissão de skins, OPEN_INVENTORY_SCREEN, seleção automática de ataque e sanitização de arquivos. 7.22.2 (05/12): valida voo, targeting por team/tag/UUID, facções, profissão após reload, limite de execução por jogador, condições de diálogo/visibilidade, objetivos, nametag por distância/oclusão. Corrige crash de pasta de skins ausente, persistência de ações Reset Pose/Restart Animation, pose/escala/visibilidade; `/easy_npc teleport` para owner/GM, objetivo clear_target, efeitos registrados nos impactos de projéteis; melhora performance de NPC sem skin e refatora UI. Publicações 7.22.0/.1 independentes não demonstradas. Bundle #240 já 7.22.2; Config UI #241 7.20.0 aguarda item 39. Alinhar protocolo cliente/servidor; EME opcional conforme histórico, ranges novos não demonstrados. Backup, permissões, trades e QA pendentes.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Easy NPC: Core — 7.20.0 (instalação declarada 22/11/2026)
 
 > **Estado vigente — 22/11/2026:** versão `7.20.0`, JAR oficial `easy_npc-neoforge-1.21.1-7.20.0.jar`; **atualização declarada pelo usuário**. [Arquivo CurseForge](https://www.curseforge.com/minecraft/mc-mods/easy-npc-core/files/all?version=1.21.1). A modlist física antiga continua fonte da posição ordinal, não da versão atual declarada.
 

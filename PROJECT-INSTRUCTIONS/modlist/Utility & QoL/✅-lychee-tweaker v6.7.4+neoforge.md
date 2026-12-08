@@ -1,4 +1,28 @@
-# Lychee Tweaker
+# Lychee (Neo/Forge) — 6.7.4+neoforge
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Lychee (Neo/Forge)
+- **Arquivo JAR instalado (declarado):** `Lychee-1.21.1-NeoForge-6.7.4.jar`
+- **Versão instalada declarada:** `6.7.4+neoforge` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #388.
+- **Categoria CurseForge / pasta:** Utility & QoL.
+- **Atualização/Status:** 6.7.0+neoforge → 6.7.4+neoforge.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lychee/files/10023061).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+[6.7.1, 17/10](https://www.curseforge.com/minecraft/mc-mods/lychee/files/9225058): ClientSideStrategy.ofEntries, correções de remainders no EMI e exemplo crafting3. [6.7.2, 29/10](https://www.curseforge.com/minecraft/mc-mods/lychee/files/9361243): corrige crash com JEI. [6.7.3, 06/11](https://www.curseforge.com/minecraft/mc-mods/lychee/files/9467621): corrige `execute` em singleplayer. Histórico já detalha as três releases. 6.7.4, 03/12, JAR confirmado pelo catálogo e ficha indexada; [Modrinth oficial](https://modrinth.com/mod/lychee/version/2BJCZeon) informa 6.7.4+neoforge. A ficha CF não abriu integralmente; [diff upstream entre commits de publicação 5f991ad e 8d86ad7](https://github.com/Snownee/Lychee/compare/5f991adc93a1f817e6da88063ce7c684f6b904e9...8d86ad792c2dfe09a05b54965111a95da2c304cb) confirma fragmentos JSON não-objeto, item string no builder dropItem, IDs namespaced/wildcard para copy_component/remove_component, encoding de pattern em CategoryModifier, corrige remove_component que antes definia o componente, e tooltips de post-actions no JEI (#138). Kiwi requerido (#358 15.8.9 documental), Cloth Config opcional conforme histórico; novos ranges/JarJar não inspecionados. QA de schema, recipes, componentes, reload e execução server-side pendente.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — Lychee Tweaker
 
 ## Propriedades do registro
 

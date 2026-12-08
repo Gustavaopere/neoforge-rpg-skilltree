@@ -1,4 +1,28 @@
-# WorldWeaver: New Dawn — 21.0.34
+# WorldWeaver: New Dawn — 21.0.35
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** WorldWeaver: New Dawn
+- **Arquivo JAR instalado (declarado):** `worldweaver-21.0.35.jar`
+- **Versão instalada declarada:** `21.0.35` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #572.
+- **Categoria CurseForge / pasta:** API and Library + Biomes + Utility & QoL + World Gen.
+- **Atualização/Status:** 21.0.34 → 21.0.35.
+- **Estado no pack:** instalação declarada pelo usuário; sem inspeção de JAR local.
+- **Estado da pesquisa:** versões e deltas verificáveis registrados; lacunas explicitadas; sem homologação runtime.
+- **Dependências / Compatibilidade/Riscos:** contrato incremental abaixo; divergências documentais interlotes não impedem a atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge/files/all).
+- **Procedência:** declaração do usuário e fontes oficiais; metadata/hash novo não relido.
+
+## Auditoria incremental e contrato vigente
+
+Catálogo oficial confirma 21.0.35 Release NeoForge 1.21.1, 06/12, [CF 10097870](https://www.curseforge.com/minecraft/mc-mods/worldweaver-neoforge/files/10097870) individual inacessível; basename corroborado pelo [manifesto de modpack publicado](https://modpacks.ch/modpacks/1829808/create-with-the-bros), não inspeção local. Lacuna .34 parcialmente resolvida pelo [commit 81cb1c9](https://github.com/Reijin2312/WorldWeaver-New-Dawn/commit/81cb1c93334978c096f3df996b876417b8d23315): mod_version .33→.34, snapshot/monitor compartilhado nos registries de blocos e itens, tratamento/reconstrução de índices de feature sorting e texto de config. [Commit ea44f38](https://github.com/Reijin2312/WorldWeaver-New-Dawn/commit/ea44f384bdaac523ac4f6c229e247b795a8596c2) fixa .34→.35 em Minecraft 1.21.1, compat opcional The Beyond: preserva ownership do gerador End quando The Beyond controla a biome source; injeta biomas BetterEnd habilitados no pool tainted quando ambos presentes, filtrados por tags End land/highland/midland/barrens, antes do listener de surface rules. The Beyond compileOnly, não obrigatória por este diff; NeoForge 21.1.176 no build não prova mínimo runtime. BCLib #066 21.0.32, BetterEnd/BetterNether aguardam lotes; WunderLib e ranges não inspecionados. QA worldgen/feature indices, registries, saves, presets e The Beyond somente se presente. Source versionado não comprova identidade byte-a-byte com JAR.
+
+## Histórico documental preservado
+
+> O conteúdo abaixo antecede 07/12/2026; versões, JARs e status antigos são históricos. Prevalece o estado vigente acima.
+
+## Registro anterior — WorldWeaver: New Dawn — 21.0.34
 
 ## Propriedades vigentes — 01/12/2026
 
