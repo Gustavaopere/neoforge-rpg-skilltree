@@ -1,4 +1,6 @@
-# Animal Husbandry — 0.7.0 (atualizado conforme pedido de 22/11/2026)
+# Animal Husbandry — 0.7.0 (dossier histórico)
+
+> **DECISÃO VIGENTE — 07/12/2026: ABOLIDO DO PROJETO.** O proprietário determinou a retirada de Animal Husbandry do pack-alvo e das futuras integrações do RPG Skill Tree. A versão 0.7.0 abaixo é o último estado declarado anterior à decisão, não confirmação de presença atual. Não criar perks, receitas, quests, hooks ou dependências nesse namespace. Preservar apenas este dossier e o ordinal histórico #028. A remoção física e a inicialização de uma cópia do mundo não foram verificadas. Itens/blocos específicos, genética e dados persistidos do provider podem ser perdidos ao abrir um save sem ele; não converter ou apagar saves automaticamente. Architectury API permanece fora do escopo da retirada. A decisão não elimina as mecânicas de reprodução vanilla nem o provedor genérico do Compêndio Natural.
 
 > **Estado atual declarado — 22/11/2026:** `0.4.1` → **`0.7.0`**, arquivo `AnimalHusbandry-neoforge-0.7.0.jar`, confirmado na [página da distribuição](https://www.curseforge.com/minecraft/mc-mods/animal-husbandry/files/9680754). Nenhuma execução do Minecraft foi realizada.
 
@@ -12,6 +14,10 @@
 - **Autoridade física usada:** `modlist(1).txt` de 22/09/2026 — autoridade física atual
 - **Data da exportação:** 2026-09-09
 
+## Reconciliação da hipótese MineColonies — 07/12/2026
+
+A discussão de 25/08/2026 avaliou compatibilidade dos criadores nativos (Cowhand, Shepherd, Swineherd, Chickenherd) com o antigo provider 0.4.0, sobretudo feeding/breeding/butchering e care/genetics. Foi hipótese de teste, não integração certificada. Retirada do provider cancela a hipótese; preservar MineColonies como authority dos jobs nativos. A auditoria complementar do commit main 20fb7919519b21b271b33aaade3ba8efdda2f8b8 examinou os planos Economy V1, Society Adapter, provider matrix, narrativa, dossiês MineColonies/Compatibility/Tweaks/CreateColonies e os pontos de entrada/runtime economy, Battle Mage e proteção Volcanoes. Não encontrou contrato explícito dependente deste provider. O addon Compatibility documenta extra drops dos Animal Herders, sem requisito identificado de Animal Husbandry. Na PR #247 (50a18e8e781af5cd54d15ac744033fcd1d736f38), examinaram-se planos de jobs, requests, economia, stylepacks e cobertura; nenhum vínculo encontrado nesses arquivos. A busca remota de código é incompleta; não declarar auditoria de todas as branches ou arquivos concluída. CI verifica também planos ativos e narrativa. Teste físico dos criadores e dependências reversas permanece pendente.
+
 ## Propriedades do banco
 
 - **Mod:** AnimalHusbandry
@@ -19,7 +25,7 @@
 - **Versão instalada declarada para Minecraft 1.21.1 / NeoForge:** `0.7.0`; versão anterior `0.4.1` apenas histórica.
 - **Estado no pack:** `0.7.0` declarada instalada pelo usuário e sincronizada no GitHub; não houve inspeção do novo JAR local.
 - **Estado da pesquisa:** todas as releases posteriores identificadas para NeoForge 1.21.1 foram revisadas no dossier e a distribuição final está identificada; gameplay/servidor não testados.
-- **Decisão:**
+- **Decisão:** Excluir do escopo ativo (07/12/2026).
 - **Categoria:** Mobs, Comida, QoL
 - **Função:** Sistema completo de manejo de livestock: domesticação por alimento preferido, happiness, sickness, hunger, dehydration, grooming, Brush, Animal Medicine, Magnifying Glass, Farm Ledger, Feeding Troughs, Fertility Potion, genética hereditária (traits, color, pattern, yield, fertility, growth, constitution), personalities e comportamentos por espécie como truffle hunting de pigs. Não há evidência suficiente nas fontes auditadas para afirmar um sistema separado de gestação por espécie; a ficha anterior foi corrigida para não inventar isso.
 - **Dependências:** Architectury API é requisito declarado; o pack instala `architectury-13.0.11-neoforge.jar`. Minecraft 1.21.1 e Java 21 são requisitos upstream.
@@ -29,8 +35,8 @@
 - **Procedência:** posição ordinal do snapshot físico antigo; usuário confirmou atualização para `0.7.0`; distribuição verificada em [CurseForge](https://www.curseforge.com/minecraft/mc-mods/animal-husbandry/files/9680754). Não foi calculado SHA nem aberta instalação local.
 - **Fonte:** https://www.curseforge.com/minecraft/mc-mods/animal-husbandry
 - **Atualização/Status:** 22/11/2026 — `0.4.1` → `0.7.0`, alterados JAR/versão/filename/índice por declaração do usuário. Releases 0.4.2 Sickday, 0.5.0 Fluffy Hoppers, 0.6.0 Farmhands e 0.7.0 Pens & Barns auditadas. 0.7.0: troughs conectados compartilham comida/água por pen, classificação Pen/Barn/Open Pasture, risco de monstros em pastos abertos, animais procuram abrigo de chuva/noite e dormem, pisos e densidade afetam conforto e breeding; porcos em lama/água reduzem tempo de gravidez 25%, rabbits em solo macio geram filhotes mais fortes, traits Tenderfoot/All-Terrain, ajustes Escape Artist/Loudmouth/Hardy, páginas Habitat no Ledger, fixes de dehydration, config, carregamento e performance. Config em animalhusbandry.json.
-- **Histórico da decisão:**
-- **Data da última decisão:** 2026-09-07
+- **Histórico da decisão:** 07/12/2026 — retirada determinada pelo proprietário; dossier preservado exclusivamente como histórico.
+- **Data da última decisão:** 2026-12-07
 
 > 🔎 **Escopo canônico.** Runtime físico: `AnimalHusbandry-neoforge-0.4.1.jar`, NeoForge 1.21.1/Java 21. O mod está em **Early Access**. Esta ficha usa apenas mecânicas sustentadas pelo publisher; a antiga afirmação genérica de “gestação específica por espécie” foi removida porque as fontes auditadas não a comprovam.
 

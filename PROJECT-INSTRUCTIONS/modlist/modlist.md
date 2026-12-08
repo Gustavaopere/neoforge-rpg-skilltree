@@ -929,9 +929,14 @@ A release pública AeroWarptics 1.3.0 é NeoForge 1.21.1 e depende de Create, Cr
 
 Os dois novos mods substituem a solução de force-loading anterior, removida localmente por declaração do usuário. A homologação permanece pendente e não impede a sincronização do inventário documental. JourneyMap Integration permanece pela integração opcional com Waystones. A ordem histórica dos demais mods é preservada.
 
+## Exclusão curatorial — 07/12/2026
+
+- **#028 Animal Husbandry (`animalhusbandry`), 0.7.0:** retirado do escopo do projeto por decisão do proprietário; remoção física ainda não confirmada. Dossier mantido como proveniência, não como provider ativo nem base para perks, quests ou automação. Não substituir sua simulação de genética/care. O Compêndio Natural mantém as relações genéricas de reprodução. Architectury API não foi retirada (necessidades de outros mods são independentes).
+- Auditoria inicial: nenhuma dependência direta nas declarações Gradle e NeoForge examinadas; a busca remota de código devolveu resultados incompletos. O gate de CI passa a verificar referências ao provider nos caminhos ativos e sua ausência no inventário do dedicated server. Dependências reversas no conjunto físico real e migração de saves permanecem sem homologação.
+
 ## Modlist — organização documental vigente
 
-> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 16 entradas por decisões curatoriais até 01/12/2026, ficando com 571 linhas numeradas; as lacunas são intencionais. As 13 exclusões anteriores foram curatoriais; as três exclusões de 01/12/2026 correspondem a remoções locais declaradas, sem novo dump físico. As duas inclusões confirmadas acima ficam sem ordinal até inventário físico atualizado. Nenhuma alteração documental altera a autoridade do snapshot histórico.
+> Numeração preservada do snapshot físico de 587 posições. O índice vigente exclui 17 entradas até 07/12/2026, ficando com 570 linhas numeradas; as lacunas são intencionais. As 13 exclusões anteriores foram curatoriais; as três exclusões de 01/12/2026 correspondem a remoções locais declaradas, sem novo dump físico; a exclusão #028 de 07/12/2026 é curatorial, sem confirmação física. As duas inclusões confirmadas acima ficam sem ordinal até inventário físico atualizado. Nenhuma alteração documental altera a autoridade do snapshot histórico.
 
 | Nº | Nome / projeto | Arquivo JAR instalado | Versão instalada | Pasta / categorias | Última edição |
 |---:|---|---|---|---|---|
@@ -962,7 +967,6 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 025 | AmbientSounds 6 | `AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar` | `6.3.8` | `Miscellaneous` | 23/10/2026 - 15:22 |
 | 026 | Amendments | `amendments-1.21-2.3.5-neoforge.jar` | `1.21-2.3.5` Release (instalação declarada; metadata não relida) | `Cosmetic + Utility & QoL` | 07/12/2026 - 21:51 |
 | 027 | Amplified Nether | `Amplified_Nether_26.2_v1.2.16.jar` | `1.2.16` | `Biomes + Dimensions + World Gen` | 19/09/2026 - 12:06 |
-| 028 | Animal Husbandry | `AnimalHusbandry-neoforge-0.7.0.jar` | `0.7.0` | `Farming + Genetics + Mobs` | 22/11/2026 - 09:03 |
 | 029 | Create: Apokinetics | `apokinetics-1.0.6.jar` | `1.0.6` | `Addons + Automation + Create + Magic + Technology` | 17/11/2026 - 18:34 |
 | 030 | Apotheosis | `Apotheosis-1.21.1-8.8.0.jar` | `8.8.0` | `Adventure and RPG + Armor, Tools, and Weapons + Magic + Mobs` | 19/09/2026 - 12:06 |
 | 031 | Apotheotic Creation | `apotheoticcreation-2.0.0.jar` | `2.0.0` | `Automation + Create + Storage + Utility & QoL` | 19/09/2026 - 12:06 |
