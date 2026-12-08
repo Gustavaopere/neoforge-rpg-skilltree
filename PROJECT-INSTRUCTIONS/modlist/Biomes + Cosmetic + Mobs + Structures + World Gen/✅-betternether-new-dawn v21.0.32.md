@@ -1,4 +1,28 @@
-# BetterNether: New Dawn — 21.0.30 (instalação declarada em 22/11/2026)
+# BetterNether: New Dawn — 21.0.32
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** BetterNether: New Dawn
+- **Arquivo JAR instalado (declarado):** `BetterNether-21.0.32.jar`
+- **Versão instalada declarada:** `21.0.32` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #074.
+- **Categoria CurseForge / pasta:** Biomes + Cosmetic + Mobs + Structures + World Gen (categorias oficiais reconferidas).
+- **Atualização/Status:** 21.0.30 → 21.0.32.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Catálogo CF confirma .31/.32 NeoForge 1.21.1 e changelogs oficiais Modrinth; basename corroborado por [manifesto CF reproduzido](https://modpacks.ch/mods/minecraft/1422293/betternether-new-dawn/versions/10051439), ficha CF individual não recuperada.
+- **Dependências / Compatibilidade/Riscos:** BCLib, WorldWeaver e WunderLib: New Dawn; mínimos novos não extraídos de manifesto. Reconciliar stack e Dynamic Trees - BetterNether; sem alteração de saves. Backup e worldgen comparativo recomendados. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/betternether-neoforge/files/all).
+- **Procedência:** declaração do usuário e publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+21.0.31 (22/11/2026; [Modrinth oficial](https://modrinth.com/mod/betternether-neoforge/version/21.0.31)): rebalanceamento de loot de Nether Cities e redução da altura padrão de geração; Ruby Fire volta a durar 5 segundos em vez de 100; elimina drop duplicado de wart de Warted Flying Pigs; corrige nomes de painéis de quartzo, barcos, balsas, templates e traduções russas; fornalhas reconhecidas por tags compartilhadas de workstations. 21.0.32 (05/12/2026; [Modrinth oficial](https://modrinth.com/mod/betternether-neoforge/version/tOec1wA1)): corrige receitas de brewing próprias, impede ingredientes exclusivos do BetterNether em brewing stands vanilla; Black Apple restaura 6 pontos de fome. Testar estruturas em chunks novos, loot, Ruby Fire, drops, brewing e tags.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — BetterNether: New Dawn — 21.0.30 (instalação declarada em 22/11/2026)
 
 > **Estado vigente (declaração do usuário):** atualização `21.0.26` → **`21.0.30`**, arquivo oficial `BetterNether-21.0.30.jar` ([publicação verificada](https://www.curseforge.com/minecraft/mc-mods/betternether-neoforge/files/9306678)). A presença do binário novo foi declarada pelo usuário; o JAR no computador, seu hash e os metadados internos não foram lidos. Ordem física histórica #074 preservada.
 

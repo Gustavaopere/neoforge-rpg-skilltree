@@ -1,4 +1,28 @@
-# Knight Lib — 2.0.5 (versão instalada declarada em 22/11/2026)
+# Knight Lib — 2.1.1
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Knight Lib
+- **Arquivo JAR instalado (declarado):** `knightlib-neoforge-1.21.1-2.1.1.jar`
+- **Versão instalada declarada:** `2.1.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #359.
+- **Categoria CurseForge / pasta:** API and Library (categorias oficiais reconferidas).
+- **Atualização/Status:** 2.0.5 → 2.1.1.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Catálogo CF confirma ambas as publicações consecutivas; JAR e changelogs oficiais diretamente recuperados.
+- **Dependências / Compatibilidade/Riscos:** Companions! consumidor histórico, mínimo histórico >=2.0.1; não inferir ABI nem novo mínimo. Validar demais consumers e cliente/dedicated server. Sem QA. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/knight-lib/files/10058217).
+- **Procedência:** declaração do usuário e publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+2.1.0 (22/11/2026; [CF 9760679](https://www.curseforge.com/minecraft/mc-mods/knight-lib/files/9760679)): eventos client-side de render de passageiros e swings personalizados de armas; blacklist/whitelist de essência passa a aceitar tags de entidades e entidades permitidas podem soltar essência mesmo não sendo monstros. Tela de config aprimorada com entradas de lista, correção de persistência ao reeditar valores e comentários de defaults. Corrige interrupção de animation controllers client por update tags/pacotes de block entity, matriz de projeção do estágio GAME_RENDERER_TAIL e bobbing indevido em câmeras de cutscene. 2.1.1 (05/12/2026): corrige dois crashes aleatórios de inicialização NeoForge ao registrar conteúdo concorrente de múltiplos mods e perfis de som persistente no cliente. Testar startup repetido com consumers, animações, tags de essência, configuração e shaders.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Knight Lib — 2.0.5 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente — declaração do usuário de 22/11/2026:** `2.0.1` → **`2.0.5`**, NeoForge 1.21.1; JAR oficialmente publicado `knightlib-neoforge-1.21.1-2.0.5.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/knight-lib/files/9190296)). Arquivo real local, SHA e metadata não relidos. Posição física histórica #359.
 

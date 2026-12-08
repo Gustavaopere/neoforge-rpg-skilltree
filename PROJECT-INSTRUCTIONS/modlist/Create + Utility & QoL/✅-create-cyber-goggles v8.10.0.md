@@ -1,4 +1,28 @@
-# Create: Cyber Goggles — 8.8.9
+# Create: Cyber Goggles — 8.10.0
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Create: Cyber Goggles
+- **Arquivo JAR instalado (declarado):** `create_cyber_goggles-neoforge-1.21.1-8.10.0.jar`
+- **Versão instalada declarada:** `8.10.0` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #179.
+- **Categoria CurseForge / pasta:** Create + Utility & QoL (categorias oficiais reconferidas).
+- **Atualização/Status:** 8.8.9 → 8.10.0.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Arquivos oficiais e notas de ambas as releases recuperados; alterações internas da biblioteca FlexConfig não auditadas como releases de Cyber Goggles.
+- **Dependências / Compatibilidade/Riscos:** Create 6.0.10 é alvo anunciado da distribuição; FlexConfig 0.4.2 anunciado, empacotamento/range novo não relido. Não cadastrar dependência embarcada como top-level. Validar carregamento de config, UI, overlays e consumidores Aeronautics/JEI condicionais; sem QA. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-cyber-goggles/files/10082255).
+- **Procedência:** declaração do usuário e publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+8.9.0 (05/12/2026; [CF 10052630](https://www.curseforge.com/minecraft/mc-mods/create-cyber-goggles/files/10052630)): FlexConfig atualizado para 0.4.0. 8.10.0 (06/12/2026; CF 10082255): FlexConfig atualizado para 0.4.2. Não atribuir mudanças de gameplay/config específicas sem changelog FlexConfig ou diff correspondente; não confundir sources.jar adicional com JAR top-level. A página oficial de 8.10.0 identifica o JAR principal como Release, sources como Beta. Catálogo histórico recuperado agora também comprova publicação 8.8.9 Beta em 01/12, fechando a lacuna de existência da distribuição CF anterior, sem reler seu basename individual.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Create: Cyber Goggles — 8.8.9
 
 ## Propriedades vigentes — 01/12/2026
 

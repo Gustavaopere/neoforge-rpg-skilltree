@@ -1,4 +1,28 @@
-# Integrated API — 1.10.0
+# Integrated API — 1.10.1
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** Integrated API
+- **Arquivo JAR instalado (declarado):** `integrated_api-neoforge-1.21.1-1.10.1.jar`
+- **Versão instalada declarada:** `1.10.1` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #332.
+- **Categoria CurseForge / pasta:** Adventure and RPG + API and Library + Structures + World Gen (categorias oficiais reconferidas).
+- **Atualização/Status:** 1.10.0 → 1.10.1.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Catálogo CF identifica JAR exato e versão; changelog da única publicação nova recuperado no Modrinth do autor.
+- **Dependências / Compatibilidade/Riscos:** Reconciliar Integrated Structures/IDAS, Stronghold, Villages e outros consumers; nenhum mínimo novo verificado. Lacuna histórica exclusiva 1.9.2 continua explicitada abaixo, sem reabrir auditoria por falta de evidência nova. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/integrated-api/files/all).
+- **Procedência:** declaração do usuário e publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+1.10.1 (05/12/2026): [publicação oficial Modrinth NeoForge 1.21.1](https://modrinth.com/mod/integrated-api/version/wXucvJM3) descreve limpeza periódica automática do cache de templates de estruturas, anunciada pelo autor como ganho de desempenho. Sem benchmark próprio, intervalo exato ou implementação confirmada; não atribuir redução de memória mensurada ou ganho de TPS garantido. Testar worldgen prolongado, reload de datapacks, cache frio/quente e regressão de structures/processors.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — Integrated API — 1.10.0
 
 ## Propriedades vigentes — 27/11/2026
 

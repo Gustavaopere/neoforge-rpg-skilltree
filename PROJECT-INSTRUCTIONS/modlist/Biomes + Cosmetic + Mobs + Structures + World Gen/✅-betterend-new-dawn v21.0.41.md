@@ -1,4 +1,28 @@
-# BetterEnd: New Dawn — 21.0.39 (versão instalada declarada em 22/11/2026)
+# BetterEnd: New Dawn — 21.0.41
+
+## Propriedades vigentes — 07/12/2026
+
+- **Mod:** BetterEnd: New Dawn
+- **Arquivo JAR instalado (declarado):** `BetterEnd-21.0.41.jar`
+- **Versão instalada declarada:** `21.0.41` — Release, Minecraft 1.21.1 / NeoForge.
+- **Ordem física histórica:** #071.
+- **Categoria CurseForge / pasta:** Biomes + Cosmetic + Mobs + Structures + World Gen (categorias oficiais reconferidas).
+- **Atualização/Status:** 21.0.39 → 21.0.41.
+- **Estado no pack:** instalação declarada pelo usuário, sem inspeção local.
+- **Estado da pesquisa:** Catálogo CF confirma .40/.41 e changelogs oficiais Modrinth; basename corroborado por [registro secundário CF 10051438](https://modpacks.ch/mods/minecraft/1422294/betterend-new-dawn/versions/10051438), ficha CF individual não recuperada.
+- **Dependências / Compatibilidade/Riscos:** BCLib, WorldWeaver e WunderLib: New Dawn; mínimos novos não extraídos. Valores de .39 são históricos. Backup e validação de worldgen/registries, infusão e compatibilidade de consumers; sem QA. Dependências aguardando sincronização documental não bloqueiam esta atualização.
+- **Fonte:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge/files/all).
+- **Procedência:** declaração do usuário e publicação; sem hash/metadata local novo.
+
+## Auditoria incremental e contrato vigente
+
+21.0.40 (22/11/2026; [Modrinth oficial](https://modrinth.com/project/IcERKldh/version/fs8Lo4Wq)): Crashed Ships e marcos de biomas tornam-se estruturas localizáveis, com ancoragem e separação; loot em baús comuns/armadilhados de naves, armadilhas TNT e casas flutuantes Tenanea raras; Megalakes passam a ter geração determinística por bioma, margens musgosas, bordas em degraus e vida subaquática. Ajustes em Crystal Mountains, frequência de Aurora Crystals, budding Smaragdant e flora restrita a cavernas; correções de retorno do Eternal Portal, shift-click do End Stone Smelter, divisão de variantes de slimes, loot de estruturas/aldeias, escadas 3D, títulos de música, propriedades de fogo e traduções. 21.0.41 (05/12/2026; [Modrinth oficial](https://modrinth.com/mod/betterend-neoforge/version/21.0.41)): peixe do End preserva variante/tamanho ao sair do balde; shift-click encaminha ingredientes aos slots corretos do smelter; catalisadores somem dos pedestais ao completar infusão. Testar estruturas localizáveis e separação, chunks novos e antigos, Megalakes, Eternal Portal, peixes, transferência de itens e consumo de catalisadores.
+
+## Histórico documental preservado
+
+> Os registros abaixo são históricos; versões e estados anteriores não substituem os campos vigentes. Sem homologação física da nova versão.
+
+## Registro anterior — BetterEnd: New Dawn — 21.0.39 (versão instalada declarada em 22/11/2026)
 
 > **Estado vigente (declaração do usuário de 22/11/2026):** `21.0.34` → **`21.0.39`**, NeoForge 1.21.1, JAR exato oficialmente distribuído `BetterEnd-21.0.39.jar` ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/betterend-neoforge/files/9306604)). A instalação foi declarada, e não aferida por leitura de JAR local. Posição física original #071 preservada.
 
