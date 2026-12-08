@@ -1,4 +1,23 @@
-# MineColonies — 1.1.1427-1.21.1-snapshot
+# MineColonies — 1.1.1435-1.21.1-snapshot
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 395
+- **JAR instalado (declaração do usuário):** `minecolonies-1.1.1435-1.21.1-snapshot.jar`
+- **Versão publicada e declarada instalada:** `1.1.1435-1.21.1-snapshot` (Beta); Minecraft 1.21.1 / NeoForge.
+- **Projeto e arquivo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/10081538).
+- **Categorias oficiais:** Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; arquivo oficial conciliado, sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem o registro.
+
+## Auditoria incremental: 1.1.1427-1.21.1-snapshot → 1.1.1435-1.21.1-snapshot
+
+Publicação 06/12/2026. Releases oficiais intermediárias NeoForge 1.21.1: [1428](https://github.com/ldtteam/minecolonies/releases/tag/v1.21.1-1.1.1428-snapshot) (03/12, #11911 NPE de altura); [1429](https://github.com/ldtteam/minecolonies/releases/tag/v1.21.1-1.1.1429-snapshot) (03/12, #11854 Blocks Rework, sem extrapolar detalhes não publicados); [1431](https://github.com/ldtteam/minecolonies/releases/tag/v1.21.1-1.1.1431-snapshot) (06/12, #11908 timeout de navegação, #11910 permissões de interação livre com entidades por tag); [1433](https://github.com/ldtteam/minecolonies/releases/tag/v1.21.1-1.1.1433-snapshot) (06/12, #11905 tags fora de limites do builder, #11915 chapéus natalinos); [1434](https://github.com/ldtteam/minecolonies/releases/tag/v1.21.1-1.1.1434-snapshot) (#11913 construir sobre neve em vez de limpar); [1435](https://github.com/ldtteam/minecolonies/releases/tag/v1.21.1-1.1.1435-snapshot) (#11886 transferência de itens ao pedido do cidadão usa transferência em vez de extração/inserção). 1430 e 1432 não constam como publicações independentes nas fontes consultadas. Mínimos declarados: Structurize 1.0.837-1.21.1-snapshot, MultiPiston 1.2.51-1.21.1-snapshot, BlockUI 1.0.199-1.21.1-snapshot, Domum Ornamentum 1.0.223-snapshot; índice histórico respectivamente 1.0.840, 1.2.58, 1.0.212, 1.0.236, sem comprovação de runtime. Opcionais JEI 19.19.6.235, JourneyMap 1.21.1-6.0.0-beta.29, Dynamic Trees 1.5.0-BETA07. QA pendente: builder, navegação, permissões, pedidos, transferência e addons.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — MineColonies — 1.1.1427-1.21.1-snapshot
 
 ## Propriedades vigentes — 01/12/2026
 

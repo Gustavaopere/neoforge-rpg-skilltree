@@ -1,4 +1,23 @@
-# InsaneLib
+# InsaneLib — 2.5.3.1
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 331
+- **JAR instalado (declaração do usuário):** `insanelib-2.5.3.1.jar`
+- **Versão publicada e declarada instalada:** `2.5.3.1` (Release); Minecraft 1.21.1 / NeoForge.
+- **Projeto e arquivo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/insanelib/files/9548012).
+- **Categorias oficiais:** API and Library.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; arquivo oficial conciliado, sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem o registro.
+
+## Auditoria incremental: 2.4.33.0 → 2.5.3.1
+
+Publicação 10/11/2026, última para NeoForge 1.21.1 no catálogo consultado. A auditoria individual anterior de 2.4.33.1 a 2.5.3.1, preservada abaixo, já descreve as versões intermediárias. Promoção documental para a versão efetivamente declarada. Alterações relevantes: interface de configuração, separação cliente/servidor, componentes de item e limite de pilha; 2.5.3.0 adiciona atributo de mineração no ar; 2.5.3.1 corrige carregamento inicial de receitas condicionais de datapack. Revisar consumidores (incluindo Enhanced AI), configs e receitas. EvalEx antigo embarcado não foi revalidado no novo JAR.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — InsaneLib
 
 ## Propriedades do registro
 

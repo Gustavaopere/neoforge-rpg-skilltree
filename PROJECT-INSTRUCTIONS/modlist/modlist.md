@@ -105,7 +105,7 @@ Instalação declarada; ordem física histórica preservada. Quatro bumps e uma 
 - #200 Create Propulsion: Simulated: `1.1.5` → [`2.0`](https://www.curseforge.com/minecraft/mc-mods/create-propulsion-simulated/files/9879806). [Dossier](Addons%20%2B%20Create%20%2B%20Player%20Transport%20%2B%20Technology/%E2%9C%85-create-propulsion-simulated%20v2.0.md). Sable >=2.0.6; índice 2.0.5. Config/tilt/wing migration; QA pendente.
 - #473 Reese's Sodium Options: `2.2.7-beta.1+mc1.21.1` → [`2.2.7-beta.2+mc1.21.1`](https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options/files/9922679). [Dossier](Miscellaneous/%E2%9C%85-reeses-sodium-options%20v2.2.7-beta.2%2Bmc1.21.1.md). Sodium exato 0.8.14-beta.3; índice beta.2, item 14; conflito Sodium Options API a reconciliar.
 - #047 Ars Nouveau: `5.13.1` → [`5.14.0`](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau/files/9924713). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Cosmetic%20%2B%20Magic%20%2B%20Mobs/%E2%9C%85-ars-nouveau%20v5.14.0.md). 5.13.2–.5 e 5.14.0 individualizadas; ABI/metadata pendentes.
-- #395 MineColonies: `1.1.1426-1.21.1-snapshot` → [`1.1.1427-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9941220). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1427-1.21.1-snapshot.md). Fix hover; requisitos publicados mantidos.
+- #395 MineColonies: `1.1.1426-1.21.1-snapshot` → [`1.1.1427-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9941220). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1435-1.21.1-snapshot.md). Fix hover; requisitos publicados mantidos.
 - #135 Create: Blaze Burner Fuels: `1.0.2` → `1.0.2` ([catálogo](https://www.curseforge.com/minecraft/mc-mods/create-blaze-burner-fuels/files/all)). [Dossier](Automation%20%2B%20Create%20%2B%20Energy%20%2B%20Ores%20and%20Resources%20%2B%20Processing/%E2%9C%85-create-blaze-burner-fuels%20v1.0.2.md). Revalidado; nenhuma versão posterior localizada.
 
 
@@ -153,7 +153,7 @@ Oito versões declaradas sincronizadas; posições e categorias preservadas. Tab
 - #336 Integrated Villages: `1.3.3+1.21.1-neoforge` → [`1.4.0+1.21.1-neoforge`](https://www.curseforge.com/minecraft/mc-mods/integrated-villages/files/9804662). [Dossier](Adventure%20and%20RPG%20%2B%20Create%20%2B%20Magic%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-villages%20v1.4.0%2B1.21.1-neoforge.md).
 - #587 Zeta: `1.1-40` → [`1.1-41`](https://www.curseforge.com/minecraft/mc-mods/zeta/files/9804404). [Dossier](API%20and%20Library/%E2%9C%85-zeta%20v1.1-41.md).
 - #419 Not Enough Glyphs: `4.6.2` → [`4.6.4`](https://www.curseforge.com/minecraft/mc-mods/not-enough-glyphs/files/9812830). [Dossier](Addons%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-not-enough-glyphs%20v4.6.4.md).
-- #046 Ars 'n Spells: `3.3.4` → [`3.4.3`](https://www.curseforge.com/minecraft/mc-mods/ars-n-spells/files/9847936). [Dossier](Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.3.md).
+- #046 Ars 'n Spells: `3.3.4` → [`3.4.3`](https://www.curseforge.com/minecraft/mc-mods/ars-n-spells/files/9847936). [Dossier](Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.5.md).
 - #321 Integrated Dungeons and Structures: `1.13.7+1.21.1-neoforge` → [`1.14.0+1.21.1-neoforge`](https://www.curseforge.com/minecraft/mc-mods/idas/files/9804397). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Create%20%2B%20Structures%20%2B%20World%20Gen/%E2%9C%85-integrated-dungeons-and-structures-idas%20v1.14.0%2B1.21.1-neoforge.md).
 - #284 Create: Fluid: `2.1.6` → [`2.1.7`](https://www.curseforge.com/minecraft/mc-mods/create-fluid/files/9791292). [Dossier](Addons%20%2B%20Create/%E2%9C%85-create-fluid%20v2.1.7.md).
 - #179 Create: Cyber Goggles: mantido 8.8.3. [Modrinth 8.8.5](https://modrinth.com/mod/create-cyber-goggles/version/neoforge-1.21.1-8.8.5) aparece no índice de busca oficial; ficha não abriu, distribuição específica CurseForge nova não confirmada. 8.8.6 no source não comprova publicação. Sem bump.
@@ -199,7 +199,7 @@ Instalação declarada pelo usuário, sem releitura física. Seis bumps e duas r
 
 Instalação declarada pelo usuário; JARs físicos e metadata interna não relidos. Posições originais preservadas. Gates antigos são históricos; linhas vigentes governam a versão declarada. Dependências e QA pendentes não bloqueiam a atualização documental.
 
-- #395 MineColonies: `1.1.1423-1.21.1-snapshot` → [`1.1.1426-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9800310). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1427-1.21.1-snapshot.md).
+- #395 MineColonies: `1.1.1423-1.21.1-snapshot` → [`1.1.1426-1.21.1-snapshot`](https://www.curseforge.com/minecraft/mc-mods/minecolonies/files/9800310). [Dossier](Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1435-1.21.1-snapshot.md).
 - #491 Sable: Ragdoll - Patch: `1.9` → [`1.9.2`](https://www.curseforge.com/minecraft/mc-mods/sable-ragdoll-patch/files/9770322). [Dossier](Bug%20Fixes/%E2%9C%85-sable-ragdolls-patch%20v1.9.2.md).
 - #520 Sophisticated Storage Create Integration: `0.1.21` → [`0.1.23`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration/files/9151604). [Dossier](Addons%20%2B%20Storage/%E2%9C%85-sophisticated-storage-create-integration%20v0.1.25.md).
 - #314 Hexalia: `1.3.7` → [`1.3.8.3`](https://www.curseforge.com/minecraft/mc-mods/hexalia/files/9819891). [Dossier](Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Mobs%20%2B%20World%20Gen/%E2%9C%85-hexalia%20v1.3.8.3.md).
@@ -960,7 +960,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 043 | Ars Elemancy | `ars_elemancy-1.21.1-1.18.3.jar` | `1.18.3` | `Addons + Armor, Tools, and Weapons + Magic` | 19/09/2026 - 16:06 |
 | 044 | Ars Elemental | `ars_elemental-1.21.1-0.7.11.3.jar` | `0.7.11.3` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 22/11/2026 - 15:25 |
 | 045 | Ars Hex Unity | `ars_hex-1.21.1-5.0.4b.jar` | `5.0.4b` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 17/11/2026 - 18:34 |
-| 046 | Ars 'n Spells | `ars_n_spells-3.4.3.jar` | `3.4.3` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Magic + Utility & QoL` | 27/11/2026 - 15:39 |
+| 046 | Ars 'n Spells | `ars_n_spells-3.4.5.jar` | `3.4.5` Release (instalação declarada; metadata não relida) | `Addons + Adventure and RPG + Magic + Utility & QoL` | 07/12/2026 - 21:39 |
 | 047 | Ars Nouveau | `ars_nouveau-1.21.1-5.14.0.jar` | `5.14.0` Release (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Cosmetic + Magic + Mobs` | 01/12/2026 - 16:00 |
 | 048 | Ars Polymorphia | `ars_polymorphia-1.0.3.jar` | `1.0.3` | `Addons + Magic + Storage + Utility & QoL` | 17/11/2026 - 16:11 |
 | 049 | Ars Sable | `ars_sable-1.21.1-1.3.0.jar` | `1.3.0` Release (instalação declarada; metadata não relida) | `Addons + API and Library + Magic + Utility & QoL` | 01/12/2026 - 16:36 |
@@ -1241,7 +1241,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 328 | Immersive Furniture | `immersive_furniture-neoforge-0.5.0-1.21.1.jar` | `0.5.0` Release (instalação declarada; metadata não relida) | `Cosmetic + Storage` | 27/11/2026 - 15:28 |
 | 329 | Immersive Portal - Iron's Spells 'n Spellbooks Addon | `immersive_portal_irons_spells_n_spellbooks_addon-1.0.1.jar` | `1.0.1` | `Magic + Player Transport` | 24/09/2026 - 22:53 |
 | 330 | Immersive Portals: True Immersion | `immersive_portals_true_immersion-2.0.4.jar` | `2.0.4` | `Addons` | 24/09/2026 - 22:53 |
-| 331 | InsaneLib | `insanelib-2.4.33.0.jar` | `2.4.33.0` | `API and Library` | 17/11/2026 - 16:15 |
+| 331 | InsaneLib | `insanelib-2.5.3.1.jar` | `2.5.3.1` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 21:39 |
 | 332 | Integrated API | `integrated_api-neoforge-1.21.1-1.10.0.jar` | `1.10.0` Release (instalação declarada; metadata não relida; limites de auditoria no dossier) | `Adventure and RPG + API and Library + Structures + World Gen` | 27/11/2026 - 16:02 |
 | 333 | Integrated Cataclysm | `integrated_cataclysm-1.0.6+1.21.1-neoforge.jar` | `1.0.6+1.21.1-neoforge` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Create + World Gen` | 24/09/2026 - 23:17 |
 | 334 | Integrated Simply Swords | `integrated_simply_swords-1.4.0+1.21.1-neoforge.jar` | `1.4.0+1.21.1-neoforge` | `Addons + Adventure and RPG + Armor, Tools, and Weapons` | 24/09/2026 - 23:18 |
@@ -1267,7 +1267,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 355 | Just Enough Professions (JEP) | `JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar` | `4.0.5` | `Addons + Map and Information + Utility & QoL` | 25/09/2026 - 02:10 |
 | 356 | Just Enough Resources (JER) | `JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar` | `1.6.0.17` | `Addons + Biomes + Map and Information + Mobs + Ores and Resources` | 21/11/2026 - 12:52 |
 | 357 | KilaGraph | `kilagraph-neoforge-1.21.1-21.1.0.17.jar` (basename corroborado; ficha individual CF não recuperada) | `21.1.0.17` Release (instalação declarada; metadata não relida) | `API and Library + Utility & QoL` | 27/11/2026 - 15:28 |
-| 358 | Kiwi 🥝 (Neo/Forge) | `Kiwi-1.21.1-NeoForge-15.8.7.jar` | `15.8.7+neoforge` | `API and Library` | 25/09/2026 - 02:11 |
+| 358 | Kiwi 🥝 (Neo/Forge) | `Kiwi-1.21.1-NeoForge-15.8.9.jar` | `15.8.9` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 21:39 |
 | 359 | Knight Lib | `knightlib-neoforge-1.21.1-2.0.5.jar` | `2.0.5` | `API and Library` | 22/11/2026 - 19:29 |
 | 360 | Konkrete | `konkrete_neoforge_1.9.9_MC_1.21.jar` | `1.9.9` | `API and Library` | 25/09/2026 - 02:11 |
 | 361 | Kotlin for Forge | `kotlinforforge-5.12.0-all.jar` | `5.12.0` | `API and Library` | 22/11/2026 - 00:44 |
@@ -1298,7 +1298,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 392 | Mechanicals Lib | `mechanicals-1.21.1-1.1.6.jar` | `1.1.6` | `API and Library` | 25/09/2026 - 12:31 |
 | 393 | Melody | `melody_neoforge_1.0.10_MC_1.21.jar` | `1.0.10` | `API and Library` | 25/09/2026 - 12:31 |
 | 394 | MezzConfig | `mezz_config-1.21.1-neoforge-0.5.9.jar` | `0.5.9` | `API and Library` | 17/11/2026 - 15:09 |
-| 395 | MineColonies | `minecolonies-1.1.1427-1.21.1-snapshot.jar` | `1.1.1427-1.21.1-snapshot` Beta (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures` | 01/12/2026 - 16:00 |
+| 395 | MineColonies | `minecolonies-1.1.1435-1.21.1-snapshot.jar` | `1.1.1435-1.21.1-snapshot` Beta (instalação declarada; metadata não relida) | `Adventure and RPG + Armor, Tools, and Weapons + Automation + Storage + Structures` | 07/12/2026 - 21:39 |
 | 396 | Compatibility addon for MineColonies | `MineColonies_Compatibility-1.21.1-3.57.jar` | `3.57` | `Addons + Utility & QoL` | 18/11/2026 - 08:55 |
 | 397 | Tweaks addon for MineColonies | `MineColonies_Tweaks-1.21.1-3.36.jar` | `3.36` Beta (instalação declarada; metadata não relida) | `Addons + Utility & QoL` | 01/12/2026 - 16:36 |
 | 398 | Miner's Delight + | `minersdelight-1.21.1-1.4.5.jar` | `1.4.5` | `Cosmetic + Farming + Food` | 25/09/2026 - 12:31 |
@@ -1344,7 +1344,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 439 | Pehkui | `Pehkui-3.8.3+1.21-neoforge.jar` | `3.8.3+1.21-neoforge` | `API and Library` | 25/09/2026 - 15:17 |
 | 440 | Petrolpark Library | `petrolpark-1.21.1-1.5.13.jar` | `1.5.13` Beta (instalação declarada) | `Addons + API and Library + Create` | 27/11/2026 - 15:17 |
 | 441 | Presence Footsteps x Sable (Aeronautics Compat) | `pfsable-1.0.jar` | `1.0` | `Cosmetic + Utility & QoL` | 25/09/2026 - 15:17 |
-| 442 | Photon | `photon-neoforge-1.21.1-2.2.6.a-all.jar` | `2.2.6.a` | `API and Library + Magic + Technology + Utility & QoL` | 22/11/2026 - 00:44 |
+| 442 | Photon | `photon-neoforge-1.21.1-2.2.12-all.jar` | `2.2.12` Release (instalação declarada; metadata não relida) | `API and Library + Magic + Technology + Utility & QoL` | 07/12/2026 - 21:39 |
 | 443 | Pickable Health Orbs | `pickable_orbs-1.21.1-1.0.0.jar` | `1.21.1-1.0.0` | `Adventure and RPG + Magic + Utility & QoL` | 26/09/2026 - 02:32 |
 | 444 | Placebo | `Placebo-1.21.1-9.9.2.jar` | `9.9.2` | `API and Library` | 26/09/2026 - 02:32 |
 | 445 | Platform | `Platform-neoforge-1.21.1-1.3.3.jar` | `1.3.3` | `API and Library` | 17/11/2026 - 18:22 |
@@ -1834,14 +1834,14 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 
 | Pedido | Projeto | Dossiê | Versão documental/física preservada | Upstream 22/10/2026 | Estado |
 |---:|---|---|---|---|---|
-| 01 | MineColonies | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1427-1.21.1-snapshot.md) | `1.1.1387-1.21.1-snapshot` | 1.1.1403 Release; 1.1.1405-snapshot Beta | **PENDENTE; snapshot BLOQUEADO** |
+| 01 | MineColonies | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1435-1.21.1-snapshot.md) | `1.1.1387-1.21.1-snapshot` | 1.1.1403 Release; 1.1.1405-snapshot Beta | **PENDENTE; snapshot BLOQUEADO** |
 | 02 | Easy NPC | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.20.0.md) | `7.12.1` | 7.17.0 | **COORDENADO com Core/UI/EME** |
 | 03 | Alex's Mobs Continued | [Abrir `.md`](./Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) | `2.1.13` | 2.2.4 (Release NeoForge 1.21.1, 19/10) | **PENDENTE QA — nova Release 2.2.4; cadeia 2.1.14→2.2.4 auditada** |
-| 04 | Ars 'n Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.3.md) | `3.3.4` | 3.3.7 | **PENDENTE** |
-| 05 | Photon | [Abrir `.md`](./API%20and%20Library%20%2B%20Magic%20%2B%20Technology%20%2B%20Utility%20%26%20QoL/%E2%9C%85-photon%20v2.2.6.a.md) | `2.2.6.a` | 2.2.8 | **PENDENTE** |
+| 04 | Ars 'n Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.5.md) | `3.3.4` | 3.3.7 | **PENDENTE** |
+| 05 | Photon | [Abrir `.md`](./API%20and%20Library%20%2B%20Magic%20%2B%20Technology%20%2B%20Utility%20%26%20QoL/%E2%9C%85-photon%20v2.2.12.md) | `2.2.6.a` | 2.2.8 | **PENDENTE** |
 | 06 | Forgified Fabric API | [Abrir `.md`](./Technology/%E2%9C%85-forgified-fabric-api%20v0.116.15%2B2.3.5%2B1.21.1.md) | `0.116.15+2.3.5+1.21.1` | 0.116.15+2.3.6+1.21.1 | **PENDENTE** |
 | 07 | BCLib: New Dawn | [Abrir `.md`](./API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.31.md) | `21.0.26` | 21.0.28 | **COORDENADO NEW DAWN** |
-| 08 | InsaneLib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-insanelib%20v2.4.33.0.md) | `2.4.33.0` | 2.4.33.1 | **PENDENTE** |
+| 08 | InsaneLib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-insanelib%20v2.5.3.1.md) | `2.4.33.0` | 2.4.33.1 | **PENDENTE** |
 | 09 | Create: Teleporters | [Abrir `.md`](./Create%20%2B%20Energy%2C%20Fluid%2C%20and%20Item%20Transport%20%2B%20Technology/%E2%9C%85-create-teleporters-remastered%20v2.0.2b.md) | `2.0.2b` | 3.0.1b | **PENDENTE** |
 | 10 | Petrolpark Library | [Abrir `.md`](./Addons%20%2B%20API%20and%20Library%20%2B%20Create/%E2%9C%85-petrolparks-library%20v1.5.13.md) | `1.5.11` | 1.5.11 Release estável; 1.5.12 Beta (19/10) | **1.5.11 Release mantida; 1.5.12 Beta bloqueada para promoção** |
 | 11 | Punchy! - First person animations | [Abrir `.md`](./API%20and%20Library%20%2B%20Cosmetic%20%2B%20Map%20and%20Information/%E2%9C%85-punchy%20v2.7e.md) | `2.7e` | 3.2b (12/11) | **AUDITORIA DOCUMENTAL CONCLUÍDA EM 17/11**: releases NeoForge 1.21.1 até 3.2b, incluindo 3.1b/3.2/3.2a arquivadas, verificadas com changelogs por file ID; runtime 2.7e e QA da bridge Epic Fight pendentes |

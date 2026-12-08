@@ -1,4 +1,23 @@
-# Photon
+# Photon — 2.2.12
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 442
+- **JAR instalado (declaração do usuário):** `photon-neoforge-1.21.1-2.2.12-all.jar`
+- **Versão publicada e declarada instalada:** `2.2.12` (Release); Minecraft 1.21.1 / NeoForge.
+- **Projeto e arquivo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/photon/files/10077595).
+- **Categorias oficiais:** API and Library + Magic + Technology + Utility & QoL.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; arquivo oficial conciliado, sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem o registro.
+
+## Auditoria incremental: 2.2.6.a → 2.2.12
+
+Histórico anterior preservado abaixo: 2.2.7, 2.2.8, 2.2.9, 2.2.10, 2.2.11 e [2.2.11.a](https://www.curseforge.com/minecraft/mc-mods/photon/files/9684468) (18/11: crash ao redimensionar janela na inicialização). 2.2.12 (06/12): configurações de emitter (prewarm, delay, speed, playOnAwake, stop actions, seed, emissão por distância, gravidade/escala e fonte de velocidade); forças estilo Unity, rotação, curl noise, triggers/cápsula, máscaras/mesh, limite e herança de subemitters, trails locais/ribbon, orientação/pivôs/stretch/sorting/camera anchor, animação UV, gradientes/curvas, RNG por canal; unpack de prefabs, stencil portals, KilaMaterial parallax/distortion, cores e 24 parâmetros dirigidos, projeção sRGB/DOF/foco/lente; UI de popups, undo/tema/traduções, desempenho/memória e correções de física/trails. Autor informa preservação do comportamento de efeitos existentes. Selecionado JAR principal all, não sources ou artefato adicional. Changelog atualiza LDLib2 para 2.2.49 (índice #370 2.2.48, aguarda sincronização própria) e KilaGraph 21.1.0.18; novo conteúdo embarcado e relação top-level não verificados. QA pendente de efeitos e integração.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — Photon
 
 ## Propriedades do registro
 

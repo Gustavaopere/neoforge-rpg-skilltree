@@ -1,4 +1,23 @@
-# Ars 'n Spells — 3.4.3
+# Ars 'n Spells — 3.4.5
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 046
+- **JAR instalado (declaração do usuário):** `ars_n_spells-3.4.5.jar`
+- **Versão publicada e declarada instalada:** `3.4.5` (Release); Minecraft 1.21.1 / NeoForge.
+- **Projeto e arquivo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ars-n-spells/files/10096056).
+- **Categorias oficiais:** Addons + Adventure and RPG + Magic + Utility & QoL.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; arquivo oficial conciliado, sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem o registro.
+
+## Auditoria incremental: 3.4.3 → 3.4.5
+
+[3.4.4](https://www.curseforge.com/minecraft/mc-mods/ars-n-spells/files/10064910) (05/12): filtra proxies internos ars_cross_ antes da indexação JEI Arcane Anvil, reduz alocações, faixa opcional Iron's Spells [1.21.1-3.15.0,1.21.1-4.0.0), shims para 3.15.0–3.15.4, fallback raycasts. Autor relata 500 GameTests, não executados localmente. 3.4.5 (06/12): endurece /ans glyph inventory export, isola falhas por magia com logging, fallback escola evocation e guardas rarity/null; catálogos opcionais embarcados ativados conforme addon presente e arquivados na remoção; irons_envelope_15 desativado por padrão, níveis XI–XV, config/ars_n_spells/bundled_catalogs.json ou -Dans.bundledCatalogs=irons_envelope_15. Oito integrações novas explicitamente Forge 1.20.1 não são atribuídas a NeoForge 1.21.1. Protocolo 13 permanece. Título da publicação tem erro 1.211, mas filtros oficiais indicam 1.21.1 NeoForge. Manifesto não inspecionado; QA de JEI, exportação e addons pendente.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — Ars 'n Spells — 3.4.3
 
 ## Propriedades vigentes — 27/11/2026
 

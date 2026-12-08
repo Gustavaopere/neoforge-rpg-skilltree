@@ -1,4 +1,23 @@
-# Kiwi
+# Kiwi 🥝 (Neo/Forge) — 15.8.9
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 358
+- **JAR instalado (declaração do usuário):** `Kiwi-1.21.1-NeoForge-15.8.9.jar`
+- **Versão publicada e declarada instalada:** `15.8.9` (Release); Minecraft 1.21.1 / NeoForge.
+- **Projeto e arquivo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kiwi/files/9975988).
+- **Categorias oficiais:** API and Library.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; arquivo oficial conciliado, sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem o registro.
+
+## Auditoria incremental: 15.8.7+neoforge → 15.8.9
+
+Publicação 02/12/2026. O changelog inclui 15.8.8 (restauração de KiwiDataGen.class no build.gradle) e 15.8.9 (correção de crash de inicialização, issue #118). O catálogo NeoForge 1.21.1 passa de 15.8.7 a 15.8.9; 15.8.8 é entrada de changelog, sem arquivo independente confirmado. A metadata antiga 15.8.7+neoforge não prova o sufixo da versão nova. Consumidor histórico Lychee 6.7.0: revisar inicialização e integração; conteúdo embarcado do novo JAR não inspecionado.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — Kiwi
 
 ## Propriedades do registro
 
