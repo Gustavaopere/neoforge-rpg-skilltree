@@ -91,7 +91,7 @@ Sete bumps; CreativeCore 2.13.56 revalidada no catálogo oficial, sem bump. Resp
 
 Instalação declarada; posição física histórica preservada; três bumps. QA e metadata binária pendentes.
 
-- #066 BCLib: New Dawn: `21.0.29` → [`21.0.31`](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/all). [Dossier](API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.31.md).
+- #066 BCLib: New Dawn: `21.0.29` → [`21.0.31`](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/all). [Dossier](API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.32.md).
 - #518 Sophisticated Core: `1.5.43` → [`1.5.44`](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core/files/9893448). [Dossier](API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md).
 - #379 Loot Journal: Pickup Notifier 🧩 NeoForge: `6.2.1` → [`6.2.2`](https://www.curseforge.com/minecraft/mc-mods/loot-journal-neoforge/files/8922056). [Dossier](Adventure%20and%20RPG%20%2B%20Cosmetic%20%2B%20Map%20and%20Information%20%2B%20Utility%20%26%20QoL/%E2%9C%85-loot-journal%20v6.2.2.md).
 - #450 Pondus Inventory [Sable]: 0.15-Beta revalidada no catálogo oficial (Release), sem nova versão; revisão de 27/11 preservada.
@@ -980,7 +980,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 063 | Backported Spells: Iron's Spells x Vanilla Backport | `backportedspellbooks-0.1.2.jar` | `0.1.2 (distribuição/filename); metadata runtime 0.1.0` | `Addons + Adventure and RPG + Armor, Tools, and Weapons + Magic` | 19/09/2026 - 18:23 |
 | 064 | Balm | `balm-neoforge-1.21.1-21.0.65.jar` | `21.0.65` | `API and Library` | 18/11/2026 - 09:30 |
 | 065 | Battle Arts - API | `battle_arts_api-21.17.7-mc1.21.1-neoforge.jar` | `21.17.7` | `Addons + API and Library` | 19/09/2026 - 21:35 |
-| 066 | BCLib: New Dawn | `bclib-21.0.31.jar` | `21.0.31` Release (instalação declarada; metadata não relida) | `API and Library + Biomes + Utility & QoL + World Gen` | 01/12/2026 - 16:09 |
+| 066 | BCLib: New Dawn | `bclib-21.0.32.jar` | `21.0.32` Release (instalação declarada; metadata não relida) | `API and Library + Biomes + Utility & QoL + World Gen` | 07/12/2026 - 21:39 |
 | 067 | Create: Bells & Whistles | `bellsandwhistles-0.4.7-1.21.1.jar` | `0.4.7-1.21.1` | `Cosmetic + Create + Player Transport + Technology + Utility & QoL` | 19/09/2026 - 21:35 |
 | 068 | Better Advanced Tooltips | `better-advanced-tooltips-2101.1.0-build.5.jar` | `2101.1.0-build.5` | `API and Library + Map and Information + Utility & QoL` | 19/09/2026 - 21:35 |
 | 069 | Better Library | `better_lib-neoforge-1.21.1-1.0.111.jar` | `1.0.111` | `API and Library + Server Utility + Utility & QoL` | 18/11/2026 - 07:24 |
@@ -1151,7 +1151,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 237 | Create: Dynamic Village | `dynamicvillage-0.9-1.21.1.jar` | `0.9` | `Cosmetic + Create + Structures + Technology + World Gen` | 24/09/2026 - 11:14 |
 | 238 | Easy Model Entities | `easy_model_entities-neoforge-1.21.1-2.4.0.jar` | `2.4.0 do JAR; metadata runtime sem versão` | `Adventure and RPG + API and Library + Automation + Mobs + Utility & QoL` | 22/10/2026 - 22:49 |
 | 239 | Easy NPC: Core | `easy_npc-neoforge-1.21.1-7.20.0.jar` | `7.20.0 (JAR/usuário; metadata nova não lida)` | `Adventure and RPG + API and Library` | 22/11/2026 - 08:10 |
-| 240 | Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.20.0.jar` | `7.20.0` | `Adventure and RPG + API and Library` | 22/11/2026 - 19:13 |
+| 240 | Easy NPC | `easy_npc_bundle-neoforge-1.21.1-7.22.2.jar` | `7.22.2` Release (instalação declarada; metadata não relida) | `Adventure and RPG + API and Library` | 07/12/2026 - 21:39 |
 | 241 | Easy NPC: Config UI | `easy_npc_config_ui-neoforge-1.21.1-7.20.0.jar` | `7.20.0` | `Utility & QoL` | 22/11/2026 - 15:25 |
 | 242 | Ecliptic Seasons: MultiMod Patch | `Ecliptic-Seasons-MultiMod-Patch-1.21.1-neoforge-0.32.1.jar` | `0.32.1` | `Addons + Utility & QoL` | 24/09/2026 - 14:02 |
 | 243 | Ecliptic Seasons | `EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar` | `0.15.6.0.1` Release (instalação declarada) | `Adventure and RPG + Cosmetic + Farming + Utility & QoL` | 27/11/2026 - 15:17 |
@@ -1338,7 +1338,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 433 | ParCool! ~ Minecraft Parkour ~ | `ParCool-1.21.1-4.0.0.3.jar` | `4.0.0.3` | `Adventure and RPG + Miscellaneous + Utility & QoL` | 19/11/2026 - 19:11 |
 | 434 | Particle Effects | `ParticleEffects-1.7.0-1.21.1-neoforge.jar` | `1.7.0` | `Cosmetic + Utility & QoL` | 22/11/2026 - 09:01 |
 | 435 | Particle Rain | `particlerain-4.0.4-1.21.1-neoforge.jar` | `4.0.4` | `Cosmetic` | 22/11/2026 - 15:59 |
-| 436 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.5.7.jar` | `1.5.7` | `Cosmetic` | 17/11/2026 - 16:14 |
+| 436 | Particular ✨ Reforged | `particular-1.21.1-NeoForge-1.6.2.jar` | `1.6.2` Release (instalação declarada; metadata não relida) | `Cosmetic` | 07/12/2026 - 21:39 |
 | 437 | PartiCull | `PartiCull-neoforge-1.21.1-v2.0.jar` | `2.0` | `Performance + Utility & QoL` | 21/11/2026 - 23:12 |
 | 438 | Patchouli | `Patchouli-1.21.1-93-NEOFORGE.jar` | `1.21.1-93-NEOFORGE` | `API and Library` | 25/09/2026 - 15:17 |
 | 439 | Pehkui | `Pehkui-3.8.3+1.21-neoforge.jar` | `3.8.3+1.21-neoforge` | `API and Library` | 25/09/2026 - 15:17 |
@@ -1434,7 +1434,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 532 | Create: Deep Seas - Lava Fix | `submarinefix-1.0.1.jar` | `1.0.1` | `Bug Fixes + Create` | 27/09/2026 - 22:58 |
 | 533 | Subtle Effects | `SubtleEffects-neoforge-1.21.1-1.15.3.jar` | `1.15.3` | `Cosmetic + Miscellaneous` | 22/11/2026 - 09:03 |
 | 534 | SuperMartijn642's Config Lib | `supermartijn642configlib-1.1.8-neoforge-mc1.21.jar` | `1.1.8` | `API and Library` | 27/09/2026 - 22:58 |
-| 535 | SuperMartijn642's Core Lib | `supermartijn642corelib-1.1.24-neoforge-mc1.21.jar` | `1.1.24` | `API and Library` | 22/11/2026 - 00:44 |
+| 535 | SuperMartijn642's Core Lib | `supermartijn642corelib-1.1.27-neoforge-mc1.21.jar` | `1.1.27` Release (instalação declarada; metadata não relida) | `API and Library` | 07/12/2026 - 21:39 |
 | 536 | Supplementaries | `supplementaries-1.21.1-4.1.4-neoforge.jar` | `1.21.1-4.1.4` | `Cosmetic + Miscellaneous + Redstone + Storage` | 22/11/2026 - 08:09 |
 | 537 | Tectonic | `tectonic-3.0.28-neoforge-21.1.jar` | `3.0.28` | `World Gen` | 27/09/2026 - 23:18 |
 | 538 | TenshiLib (Forge/NeoForge) | `tenshilib-1.21.1-2.4.0-neoforge.jar` | `1.21.1-2.4.0-neoforge` | `API and Library` | 22/11/2026 - 15:59 |
@@ -1553,7 +1553,7 @@ O mesmo snapshot registra consumidores/bridges que **não podem ser ignorados** 
 
 | Ordem da solicitação | Projeto | Dossiê técnico | Última evidência física (snapshot histórico) | Candidato upstream NeoForge 1.21.1 / conclusão | Decisão e gate |
 |---:|---|---|---|---|---|
-| 01 | Easy NPC (bundle) | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.20.0.md) | `7.12.1` | `7.15.0` | 7.15.0 BLOQUEADO: EME 2.4.0 presente não atende `[2.5.0,3.0.0)`; 7.14.0 CANDIDATO CONDICIONAL: Core/UI declaram EME opcional `[2.4.0,3.0.0)`; JARs/QA pendentes |
+| 01 | Easy NPC (bundle) | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.22.2.md) | `7.12.1` | `7.15.0` | 7.15.0 BLOQUEADO: EME 2.4.0 presente não atende `[2.5.0,3.0.0)`; 7.14.0 CANDIDATO CONDICIONAL: Core/UI declaram EME opcional `[2.4.0,3.0.0)`; JARs/QA pendentes |
 | 02 | Create: Teleporters | [Abrir `.md`](./Create%20%2B%20Energy%2C%20Fluid%2C%20and%20Item%20Transport%20%2B%20Technology/%E2%9C%85-create-teleporters-remastered%20v2.0.2b.md) | `2.0.2b (filename); metadata 2.0.2` | `2.0.2b` | REVALIDADO: sem nova release 1.21.1 demonstrada |
 | 03 | Sophisticated Backpacks Create Integration | [Abrir `.md`](./Addons%20%2B%20Storage/%E2%9C%85-sophisticated-backpacks-create-integration%20v0.2.0.md) | `0.2.0` | `0.2.3.194` | PENDENTE: Backpacks ≥3.26.10 + Create ≥6.0.7 no source, linked storage/QA |
 | 04 | Sophisticated Core | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-sophisticated-core%20v1.5.44.md) | `1.5.1` | `1.5.11.2394` | PENDENTE: Core 1.5.11 candidato satisfaz piso 1.5.9 de Backpacks/Storage; ABI/QA |
@@ -1835,12 +1835,12 @@ A [issue oficial ParCool #521](https://github.com/alRex-U/ParCool/issues/521) de
 | Pedido | Projeto | Dossiê | Versão documental/física preservada | Upstream 22/10/2026 | Estado |
 |---:|---|---|---|---|---|
 | 01 | MineColonies | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20Armor%2C%20Tools%2C%20and%20Weapons%20%2B%20Automation%20%2B%20Storage%20%2B%20Structures/%E2%9C%85-minecolonies%20v1.1.1435-1.21.1-snapshot.md) | `1.1.1387-1.21.1-snapshot` | 1.1.1403 Release; 1.1.1405-snapshot Beta | **PENDENTE; snapshot BLOQUEADO** |
-| 02 | Easy NPC | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.20.0.md) | `7.12.1` | 7.17.0 | **COORDENADO com Core/UI/EME** |
+| 02 | Easy NPC | [Abrir `.md`](./Adventure%20and%20RPG%20%2B%20API%20and%20Library/%E2%9C%85-easy-npc-bundle%20v7.22.2.md) | `7.12.1` | 7.17.0 | **COORDENADO com Core/UI/EME** |
 | 03 | Alex's Mobs Continued | [Abrir `.md`](./Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) | `2.1.13` | 2.2.4 (Release NeoForge 1.21.1, 19/10) | **PENDENTE QA — nova Release 2.2.4; cadeia 2.1.14→2.2.4 auditada** |
 | 04 | Ars 'n Spells | [Abrir `.md`](./Addons%20%2B%20Adventure%20and%20RPG%20%2B%20Magic%20%2B%20Utility%20%26%20QoL/%E2%9C%85-ars-n-spells%20v3.4.5.md) | `3.3.4` | 3.3.7 | **PENDENTE** |
 | 05 | Photon | [Abrir `.md`](./API%20and%20Library%20%2B%20Magic%20%2B%20Technology%20%2B%20Utility%20%26%20QoL/%E2%9C%85-photon%20v2.2.12.md) | `2.2.6.a` | 2.2.8 | **PENDENTE** |
 | 06 | Forgified Fabric API | [Abrir `.md`](./Technology/%E2%9C%85-forgified-fabric-api%20v0.116.15%2B2.3.5%2B1.21.1.md) | `0.116.15+2.3.5+1.21.1` | 0.116.15+2.3.6+1.21.1 | **PENDENTE** |
-| 07 | BCLib: New Dawn | [Abrir `.md`](./API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.31.md) | `21.0.26` | 21.0.28 | **COORDENADO NEW DAWN** |
+| 07 | BCLib: New Dawn | [Abrir `.md`](./API%20and%20Library%20%2B%20Biomes%20%2B%20Utility%20%26%20QoL%20%2B%20World%20Gen/%E2%9C%85-bclib-new-dawn%20v21.0.32.md) | `21.0.26` | 21.0.28 | **COORDENADO NEW DAWN** |
 | 08 | InsaneLib | [Abrir `.md`](./API%20and%20Library/%E2%9C%85-insanelib%20v2.5.3.1.md) | `2.4.33.0` | 2.4.33.1 | **PENDENTE** |
 | 09 | Create: Teleporters | [Abrir `.md`](./Create%20%2B%20Energy%2C%20Fluid%2C%20and%20Item%20Transport%20%2B%20Technology/%E2%9C%85-create-teleporters-remastered%20v2.0.2b.md) | `2.0.2b` | 3.0.1b | **PENDENTE** |
 | 10 | Petrolpark Library | [Abrir `.md`](./Addons%20%2B%20API%20and%20Library%20%2B%20Create/%E2%9C%85-petrolparks-library%20v1.5.13.md) | `1.5.11` | 1.5.11 Release estável; 1.5.12 Beta (19/10) | **1.5.11 Release mantida; 1.5.12 Beta bloqueada para promoção** |

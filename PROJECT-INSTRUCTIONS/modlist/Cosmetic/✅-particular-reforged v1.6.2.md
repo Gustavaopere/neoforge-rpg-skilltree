@@ -1,4 +1,23 @@
-# Particular Reforged
+# Particular ✨ Reforged — 1.6.2
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 436
+- **JAR instalado (declaração do usuário):** `particular-1.21.1-NeoForge-1.6.2.jar`
+- **Versão publicada e declarada instalada:** `1.6.2` (Release); Minecraft 1.21.1 / NeoForge.
+- **Catálogo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/particular-reforged/files/all?page=1&version=1.21.1).
+- **Categorias oficiais:** Cosmetic.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; fontes de identificação e limites detalhados abaixo. Sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem registro.
+
+## Auditoria incremental: 1.5.7 → 1.6.2
+
+Catálogo confirma 1.6.0 e 1.6.1 (13/11) e 1.6.2 (03/12). Histórico detalhado abaixo preservado: 1.6.0 introduz novos efeitos (incluindo cascatas, arco-íris e screen shake), 1.6.1 ajusta aviso de atualização para mundos preexistentes e toggle updateNotice. [Changelog da versão exata 1.6.2 NeoForge 1.21.1](https://modrinth.com/mod/particular-reforged/version/cmqHOCrO): respiração fria considera temperatura local de Cold Sweat, Tough As Nails ou TerraFirmaCraft quando presentes; advancedSettings.emberSettings.emberBlocks aceita IDs/tags de blocos, com brasas condicionadas a estado lit quando aplicável; corrige arco-íris com shader packs, usando camada de céu texturizada e adição de luz, e compatibilidade com céu/sol e precipitação de TFC. Integrações opcionais não demonstram instalação dos mods citados. Client-side, revisar shaders, Sable, Particle Rain, PartiCull, configurações e performance; não presumir resultados de QA.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — Particular Reforged
 
 ## Propriedades do registro
 

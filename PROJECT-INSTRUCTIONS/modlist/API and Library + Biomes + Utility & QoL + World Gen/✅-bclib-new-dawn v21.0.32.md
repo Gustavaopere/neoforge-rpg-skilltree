@@ -1,4 +1,23 @@
-# BCLib: New Dawn — 21.0.31
+# BCLib: New Dawn — 21.0.32
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 066
+- **JAR instalado (declaração do usuário):** `bclib-21.0.32.jar`
+- **Versão publicada e declarada instalada:** `21.0.32` (Release); Minecraft 1.21.1 / NeoForge.
+- **Catálogo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/bclib-neoforge/files/all).
+- **Categorias oficiais:** API and Library + Biomes + Utility & QoL + World Gen.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; fontes de identificação e limites detalhados abaixo. Sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem registro.
+
+## Auditoria incremental: 21.0.31 → 21.0.32
+
+Release NeoForge 1.21.1 em 06/12/2026, projeto CF 1422283; file ID 10097875 e basename corroborados pela [listagem de modpack](https://modpacks.ch/modpacks/1829808/create-with-the-bros). Página individual CF inacessível; catálogo oficial confirma versão/loader. Evidência primária do delta: [comparação upstream 319ecb2…8867c54](https://github.com/Reijin2312/BCLib-New-Dawn/compare/319ecb2524fab2b4671e0d997d6483791e3c9b02...8867c543b1c23113cec2cea64087fbce4775e630) inclui mod_version 21.0.31→21.0.32, Minecraft 1.21.1, NeoForge 21.1.176 no build (não presumir mínimo de runtime). Commit 04f7057 atualiza formulário de bugs; 8867c54 adiciona opções wooden_furniture, wooden_utility_blocks e vanilla_wooden_utility_blocks (default true), para cadeiras/bancos e utilidades de madeira BetterEnd/BetterNether: filtra visibilidade criativa e receitas geradas, não remove registros de blocos. WoodenRecipeCompat prefere receitas de variantes efetivamente fornecidas por Woodworks/Quark (baús, estantes, escadas crimson/warped), removendo receitas BetterNether correspondentes após apply do RecipeManager; mantém variantes não sobrepostas. Fonte de código confirma intenção e implementação, não identidade byte-a-byte com JAR publicado. WorldWeaver #572 21.0.31 e WunderLib #573 21.0.10 no índice histórico; ranges novos não inspecionados. Testar creative tab, datapack reload, receitas com/sem Woodworks/Quark, saves existentes, consumidores BetterX, baús/portais e worldgen.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — BCLib: New Dawn — 21.0.31
 
 ## Propriedades vigentes — 01/12/2026
 

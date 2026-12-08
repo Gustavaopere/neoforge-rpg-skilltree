@@ -1,4 +1,23 @@
-# SuperMartijn642's Core Lib
+# SuperMartijn642's Core Lib — 1.1.27
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 535
+- **JAR instalado (declaração do usuário):** `supermartijn642corelib-1.1.27-neoforge-mc1.21.jar`
+- **Versão publicada e declarada instalada:** `1.1.27` (Release); Minecraft 1.21.1 / NeoForge.
+- **Catálogo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib/files/all).
+- **Categorias oficiais:** API and Library.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; fontes de identificação e limites detalhados abaixo. Sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem registro.
+
+## Auditoria incremental: 1.1.24 → 1.1.27
+
+Release 06/12/2026, CF file 10099424 e basename corroborados pelo [índice de distribuição](https://modpacks.ch/mods/minecraft/454372/supermartijn642-s-core-lib/versions/10099424) e [modpack publicado no CurseForge](https://www.curseforge.com/minecraft/modpacks/minefield-mods/files/10112953). Página individual CF não acessível na consulta; [changelog oficial do autor](https://supermartijn642.com/mods/supermartijn642s-core-lib/) confirma 1.1.27: Teleporter#includeMount passa a deixar outros passageiros para trás corretamente, aplica yaw de destino a entidades não-player na mesma dimensão e não desmonta passageiros quando falha teleporte do veículo. Fixes específicos de Fabric 1.18–1.20.6 e Forge 1.12 não atribuídos ao alvo. Histórico abaixo cobre 1.1.24a, 1.1.24b, 1.1.25, 1.1.26, 1.1.26a e 1.1.26b (ScreenUtils#withScissor respeita translação da model-view stack; [versão oficial NeoForge 1.21/1.21.1](https://modrinth.com/mod/supermartijn642s-core-lib/version/Bmsxj5pY)). 1.1.26c/d e 1.1.25a específicas de outras plataformas não incluídas como releases alvo. Sem dependência nova obrigatória demonstrada; revisar consumidores, GUI, teleporte e BlockEntity em runtime.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — SuperMartijn642's Core Lib
 
 > **Autoridade física atual — 27/09/2026.** `modlist(1).txt` contém 587 entradas top-level incluindo o modloader; este item ocupa a ordem física **#535**: JAR `supermartijn642corelib-1.1.24-neoforge-mc1.21.jar`, mod id `supermartijn642corelib`, runtime `1.1.24`, SHA-1 `e77709df2499085d6576584b883a33285b2996b9`.
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1

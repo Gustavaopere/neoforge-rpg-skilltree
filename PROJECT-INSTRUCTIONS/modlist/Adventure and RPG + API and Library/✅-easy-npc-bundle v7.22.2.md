@@ -1,4 +1,23 @@
-# Easy NPC — 7.20.0 (instalação declarada em 22/11/2026)
+# Easy NPC — 7.22.2
+
+## Estado documental vigente — 07/12/2026
+
+- **Posição física histórica:** 240
+- **JAR instalado (declaração do usuário):** `easy_npc_bundle-neoforge-1.21.1-7.22.2.jar`
+- **Versão publicada e declarada instalada:** `7.22.2` (Release); Minecraft 1.21.1 / NeoForge.
+- **Catálogo oficial:** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/easy-npc/files/all?page=1&pageSize=20&showAlphaFiles=hide&version=1.21.1).
+- **Categorias oficiais:** Adventure and RPG + API and Library.
+- **Proveniência:** atualização declarada pelo usuário em 07/12/2026; fontes de identificação e limites detalhados abaixo. Sem leitura de metadata/hash local nem teste de execução. Dependências documentais antigas não impedem registro.
+
+## Auditoria incremental: 7.20.0 → 7.22.2
+
+[Changelog da família 1.21.1, distribuição Bundle NeoForge 7.22.2](https://modrinth.com/mod/easy-npc/version/T75MtLkM). O catálogo CurseForge atualizado identifica o JAR alvo; a abertura do catálogo retornou cache de 7.21.0, portanto a confirmação complementar é a publicação Modrinth oficial. 7.21.0 (22/11): preserva dados de itens em trades (incluindo TaCZ), corrige migração de trades 1.20.1, interação mão vazia sem Config UI e segurança/tamanho de skins remotas; suporte a armas Iron's Arms 'n Artifice, comando de skin custom e ação SET_SKIN, transmissão de skins do servidor, OPEN_INVENTORY_SCREEN, seleção automática de ataque, avisos de ataque e sanitização de arquivos de skin. 7.22.2 (05/12): correções/validações de voo, ataques por equipe/tag/UUID, facções, profissões após reload, limite de execução por jogador, condições de diálogos/visibilidade, objetivos, distância/oclusão de nametag; corrige crash de pasta de skin ausente, salvamento de ações e persistência imediata de pose/escala/visibilidade. Adiciona teleport para owner/GM, clear_target e efeitos registrados em projéteis; melhora skin ausente e refatora Config UI. Não há headings 7.22.0 ou 7.22.1 no changelog da versão alvo; publicação independente dessas versões não comprovada. Mudanças funcionais são do Core/Config UI e não implementação autônoma do meta-Bundle. Core #239 e Config UI #241 7.20.0 aguardam seus lotes; alinhar versões de cliente/servidor, EME opcional >=2.6.0 citado no histórico e NeoForge testado 21.1.262; manifesto exato não relido. Backup de mundo/NPC e QA pendentes.
+
+## Histórico documental preservado
+
+> O conteúdo a seguir é o registro anterior à atualização de 07/12/2026, incluindo suas auditorias intermediárias. Valores antigos de versão/JAR, status e dependências não substituem o estado vigente acima. Nenhuma verificação de runtime é inferida.
+
+## Registro anterior — Easy NPC — 7.20.0 (instalação declarada em 22/11/2026)
 
 > **Estado vigente (declaração do usuário):** atualização `7.12.1` → **`7.20.0`**, arquivo oficial `easy_npc_bundle-neoforge-1.21.1-7.20.0.jar` ([publicação verificada](https://www.curseforge.com/minecraft/mc-mods/easy-npc/files/all?version=1.21.1)). A presença do binário novo foi declarada pelo usuário; o JAR no computador, seu hash e os metadados internos não foram lidos. Ordem física histórica #240 preservada.
 
