@@ -1,3 +1,7 @@
+## Sincronização documental — 08/12/2026 (item 3 — Fusion)
+
+- #294 Fusion (Connected Textures): `1.3.15+a` (metadata histórica da distribuição 1.3.15a) → [1.3.17](https://modrinth.com/mod/fusion-connected-textures/version/bMsje0Q7), NeoForge 1.21.1. [Dossier](API%20and%20Library%20%2B%20Cosmetic/fusion%20v1.3.17.md). Cadeia 1.3.15b/1.3.16/1.3.17 revalidada; 1.3.16a não localizada para o alvo. Basename e CF 10041117 corroborados por catálogo secundário; ficha CF individual inacessível. Instalação declarada, sem selo, paridade Notion, metadata local ou QA. Pasta e ordinal existentes preservados. Esta sincronização substitui os estados antigos de pendência de versão, mas não concede certificação ou inclusão estrutural nova. Busca global não exaustiva.
+
 ## Sincronização documental — 08/12/2026 (item 25)
 
 - #144 Create : New Furnitures: 2.0.2 → 2.0.5. [2.0.4](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10022011) e [2.0.5](https://www.curseforge.com/minecraft/mc-mods/create-new-furnitures/files/10044462) auditadas; catálogo com alphas não lista 2.0.3. Artefato e cinco categorias confirmados oficialmente. [Dossier](Addons%20%2B%20Cosmetic%20%2B%20Create%20%2B%20Structures%20%2B%20Utility%20%26%20QoL/%E2%9C%85-create-furnitures%20v2.0.5.md). Sem inspeção do JAR local ou QA.
@@ -1311,7 +1315,7 @@ Os dois novos mods substituem a solução de force-loading anterior, removida lo
 | 291 | FTB Teams (NeoForge) | `ftb-teams-neoforge-2101.1.11.jar` | `2101.1.11` | `API and Library` | 01/12/2026 - 15:48 |
 | 292 | FTB Ultimine (NeoForge) | `ftb-ultimine-neoforge-2101.1.15.jar` | `2101.1.15` | `Armor, Tools, and Weapons + Server Utility` | 24/09/2026 - 19:05 |
 | 293 | FTB XMod Compat | `ftb-xmod-compat-neoforge-21.1.15.jar` | `21.1.15` Release (instalação declarada; metadata não relida; basename corroborado por fonte secundária) | `API and Library` | 08/12/2026 - 18:33 |
-| 294 | Fusion (Connected Textures) | `fusion-1.3.15a-neoforge-mc1.21.1.jar` | `1.3.15+a` (metadata runtime); filename/release `1.3.15a` | `API and Library + Cosmetic` | 24/09/2026 - 19:05 |
+| 294 | Fusion (Connected Textures) | `fusion-1.3.17-neoforge-mc1.21.1.jar` (declarado; basename corroborado) | `1.3.17` (distribuição declarada; metadata interna não inspecionada; sem selo) | `API and Library + Cosmetic` | 08/12/2026 - 21:40 |
 | 295 | Fancy World Animations | `fwa-1.21.1-neoforge-1.3.10.jar` | `1.3.10` Release (instalação declarada) | `Cosmetic` | 27/11/2026 - 15:17 |
 | 296 | Fzzy Config | `fzzy_config-0.7.7+1.21+neoforge.jar` | `0.7.7+1.21+neoforge` | `API and Library + Utility & QoL` | 20/11/2026 - 18:36 |
 | 297 | Gabou's Libs | `gaboulibs-neoforge-1.9.jar` | `1.9` | `API and Library` | 24/09/2026 - 19:05 |
