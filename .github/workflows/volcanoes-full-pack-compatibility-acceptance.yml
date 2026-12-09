@@ -54,17 +54,21 @@ jobs:
             "$PWD/build/full-pack-acceptance/mods" \
             "$PWD/build/full-pack-acceptance/metadata"
 
+      - name: Audit full-pack fixture dependency closure
+        run: |
+          set -euo pipefail
+          python3 scripts/audit_script_mod_dependencies.py "$PWD/build/full-pack-acceptance/mods" --source-root "$PWD" \
+            | tee "$PWD/build/full-pack-acceptance/dependency-audit.json"
+
       - name: Prepare full-pack GameTest runtime
         shell: bash
         run: |
           set -euo pipefail
           RUN="$PWD/runs/gameTestServer"
-          mkdir -p "$RUN/mods" "$RUN/kubejs/startup_scripts" "$PWD/build/full-pack-acceptance"
+          mkdir -p "$RUN/mods" "$PWD/build/full-pack-acceptance"
           rm -rf "$RUN/world"
           rm -f "$RUN/mods"/*.jar
           cp "$PWD/build/full-pack-acceptance/mods"/*.jar "$RUN/mods/"
-          cp integration-templates/kubejs/startup_scripts/volcanoes_rns_worldgen.js \
-            "$RUN/kubejs/startup_scripts/volcanoes_rns_worldgen.js"
           printf 'eula=true\n' > "$RUN/eula.txt"
 
       - name: Run full-pack exact-host GameTests
@@ -82,11 +86,9 @@ jobs:
         run: |
           set -euo pipefail
           RUN="$PWD/runs/server"
-          mkdir -p "$RUN/mods" "$RUN/kubejs/startup_scripts"
+          mkdir -p "$RUN/mods"
           rm -f "$RUN/mods"/*.jar
           cp "$PWD/build/full-pack-acceptance/mods"/*.jar "$RUN/mods/"
-          cp integration-templates/kubejs/startup_scripts/volcanoes_rns_worldgen.js \
-            "$RUN/kubejs/startup_scripts/volcanoes_rns_worldgen.js"
 
       - name: Run full-pack save reload smoke
         shell: bash

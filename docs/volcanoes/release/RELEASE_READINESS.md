@@ -48,7 +48,7 @@ The Volcanoes acceptance workflows execute real NeoForge dedicated-server GameTe
 
 ### RL-05 — no required optional-mod dependency
 
-Optional compatibility hosts are compile-only/API inputs in `build.gradle`; they are not mandatory metadata dependencies. Individual adapters fail closed when their exact supported host/API is absent or drifts. In particular, the optional Volcanoes → Create RNS projection companion does not make KubeJS a top-level modpack requirement.
+Optional compatibility hosts are compile-only/API inputs in `build.gradle`; they are not mandatory metadata dependencies. Individual adapters fail closed when their exact supported host/API is absent or drifts. The optional Volcanoes → Create RNS projection migrates to the native RNS scanner API. Exact-host acceptance and full-pack GameTests must demonstrate activation without KubeJS, Rhino and Lychee before release.
 
 ### RL-06 — full-pack startup and world-load test green
 

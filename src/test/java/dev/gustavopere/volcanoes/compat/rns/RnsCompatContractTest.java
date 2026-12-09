@@ -21,8 +21,6 @@ final class RnsCompatContractTest {
 
     private static final Set<ResourceLocation> VOLCANOES_PROJECTED_FAMILIES = Set.of(
             COPPER, IRON, GOLD);
-    private static final Set<ResourceLocation> RNS_NATIVE_METAL_FAMILIES = Set.of(
-            COPPER, IRON, GOLD, TIN, NICKEL, ZINC, SILVER);
 
     @Test
     void exactVersionAndProjectionReadinessAreBothRequiredBeforeHostProjectionActivates() {
@@ -37,23 +35,17 @@ final class RnsCompatContractTest {
     }
 
     @Test
-    void liveProjectionRequiresSelectionWhileEveryProtectedRnsMetalKeepsNativeWorldgen() {
-        Set<ResourceLocation> selected = Set.of(
-                COPPER, IRON, GOLD, TIN, NICKEL, ZINC, SILVER, COAL);
-        Set<ResourceLocation> nativeWorldgen = selected;
-
+    void nativeProjectionRequiresAllProjectedScannerFamiliesAndNoUnrelatedOreProviders() {
         assertEquals(VOLCANOES_PROJECTED_FAMILIES, RnsCompat.projectedDepositIds());
-        assertTrue(RnsCompat.projectionReady(true, selected, nativeWorldgen));
-        assertFalse(RnsCompat.projectionReady(false, selected, nativeWorldgen));
-        assertFalse(RnsCompat.projectionReady(true,
-                Set.of(COPPER, IRON, TIN, NICKEL, ZINC, SILVER, COAL), nativeWorldgen));
-
-        for (ResourceLocation protectedNative : RNS_NATIVE_METAL_FAMILIES) {
-            Set<ResourceLocation> withoutProtectedNative = nativeWorldgen.stream()
-                    .filter(id -> !id.equals(protectedNative))
+        assertTrue(RnsCompat.projectionReady(Set.of(COPPER, IRON, GOLD)));
+        assertTrue(RnsCompat.projectionReady(Set.of(COPPER, IRON, GOLD, COAL)));
+        assertFalse(RnsCompat.projectionReady(Set.of()));
+        for (ResourceLocation required : VOLCANOES_PROJECTED_FAMILIES) {
+            Set<ResourceLocation> incomplete = VOLCANOES_PROJECTED_FAMILIES.stream()
+                    .filter(id -> !id.equals(required))
                     .collect(java.util.stream.Collectors.toUnmodifiableSet());
-            assertFalse(RnsCompat.projectionReady(true, selected, withoutProtectedNative),
-                    () -> "safe coexistence must preserve native RNS worldgen for " + protectedNative);
+            assertFalse(RnsCompat.projectionReady(incomplete),
+                    () -> "missing native scanner family must fail closed: " + required);
         }
     }
 
@@ -70,8 +62,6 @@ final class RnsCompatContractTest {
     void canonicalHostIdentityIsPinnedToTheInstalledRnsArtifact() {
         assertEquals("create_rns", RnsCompat.MOD_ID);
         assertEquals("1.3.1-1.21.1-6", RnsCompat.SUPPORTED_VERSION);
-        assertEquals("kubejs", RnsCompat.KUBEJS_MOD_ID);
-        assertEquals("2101.7.2-build.374", RnsCompat.SUPPORTED_KUBEJS_VERSION);
     }
 
     private static ResourceLocation id(String path) {

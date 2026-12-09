@@ -8,32 +8,26 @@ import java.nio.file.Path;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+/** Guards the removal of executable script deployment from both acceptance paths. */
 final class RnsKubeJsOwnershipTemplateContractTest {
-    private static final Path TEMPLATE = Path.of(
-            "integration-templates/kubejs/startup_scripts/volcanoes_rns_worldgen.js");
-
     @Test
-    void supportedStartupHookKeepsAllRnsFamiliesScannableAndNativeUnderCoexistence() throws Exception {
-        assertTrue(Files.isRegularFile(TEMPLATE), "canonical RNS startup template must be deployable");
-        String source = Files.readString(TEMPLATE);
-
-        assertTrue(source.contains("Create: Rock & Stone 1.3.1-1.21.1-6"));
-        assertTrue(source.contains("StartupEvents.rnsEnableDeposits"));
-        for (String metal : new String[]{"copper", "iron", "gold", "tin", "nickel", "zinc", "silver"}) {
-            assertTrue(source.contains(".deposit('create_rns:deposit_" + metal + "', true)"),
-                    "coexistence must retain native RNS worldgen for " + metal);
-            assertFalse(source.contains(".deposit('create_rns:deposit_" + metal + "', false)"),
-                    "Volcanoes custom prospecting projection must never globally disable " + metal);
+    void nativeAcceptanceNeverInstallsRemovedCompanionsOrDeploysStartupScripts() throws Exception {
+        for (String file : new String[]{
+                ".github/workflows/volcanoes-rns-hydrothermal-acceptance.yml",
+                ".github/workflows/volcanoes-full-pack-compatibility-acceptance.yml",
+                ".github/scripts/volcanoes/install_full_pack_acceptance.sh"}) {
+            String source = Files.readString(Path.of(file)).toLowerCase(java.util.Locale.ROOT);
+            assertFalse(source.contains("kubejs"), file);
+            assertFalse(source.contains("rhino"), file);
+            assertFalse(source.contains("lychee"), file);
+            assertFalse(source.contains("better-advanced-tooltips"), file);
         }
-        assertTrue(source.contains("CustomServerDepositLocation"),
-                "template rationale must document that Volcanoes contributes prospecting metadata only");
-        assertTrue(source.contains(".deposit('create_rns:deposit_coal', true)"));
-
-        assertFalse(source.contains(".spacing("),
-                "coexistence must preserve the active RNS frequency pack spacing");
-        assertFalse(source.contains(".separation("),
-                "coexistence must preserve the active RNS frequency pack separation");
-        assertFalse(source.contains(".salt("),
-                "coexistence must preserve the active RNS frequency pack salt");
+        for (String file : new String[]{
+                "integration-templates/kubejs/startup_scripts/volcanoes_rns_worldgen.js",
+                "integration-templates/volcanoes/kubejs/startup_scripts/volcanoes_rns_worldgen.js"}) {
+            String source = Files.readString(Path.of(file));
+            assertTrue(source.lines().allMatch(line -> line.isBlank() || line.startsWith("//")),
+                    "retired script path must contain only a provenance marker: " + file);
+        }
     }
 }

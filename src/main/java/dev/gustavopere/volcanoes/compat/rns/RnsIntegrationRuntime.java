@@ -18,7 +18,7 @@ import java.util.Optional;
  *
  * <p>The host integration is attached to the authoritative per-level {@link DepositRegistry}, not
  * to a test-owned registry. Installation is retried only for a short bounded startup window so the
- * exact RNS/KubeJS custom-projection surface can settle without turning host probing into a permanent
+ * native RNS deposit specification and registry can settle without turning host probing into a permanent
  * hot path. Native RNS worldgen remains enabled; this runtime contributes prospecting metadata only
  * for already-authoritative Volcanoes hydrothermal deposits.</p>
  */
