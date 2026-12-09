@@ -1,10 +1,12 @@
-# Excalibur | Just Enough Items (JEI) Support
+# Excalibur | Just Enough Items (JEI) Support — 1.6
+
+> **Estado vigente — 08/12/2026:** versão 1.6 declarada instalada pelo usuário, ZIP `Excalibur-Jei-Support-1.6.zip`, [CurseForge 9426936](https://www.curseforge.com/minecraft/texture-packs/excalibur-jei-support/files/9426936), Release de 03/11/2026, inclui Minecraft 1.21.1. Última captura física: 1.4; sem inspeção local, QA ou paridade Notion. As seções históricas abaixo preservam a pesquisa e não substituem esta declaração. A sincronização de versão não concede selo.
 
 - **Banco de origem:** Auditoria Mestre da Modlist — NeoForge 1.21.1
 - **Estado no pack na exportação:** Instalado — Dossiê completo
 - **Tipo de conteúdo:** Resource Pack, Addon
-- **Arquivo:** `Excalibur Jei Support 1.4.zip`
-- **Versão 1.21.1:** 1.4
+- **Arquivo declarado instalado:** `Excalibur-Jei-Support-1.6.zip`
+- **Versão 1.21.1 declarada:** 1.6
 - **Data da exportação:** 2026-09-11
 - **Status de auditoria atual:** BLOQUEADO — a fonte canônica integral do Notion não está acessível para o re-fetch 1:1 atual; `✅-` removido até nova validação.
 
@@ -18,25 +20,27 @@
 ## Propriedades do banco
 
 - **Mod:** Excalibur | Just Enough Items (JEI) Support
-- **Arquivo JAR:** `Excalibur Jei Support 1.4.zip`
+- **Arquivo ZIP declarado instalado:** `Excalibur-Jei-Support-1.6.zip`
 - **Tipo de conteúdo:** Resource Pack, Addon
-- **Versão 1.21.1:** 1.4
-- **Estado no pack:** Integrado ao Github
-- **Estado da pesquisa:** Verificado
+- **Versão 1.21.1 declarada:** 1.6
+- **Estado no pack:** instalado conforme declaração do usuário de 08/12/2026; integrado ao GitHub documentalmente.
+- **Estado da pesquisa:** publicações 1.4 Hotfix 1, 1.5 e 1.6 previamente auditadas; 1.5/1.6 revalidadas nas fichas oficiais; sem paridade Notion ou QA.
 - **Decisão:** Manter
 - **Categoria:** Visual, Compat, QoL
 - **Função:** Support pack visual para JEI que redesenha GUIs e elementos do ecossistema JEI na estética Excalibur sem alterar recipes, ingredient indexing ou lookup.
-- **Dependências:** Excalibur base + Just Enough Items 19.56.0.440. O projeto também referencia addons JEI, mas somente os fisicamente presentes devem ser tratados como ativos.
+- **Dependências:** Excalibur base + Just Enough Items; índice documental atual registra JEI 19.76.1.484. Nenhuma faixa mínima exata comprovada para os assets 1.6. O projeto também referencia addons JEI, mas somente os fisicamente presentes devem ser tratados como ativos.
 - **Sobreposição:** Conflito potencial com Mandala's GUI, dark-mode compats e outros packs que alterem JEI GUI/sprites. Prioridade de resource packs decide a apresentação.
-- **Compatibilidade/Riscos:** A v1.4 foi atualizada para a versão beta do JEI. Pode colidir com Mandala's GUI e outros GUI packs nos mesmos sprites/elements; addons JEI citados pelo projeto não são presumidos presentes sem confirmação física.
-- **Observações:** Arquivo instalado `Excalibur Jei Support 1.4.zip`, versão 1.4 para 1.21.1. Changelog oficial: atualização para JEI beta. Upstream descreve redesign de todas as GUIs e elementos do pacote suportado.
-- **Procedência:** CurseForge oficial Excalibur | JEI Support v1.4 + captura Resource Packs do perfil em 08/09/2026 + modlist física atual JEI 19.56.0.440.
+- **Compatibilidade/Riscos:** 1.6 atualiza assets JEI/JER e pack format; a faixa de versões dos providers e o valor exato de pack format não foram inspecionados. O hotfix 1.4 corrigiu diferenças de caminhos de textura; a 1.6 menciona correções para 26.1.2 e outras versões, sem atribuição específica de delta a 1.21.1. Pode colidir com Mandala's GUI e outros GUI packs nos mesmos sprites/elements; addons JEI citados pelo projeto não são presumidos presentes sem confirmação física.
+- **Observações:** ZIP atual declarado `Excalibur-Jei-Support-1.6.zip`; `Excalibur Jei Support 1.4.zip` é somente a última evidência física histórica. O pack não altera receitas nem indexação.
+- **Procedência:** declaração do usuário 08/12/2026; [CurseForge 9426936](https://www.curseforge.com/minecraft/texture-packs/excalibur-jei-support/files/9426936); captura de 08/09/2026 preservada como histórica.
 - **Fonte:** https://www.curseforge.com/minecraft/texture-packs/excalibur-jei-support
-- **Atualização/Status:** REAUDITADO EM 29/09/2026 — v1.4 preservada; provider físico JEI reconciliado de 19.53.0.426 para 19.56.0.440. GUI/elements, beta boundary, load order, overlap, riscos e QA permanecem catalogados.
+- **Atualização/Status:** 08/12/2026 — 1.4 → 1.6 declarada instalada; sincronização de versão separada da certificação, que permanece bloqueada.
 - **Histórico da decisão:**
 - **Data da última decisão:** 2026-09-07
 
 # Dossiê operacional — padrão Alex's Mobs
+
+> Os dados de versão física, decisões de instalação e QA das seções seguintes são registros históricos anteriores à declaração de 08/12/2026. As recomendações de não alterar a versão por ausência de captura não se aplicam à sincronização documental declarada.
 
 > **Resource pack físico confirmado:** `Excalibur Jei Support 1.4.zip`, versão `1.4`, com suporte explícito a Minecraft 1.21.1. O alvo físico atual é JEI `19.56.0.440`.
 
@@ -112,3 +116,7 @@ Fontes upstream:
 **Impacto de integração:** o perfil documenta JEI **19.56.0.440** e JER **1.6.0.17**, ambos mais antigos que as candidatas recentes descritas nos respectivos dossiers. As releases deste support pack são **somente assets visuais**, não atualizam nem satisfazem dependências Java do JEI/JER. Antes de trocar o ZIP, comparar `assets/`, `pack.mcmeta`, sprites/textures de JEI/JER, prioridade frente a Mandala's GUI e comportamento com os JARs reais; nenhum teste realizado.
 
 **Certificação: BLOQUEADA, status preservado.** Este dossier está intencionalmente **sem prefixo `✅-`** devido à impossibilidade anterior de conferir paridade integral com o documento canônico do Notion. Verificar as publicações 1.5 e 1.6 **não resolve essa pendência histórica** e não autoriza conceder o prefixo. A auditoria dos **changelogs públicos conhecidos** 1.4 → 1.4 Hotfix 1 → 1.5 → 1.6 foi registrada, mas continuam pendentes a comparação de ZIPs, QA e o re-fetch/1:1 da ficha canônica. **Não retirar este RP da lista de pendências de auditoria** enquanto esses bloqueios permanecerem.
+
+## Sincronização documental — 08/12/2026
+
+A cadeia 1.4 → [1.4 Hotfix 1](https://www.curseforge.com/minecraft/texture-packs/excalibur-jei-support/files/8995031) → [1.5](https://www.curseforge.com/minecraft/texture-packs/excalibur-jei-support/files/9349419) → [1.6](https://www.curseforge.com/minecraft/texture-packs/excalibur-jei-support/files/9426936) já estava documentada. A ficha 1.6 confirma ZIP, versão 1.21.1 e notas de JEI/JER/pack format. A ficha 1.5 foi recuperada no índice de pesquisa oficial; a abertura direta da ficha Hotfix 1 falhou, mantendo a evidência anterior. Nenhuma versão posterior identificada no projeto. Não foi possível recuperar o Notion; sem selo, sem comparação de ZIPs e sem QA. A fila de atualização declarada é distinta da fila de certificação.
